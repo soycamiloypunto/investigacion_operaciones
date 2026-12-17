@@ -1,0 +1,919 @@
+﻿Investigación de operaciones aku-zwvk-jpd
+Asistentes
+ALBERT ANTONIO BARRAZA GAMERO, ALEXIS DUBAN ROMERO CORREA, ALFONSO GALEANO CONDE, ANDREA VERÓNICA CASTELBLANCO URREGO, ANDRES FELIPE BUSTAMANTE GOMEZ, ANDRES FELIPE CABALLERO GUTIERREZ, ANDRES FELIPE GÜIZA PEÑALOZA, ANGELICA MARIA MONTOYA CORTES, ANYELO YANNICK AREVALO QUITIAN, ARIEL CRUZ, AURA ALEJANDRA PULIDO ALVAREZ, BAYRON DANIEL HERNANDEZ GOMEZ, BRAYAN SMITH BERNAL PARRA, CARLOS JOSE GONZALEZ CASTELLANOS, CAROLINA ZAMORA CASTILLO, CESAR AUGUSTO NOVAL, DAMARIS ALEXANDRA ORDOÑEZ GUERRERO, DEYBER JOHAN ALZATE LONDOÑO, DIANIA YURIDIA MARIN PAYOMA, FREDY ALBERTO GARCÍA TABARES, GUSTAVO ADOLFO ROJAS CARDOSO, HÉCTOR FABIO GÓMEZ CASTILLO, JAVIER ALEXANDER BOTELLO AGUILAR, JEISON BARRAGAN RODRIGUEZ, JENNIFER VANESSA BAUTISTA ORTEGA, JESUS SAMUEL MONTALVO SANABRIA, JHESSIC JOSE FLORESESCALANTE, JOHANNA PAOLA CAICEDO CAICEDO, JOHN ELMER PUIN CUESTO, JORGE LUIS TRILLERAS DIAZ, JUAN DAVID ROJAS CARDOSO, JUAN PABLO VALENCIA GALEANO, JULIAN FELIPE VANEGAS ROSERO, KEVIN STIVEN MOLANO GAMEZ, LEIDY VIVIANA GARCIA MORENO, LINA JULIETH ALAGUNA CASAS, LUIS DAVID HURTADO CUCHILLO, MANUEL GUZMÁN YARA, MIGUEL FERNANDO VÁSQUEZ ACOSTA, NORBY MEJIA GONZALEZ, OSCAR JAVIER RODRÍGUEZ GONZÁLEZ, OSCAR JULIAN SILVA PAEZ, RAFAEL RICARDO ZAPATA CRUZ, ROBERTO JOSE FELIZZOLA SAUCEDO, SEGIO ANDRES MORENO BUENDIA, SIBEL ANTONIO OLAYA MESTIZO, SUSLIN MILENA MOLINA ANGARITA, TATIANA MARCELA PAEZ GARZON, YANIRA MILENA RONCANCIO HERNANDEZ, YEFERSON ALEXIS SALAMANCA RAMIREZ, YULY TATIANA PERILLA RICO
+Transcripción
+00:05:00
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Cordial saludo.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Buenas noches.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Espero se encuentren muy bien.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Eh, bienvenidos nuevamente a al curso de investigación de operaciones.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Vamos a hablar un poquito eh sobre la introducción, sobre el manejo de la clase, sobre algunas cositas que eh son importantes que las tengan en cuenta.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Eh, me confirman, por favor, si escuchan mi audio.
+JAVIER ALEXANDER BOTELLO AGUILAR: Buenas noches.
+CESAR AUGUSTO NOVAL: Sí,
+JAVIER ALEXANDER BOTELLO AGUILAR: S,
+CESAR AUGUSTO NOVAL: señor.
+JAVIER ALEXANDER BOTELLO AGUILAR: señor.
+ANDRES FELIPE GÜIZA PEÑALOZA: Buenas noches,
+ROBERTO JOSE FELIZZOLA SAUCEDO: profe,
+ANDRES FELIPE GÜIZA PEÑALOZA: profe.
+ROBERTO JOSE FELIZZOLA SAUCEDO: buenas noches.
+ANDRES FELIPE GÜIZA PEÑALOZA: Sí,
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Bueno,
+ANDRES FELIPE GÜIZA PEÑALOZA: señor
+DIANIA YURIDIA MARIN PAYOMA: Buenas noches,
+YEFERSON ALEXIS SALAMANCA RAMIREZ: gracias.
+OSCAR JAVIER RODRÍGUEZ GONZÁLEZ: Gad.
+DIANIA YURIDIA MARIN PAYOMA: profe.
+DIANIA YURIDIA MARIN PAYOMA: Buenas noches, compañeros.
+DIANIA YURIDIA MARIN PAYOMA: Sí, señor.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Buenas noches.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Listo.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Perfecto.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, para iniciar, bueno, importante aclarar que yo no suelo dar eh acceso eh a estudiantes que no entren con su correo institucional.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí. Entonces, para que por favor entre ustedes se puedan comunicar y eh pues teniendo en cuenta que ya se envió el enlace con antelación para que pues ingresen como como es por su cuenta.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Mi nombre es Jefferson.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Salamanca.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Eh, acá pues está mi ficha de presentación, eh, también está mi correo.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Importante que cuando ustedes vayan a enviarme un correo, por favor, eh sean muy específicos, coloquen su nombre, la asignatura, eh su duda específica,
+YEFERSON ALEXIS SALAMANCA RAMIREZ: eh teniendo en cuenta el volumen de estudiantes y pues teniendo en cuenta que pues no solamente manejo estos cursos, sino otros, es de tan importancia que sean lo más claro y específicos en sus correos o frente a sus
+YEFERSON ALEXIS SALAMANCA RAMIREZ: dudas.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Acá pueden apreciar un poquito los estudios que he realizado, eh, y vamos a hablar de lo que nos compete, perdón, y que es muy importante el calendario de actividades.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Eh, tener presente que acá pues vamos, acá estamos en esta clase reunidos dos grupos, está el calendario B y está el calendario P. Entonces, eh acá solo estoy mostrando el calendario, uno de los dos grupos, en este caso específico,
+YEFERSON ALEXIS SALAMANCA RAMIREZ: es el del calendario B, pero eh les muestro eh el calendario B,
+YEFERSON ALEXIS SALAMANCA RAMIREZ: no sé si este es el B y este es el P. Sí. Entonces, eh tengo, si no estoy mal, el los dos calendarios son exactamente iguales, entonces creo que no habría dificultad frente a lo que tenemos que ver con entregas.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Eh, fijémonos y rijámonos siempre por el calendario.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Eh, y con eso usted se va a dar cuenta qué tiene que entregar, cómo lo va a entregar.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, como se puede dar cuenta, por ejemplo, estamos en esta semana, que es la semana de introducción al curso y tenemos la sesión de clase.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Inmediatamente la siguiente clase, la siguiente semana, perdón, la siguiente semana ustedes tienen que realizar un quiz.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Ese quiz es con base a lo que veamos y a lo que se desarrolle en esta clase que tengamos el día de hoy.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí. Eh, después tenemos el parcial.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: tenemos eh eh la siguiente semana tenemos clase normal, pero ustedes tienen que desarrollar su quiz.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Después la siguiente tienen la siguiente semana tienen el parcial, pero tenemos clase.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí. Eh, la siguiente tenemos quiz, pero tenemos clase y así sucesivamente.
+00:10:00
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Y digamos que pues acá eh el el periodo académico son 8 semanas, 8 semanas que pues espero podamos trabajar y podamos eh dar lo mejor de cada uno de nosotros.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Espero sea de provecho esta asignatura para ustedes y pues animarlos a que pues con antelación eh vayan preparando todo lo que tiene que ver con el ACA, ¿sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Que pues casi que compete el 60% de la asignatura y que debemos prestarle mucha atención.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Eh, si usted tiene alguna duda de lo que yo voy a decir acá frente al a la plataforma, frente al calendario, por favor, faltando 5 minutos finalizando la clase, eh me comenta, anota su pregunta y y me comenta.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Ya si pues es una pregunta que requiere más tiempo, entonces lo invito a que eh lo haga en este espacio de tutorías.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí, nosotros, ¿cuándo vamos a tener las tutorías?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Bueno, las clases las tendremos todos los viernes de 8 a 9:30, aunque creo que hay unos festivos que pues eh con tiempo les diré cuando reponemos esa clase durante esa semana.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: y tenemos un espacio de de tutorías que serán los lunes de 5 a 6 de la tarde.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Obviamente eh pues para tener una mejor organización eh usted a través del correo electrónico con cita previa especifica la materia, la razón.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí, recordemos que pues estas tutorías no es para yo repetir la clase, es para dudas puntuales que usted tenga frente a lo que hemos venido desarrollando.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces usted sencillamente le da clic acá y usted entra directamente a la a la reunión.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Pero como les digo, es importante que lo hagamos con cita previa para de esta manera poderlo desarrollar.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Ahora, eh es importante y y esto, por favor, ténganlo presente, tenemos una una tareita importante y es esta de eh bueno, hay dos cositas,
+YEFERSON ALEXIS SALAMANCA RAMIREZ: te queremos conocer.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí. Entonces, la idea es que ustedes a través de este foro, ya he visto que hay algunas presentaciones de algunos estudiantes, la idea es que se animen a que puedan eh llenar o diligenciar el foro, sería muy bueno y con eso pues tener la oportunidad de conocerlos un poquito mejor.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Eh, pero importante y vital para que usted no vaya a tener inconvenientes a la hora de resolver el quiz la próxima semana, es diligenciar este ítem del acuerdo pedagógico.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí. Si yo me pongo acá como rol de estudiante y me voy acá acuerdo pedagógico, ustedes se darán cuenta que acá hay un enlace.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces usted le da clic a ese enlace y ese enlace lo bota usted un formulario donde pues más eh donde se escribe.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Coloca usted acá los datos, la modalidad, el nombre del facilitador que está en mi carta de presentación, el código, le va a pedir el código de la asignatura, eh el nombre de la asignatura, el número del grupo, ¿sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Y su nombre es completos.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Los invito a que por favor vayan leyendo esto, eso es muy importante.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Eh, pues básicamente habla de la gestión, el manejo de las clases virtuales, la responsabilidad, la ética frente al manejo de la misma.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí, pero una vez hecho eso, manualmente le dan click en hecho.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí, si usted hace llena el formulario, pero no le da click en hecho, usted va a tener inconvenientes para presentar el quiz y los parciales siguientes.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Por favor, no pase por alto el el darle hecho de manera manual para que el sistema le permita y le autorice desarrollar el quiz.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí. Y eh pues eh hablando del código y el nombre del grupo, pues ustedes lo encuentran acá.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí. Acá está el código de la materia y acá también está el número de grupo.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Esto para el grupo eh 55583 el calendario P. Pero también para el otro calendario también les puse cuál es su grupo y cuál es el código de la asignatura.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Listo?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Bueno, eh importante acá eh las clases, el enlace de las clases.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Usted le da click eh acá en el enlace de la clase y usted se va a dar cuenta que eh acá van a ir saliendo las grabaciones.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí, acá se van encontrando las grabaciones con un día hábil.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Es decir, hoy tenemos la clase, al día siguiente, 24 horas después, aparecerá la grabación para que usted pueda, si de pronto por alguna eventualidad usted no pudo asistir a la clase.
+00:15:00
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Eh, importante acá esta parte de los grupos AKA.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Y hablando de los grupos AKA, eh, voy a hablar un poquito sobre la rúbrica.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí, usted ahí en la parte inferior va a encontrar un documento que habla va a hablar sobre las reglas de cuego que vamos a tener con el ACA y más pues el peso y el porcentaje que esta conlleva.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Importante pues eh lo que está escrito, escrito está y yo me rijo por lo que está escrito.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, eh para que no vaya a haber inconvenientes frente a lo que estamos acá hablando.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, la modalidad eh son es de cuatro personas obligatoriamente.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí. Eh hay unas condiciones, hay unas penalizaciones que se van a tener en cuenta y que ahorita las vamos a mirar donde no se cumplan ciertos ítems y que es importante que los tengan presente.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Cuál es el objetivo?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: como todo en la vida y pues teniendo en cuenta que acá tenemos una ventaja grande y es que estamos trabajando con gente grande, ¿sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, que podamos fortalecer ese trabajo en equipo, ¿sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Y pues podamos eh abrir espacios de diálogo, de colaboración, ¿sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Promoviendo la integración de los participantes y el logro eficiente de los objetivos.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Como toda en la vida, tendremos eh en nuestros trabajos o en nuestras carreras eh siempre tener la opción de de relacionarnos con otros compañeros y pues este es un espacio para ello.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Qué es lo que se va a pedir en el ACA?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí, el objetivo de esta actividad es básicamente esta que estoy resaltando.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Identifican un problema.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí, la idea es que ustedes identifiquen un problema como grupo, una necesidad real de su entorno, una en su carrera, en su contexto social y que una vez identificado ese problema, mediante una investigación profunda por parte del grupo,
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ustedes le den una solución.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Una solución fundamentado en qué?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: En los temas que veamos a través de la asignatura.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: No es obligatorio que usted a través del proyecto de investigación usted aplique todos los temas que hemos visto.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Es más, ustedes tienen eh la forma de ver los temas eh de la asignatura.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: No es obligatorio, eh pero sí deben estar implementados eh alguno de los temas que estamos viendo y más con este tema de de que vamos a empezar eh el día de hoy, que es la optimización.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: eh pues se puede aplicar en en muchísimas áreas y que seguro que no tendrán inconvenientes en poderla aplicar.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, el proyecto no consiste únicamente en descrio que construir una investigación.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Quiero ver esa investigación que refleje esos conocimientos.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí. Eh, es importante que en el trabajo entreguen un objetivo claro, general, un objetivo claro específicos.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Más adelante veremos cuántos pido.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Eh, claramente formulado.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Necesito que eh usen datos reales, fuentes verificables, que puedan recolectar los datos directamente por ustedes.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí. Y y esto importante y lo puse en rojo para que no vaya a haber inconvenientes.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Es cierto que tenemos un pensamiento divergente y la CUN eh trabaja en pos de esa metodología, pero el tema de las conclusiones, eh, estimados estudiantes, deben ser reactadas por ustedes mismos.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí, por favor tengamos en cuenta eso porque voy a detallarme mucho en eso.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí, las conclusiones deben ser atadas, que si nos equivocamos es podercible que nos equivoquemos, pero que nos equivoquemos pensando en el trabajo, pensando en la investigación, pensando en la resolución del problema.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí, eso no quiere decir que usted tenga que escribir a mano, no quiere decir que es eh usted la redacta, usted la redacta y no hace uso de la inteligencia artificial.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Recordemos que hay muchas maneras de poder detectar el uso de las mismas y pues la idea es no generar penalizaciones por este tipo de de de acciones que pues de pronto no ayudan eh con el desarrollo y el objetivo del mismo.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí. ¿Cuál es la estructura del documento?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Es en un formato PDF.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí. Eh, norma SAPA, séptima edición.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Ahí está en plataforma cómo están estipulados y teniendo en cuenta el orden y los apartados siguientes, esto que yo les estoy mostrando también está en el en su plataforma, entonces lo pueden mirar también debe tener una portada, un contenido,
+00:20:00
+YEFERSON ALEXIS SALAMANCA RAMIREZ: un resumen, un abstrap, sí, una introducción, un objetivo, sí, un objetivo general, tres objetivos específicos.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: eh exposición de los conceptos, perdón, marco teórico y la metodología, ¿sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Eh, la metodología, pues fuentes verificables, que yo pueda ver las fuentes, que yo pueda entrar a esas fuentes y que pues la información que ustedes saquen sea verídica.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Eh, las herramientas técnicas empleadas, mostrando el paso a paso cómo lo aplicaron.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí, no quiero que se muestre solamente el resultado, sino venga, eh, mire, a través de esta investigación aplicamos esto.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Acá eh hallamos el óptimo, eh la función objetivo, encontramos diferentes puntos, el que más se relaciona con nosotros es este.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí, que detallen esos resultados.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: desarrollo de la actividad, análisis de los resultados, las conclusiones, vuelvo y a resalto que pues no sean con uso de día, las referencias y en los anexos una un enlace directo del trabajo que yo pueda llegar directo y
+YEFERSON ALEXIS SALAMANCA RAMIREZ: un enlace directo del video de sustentación.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Listo?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Eh, requisitos del video.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí. Entonces, cuando estamos hablando del vídeo y por eso pues ya pongo todas las reglas desde ahora para que usted sepa por dónde tiene que ir.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Eh, debe durar mínimo 3 minutos y máximo cinco.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí, máximo cinco.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Los videos que pues no cumplan sufrirán una penalización, eh, y pues aquellos que sean 5 minutos puesán únicamente hasta dicho límite.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: contenido, el video, pues no quiero que sea un video donde obviamente tiene que verse usted, debe estar su rostro, deben presentarse, pero eh no quiero ver un video donde usted se vea leyendo, sino quiero ver un una exposición donde yo veo que lo que usted trabajó,
+YEFERSON ALEXIS SALAMANCA RAMIREZ: investigó, usted es el experto, usted domina el tema, eh usted maneja, usted es el que lo explica, ¿sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Que tengan el dominio del tema.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Eso es lo que quiero ver.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Y eh todos los estudiantes pertenecientes al grupo deben aparecer obligatoriamente en cámara con rostros visibles.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí. O sea, no puede parecer excusas que no que la cámara que no sé qué.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Por eso con antelación envío esta información y bajo esta información me rijo.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí. Eh, se permite y se recomienda el uso de recursos de apoyo como diapositivas, flyers, maquetas digitales, físicas, bueno, etcétera, que complemente y le dé vida a su eh ACA.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Eh, la rúbrica de evaluación, el sistema de evaluación prioriza la tabla de penalización.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí, en eso voy a va a estar enfocado y ya ahorita la miramos.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Eh, se obtiene sumando los puntos eh una un valor máximo de cinco puntos y pues eh se le resta dependiendo si cumple o no cumple con esa penalización o o no.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí. Entonces, esto pues los invito a que lo analicen ustedes con detenimiento.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Digamos que solo voy a explicar un poquito cómo se se desarrolla.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Digamos que encontramos como en la primera fila el criterio que va a ser evaluado.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Eh, si cumple con ese criterio, entonces la nota máxima será el 100%.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: En este caso, para este criterio como tal valdrá 1.5.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Si cumple un 80%, 1.2, si cumple un 50% 075 y si no cumple pues un cer.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, por ejemplo, para esta segunda fila que es el planteamiento y metodología y datos, entonces, ¿qué voy a mirar en su trabajo y en su presentación?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Yeah.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Bueno, que el grupo formuló claramente el problema, ¿sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Es claro, no no es distorsionado.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: El objetivo general y los objetivos específicos son claros, ¿sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Y la metodología es rigurosa.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí. Se sustenta en datos reales, en fuentes verificables, en la recolección propia.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí. Eh, y pues, ¿qué sería bueno?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Bueno, es que pues plantea los problemas, los objetivos, pero pues falta precisión.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Falta precisión.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Los objetivos no son muy claros, no llega muy claro a los objetivos, ¿sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: La presencia de los datos no es como tal como la pedí.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí. Y por ejemplo, si no cumple, ¿sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: No presenta objetivos claros, carece de metodología, no utiliza datos reales, no sino inventados.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí. Entonces, eh en ese orden de ideas, pues su calificación será de cero.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Y así con cada uno de los criterios.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Eh, esta es la tablita de penalizaciones eh que se resta de la nota base obtenida, es decir, un grupo tuvo cinco y de pronto tuvo alguna de estas infracciones.
+00:25:00
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, si tiene alguna de estas infracciones, le resto le resto con base a la nota sacada.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, por ejemplo, el si trabajó de manera individual o en parejas, entonces la nota máxima alcanzable en el ACA será de 3.5, o sea, sobre 3.5 empiezo a calificar.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Eh, no se entrega video - 3.5 unidades, no se entrega el documento, -3.5 unidades.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Lectura del documento en el video.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Veo que es leyendo, leyendo, leyendo y no hablan con propiedad.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: menos tr unidades, entrega fuera del formato solicita Word, eh mala presentación, sí, -2 unidades, duración del video, menos de 3 minutos o eh mayor a 5 -2 unidades, no uso de normas APA, -1.5 unidades,
+YEFERSON ALEXIS SALAMANCA RAMIREZ: versiones diferentes del ACA subidas por integrantes del mismo grupo, es decir, un grupo de cuatro compañeros, uno sube una cosa, otro sube otra, otro sube otra, ¿sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: No aparecen los nombres de todos los grupos.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, la prioridad, la nota más baja, ¿sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Doy como nota prioridad la nota más baja y menos una unidad.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Por qué pongo esto así?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Porque pues entiéndame eh chicos que pues estamos hablando de un volumen grande de estudiantes y entre más ordenados, por eso yo pongo esto, esto llevó tiempo consolidado, pero lo pongo en detalle para que usted sepa como uno ya sabe para dónde ir,
+YEFERSON ALEXIS SALAMANCA RAMIREZ: entonces sabe cómo desarrollar su trabajo y sabe cómo desarrollarlo.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Eh, y con base en esto me voy a regir, ¿sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Eh, todos los integrantes del grupo aquí pueden subir exactamente el mismo proyecto a la plataforma en caso de detectarse discrepancias entre los archivos adjunto por los miembros de aplicará de forma directa la regla que estamos teniendo acá.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí. Bueno, ese es el tema del ACA, que no es menor porque lo que les digo es un peso fuerte.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Yeah.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, miden con detalle eh digamos que cuando estamos hablando de los objetivos, si piensen mucho en el tema de los objetivos, porque los objetivos es para dónde va el proyecto, ¿sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, cumple o no cumple el objetivo, ¿sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, es un objetivo alcanzable y no es un objetivo alcanzable.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí. Entonces, ese tema de de los objetivos es como ese norte que les va a permitir eh dar con un buen proyecto de investigación.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Bueno, eso con respecto al acá y eh pues hablando un tema del el tema de los grupos eh abajo de donde está eh la explicación del horario de clase que es de 8 a 9:30 y de las tutorías ustedes pueden
+YEFERSON ALEXIS SALAMANCA RAMIREZ: encontrar acá un icono que es el de grupo SACA.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí. Eh, como les digo, ustedes pueden eh a través de los participantes buscar el número de WhatsApp, ¿sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: No sé, a través de sus cuentas correo por Hangouts, comunicarse entre ustedes, pero eh como segunda tareita es que ustedes ahí una vez entran en ese enlace, ustedes pueden darse cuenta que yo aquí abrí los grupos.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, acá están la cantidad de miembros para que ustedes puedan ver eh y yo también pueda visualizar.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Esto lo voy a dejar habilitado durante todo el periodo académico.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, usted pueda vincularse al grupo y vayan formando los grupos.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Yo acá tengo el rol de estudiante, entonces no sé, yo quiero pertenecer al grupo uno, entonces le digo guardar mi elección.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí. Entonces ya aparece aparecerá mi nombre una vez salga como el rol de estudiante, pero pero ahí ahí ustedes van a poder observar cuáles son los integrantes del grupo y con eso pues eh ir desarrollando es la parte importante que es el
+YEFERSON ALEXIS SALAMANCA RAMIREZ: tema del grupo histórico.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Bien, eh eso con respecto al aca.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: M, permítame acá un momentico.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Listo.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Bueno, ya hablamos sobre las acuerdos pedagógicos, sobre los grupos, sobre tutorías.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Listo?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Eh, importante.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Eh, yo voy a ir subiendo en cada uno de los temas.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Eh, al finalizar la clase o en o posterior a a un día hábil estaré subiendo eh la presentación que vayamos a desarrollar junto con un taller.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Ese taller no es entregable.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí, ese taller es un taller para que usted profundice, para que usted se dé cuenta más o menos qué va a venir en el quiz, qué va a venir en el parcial, o sea, que si usted lo desarrolla,
+YEFERSON ALEXIS SALAMANCA RAMIREZ: pues muy seguramente le va a ir bien.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, es para que de pronto lo tenga presente, que en cada uno de los temas podía ir subiendo una presentación y un taller.
+00:30:00
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Como ya vamos a entrar en materia, entonces eh para esta presentación, si usted tiene una duda puntual, ¿sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Algo que pronto, profe, va muy rápido me puede volver a explicar, con mucho gusto activa su micrófono y yo vuelvo a a repetir.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí. Eh, ya si es una duda eh más extensa que usted considere, entonces eh se puede vincular con correo con antelación y se conecta al lunes.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sin embargo, faltando 5 minutos, eh por favor me acuerdan por si de pronto abrir un espacio para para las dudas que tengan respecto a lo que vayamos a desarrollar.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Listo?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, teniendo eso en cuenta, vamos a hablar un poquito sobre la presentación.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Listo.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, nosotros acá vamos a hablar, ah, bueno, una cosa importante, eh, muchachos, es que en cada una de las presentaciones nosotros vamos a hacer uso de un software muy importante y que ustedes tienen como universidad, que es el de Malab.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí. Entonces, de pronto hoy no tengamos el espacio para eh hacer prácticas con esto, pero la idea es que eh juntos aprendamos, programemos en la y podamos ir viendo las aplicaciones que nos puede dar esta potente herramienta.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Eh, ¿cuál es la la tercer tareita que de pronto tendrían, pues que tengan habilitado mal appar junto con ustedes, ¿sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Eh, ¿cómo se hace eso?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces ustedes entran a su buscador, eh, colocan K, sí, se dirigan a la página principal K. Y acá eh se va a
+YEFERSON ALEXIS SALAMANCA RAMIREZ: estudiante y portal estudiante.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí, estudiante portal estudiante.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Llegan a esta interfaz y se van acá donde dice servicios y recursos.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Una vez le dan clic en servicios y recursos, se van a ir a biblioteca.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Delean click en biblioteca.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Se van acá a biblioteca virtual y eh se loguean con su cuenta de correo.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Bueno, yo no mear con mi cuenta de correo.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Moment.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Colocan su
+YEFERSON ALEXIS SALAMANCA RAMIREZ: contraseña.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Y una vez entran, les acá les aparece pues todas las herramientas con las cuales cuenta la universidad y que pues les invito a que ustedes puedan mirar y que puedan revisar.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí, en nuestro caso particular eh seleccionamos la palabra M y acá les aparece la Lab. Sí, le dan clic ahí en Mylab y iniciar sesión para comenzar.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Cuando le den iniciar sesión para comenzar, ahí les va a pedir que que, o sea, les van a pedir crear su cuenta.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Lo que pasa es que yo ya creé mi cuenta, entonces yo ya puedo entrar directamente a Malap.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: que acá abrar abrir más la online.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces acá ustedes pueden visualizar la interfaz de Malap.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Ya ahorita al finalizar miramos un poquito de esto y conocemos un poquito de qué trae todo est esta herramienta tan interesante.
+00:35:00
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Listo?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces eso es lo que tiene que ver con la maplab.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Dejémoslo acá abierto para que ahorita lo podamos mirar.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Listo.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Este es el taller y esta es la presentación.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Bueno, entonces vamos a empezar con el tema de del tema uno que tiene que ver con la programación lineal.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, cuando nosotros hablamos de optimización, hablamos de optimización lineal.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Y cuando hablamos de optimización lineal, hablamos de unas variables, ¿sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Que es importante que nosotros tengamos en cuenta que son las que cambian, cambian a lo largo del problema, unas restricciones y una función objetiva.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Ya vamos a ver qué es un poquito eso y vamos a entender un poquito qué es esta gráfica, ¿sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Que es básicamente que este punto es como eh lo que yo busco, ¿sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Yeah.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ustedes como administradores, como ingenieros, eh en sus diferentes carreras, pues nosotros siempre buscamos la mejor decisión posible, pues este punto será esa mejor decisión posible y eso es más o menos lo que vamos a mirar, cuál será nuestra ruta de aprendizaje.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, hablaremos un poquito sobre las variables, ¿sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Eh, hablaremos un poquito sobre este tipo de simbología menor igual y mayor igual.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Hablaremos sobre la factibilidad, hablaremos sobre los modelos, cómo modelar esos problemas y por último hablaremos un poquito sobre Malap.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Eh, pues importante aclarar acá Malap que es un poquito, o sea, es una herramienta muy importante.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí. y por eso quiero trabajarla con usted.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Vamos a ver si se puede.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Eh, pero eh no es que la vaya a pedir en los juices o en los parciales, es más como para conocimiento de cada uno de ustedes.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, ¿qué es la optimización matemática?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Qué será la optimización matemática?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: pues es el ejercicio de escoger la mejor solución, optimizar, la misma palabra lo dice, ¿no?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Optimizar un problema dando eh dado usando algún tipo de criterio.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, algunas observaciones que podemos entender.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: que lo cuando hablamos de optimización tiene un alcance grandísimo, grandísimo y también tiene una profundidad grande que los que de pronto sigan especializándose van a darse cuenta la profundidad que tiene el tema de optimización.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Recoge problemas y métodos de múltiples múltiples áreas de las ciencias exactas.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí. eh posee una enorme cantidad de aplicaciones en la economía, en la ingeniería, en las ciencias experimentales, eh en muchas ramas eh ustedes van a poder encontrar como como vital importancia el tema de optimización.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Qué necesitamos entonces para para optimizar?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Bueno, para optimizar eh pues necesitamos entender eh cómo se comportan ciertas funciones.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Dese en cuenta que acá nos estamos dando cuenta de una función que tiene cierta forma eh una optimización en en dos dimensiones y acá un problema en tres dimensiones.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Acá pues les pongo como importancia y como recuadro importante que pues en el mundo real encontramos funciones como estas, ¿sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Pero pues en el curso que vamos a abordar y con los temas que vamos a ir desarrollando, nosotros hablaremos de el caso de optimización lineal.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí, optimización lineal, es decir, solo rectas.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Y cuando nosotros hablamos de optimización, ¿por qué las traje estas gráficas?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Porque pues nos permite entender un poquito más.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí. Entonces, hablamos de si yo quiero minimizar un problema, ¿sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Si quiero yo minimizar un problema o si yo quiero maximizar un problema.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Digamos que en esta situación particular, en esta situación también particular, entonces en hablamos de que hay varios mínimos.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Este puede ser un mínimo, este también puede ser un mínimo.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, eh digamos que en este tema de la optimización hablamos de optimizaciones locales y optimizaciones globales.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces podemos hablar de un mínimo global, ¿sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: que el mínimo global es el mínimo que representa todo el problema.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: En este caso sería este, ¿sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Y eh también hablamos de un mínimo local y el mínimo local podría ser este.
+00:40:00
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Acá, por ejemplo, tenemos varios mínimos locales eh máximos, perdón, varios máximos locales y un máximo global, ¿sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Que tiene coordenadas X, Y Z. Pero digamos que por qué hablamos de eh mínimos y máximos globales o locales porque como todo en problemas pueden haber algo que llaman las restricciones y podemos suponer, por ejemplo,
+YEFERSON ALEXIS SALAMANCA RAMIREZ: que la restricción sea desde -1 hasta cer.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Si la restricción comprende esta regim, queremos hablar, no estamos hablando de un mínimo global, sino de un mínimo local.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, o puede ser que no se presente mínimo.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, de ahí la importancia de tener en cuenta cuando hablemos de nosotros de las restricciones.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Qué vamos a tener acá?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Vamos a hablar de la modelación, modelación matemática.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces vamos a hablar de que hay un mínimo, o sea, nosotros queremos minimizar algo.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Eh, no sé, un ejemplo de minimizar, digamos, eh, minimizar el consumo de combustible de un trayecto A a un trayecto B. Queremos que se consuma el mínimo combustible posible.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Inclusive hay aplicaciones reales en las trayectorias aéreas entre aviones donde se calcula la optimización para calcular el mínimo de mínimo consumo eh frente a ciertos trayectos.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, queremos minimizar una variable que pertenece al dominio de esa función.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí. minimizar esa variable que pertenece al dominio de la función.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: objetivo.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Y acá noten que estamos hablando este punto.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Este punto no significa por este punto no significa por, sino es la separación, que pueden haber restricciones como que mi función objetivo sea exactamente igual a un valor o mi función objetivo sea menor o igual a un valor
+YEFERSON ALEXIS SALAMANCA RAMIREZ: o sea mayor o igual a un valor.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí. O de pronto yo no quiero minimizar.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: De pronto el problema me pide maximizar.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces variable que pertenece a un dominio de una función y que también está puede estar sujeto a diferentes restricciones.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Cuando yo quiero maximizar, ¿qué piensan ustedes de maximizar?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Por ejemplo, eh eh hallar la mayor rentabilidad en la venta de productos.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, quiero obtener la máxima ganancia.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Esa podría ser una situación.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, eh acá hablamos de unas variables, ¿sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Las variables del problema que serían el dominio.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: El dominio, cuando nosotros hablamos de dominio, estamos hablando que nosotros tenemos una función, ¿sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Y todo lo que abarca esta función corresponde al dominio, es decir, la variable cambia, cambia durante todo el dominio.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí, pero pues ya lo vamos a entender un poquito más sencillo para que lo podamos aplicar en ejercicios.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Una función objetivo y unas restricciones en el quiz y en el parcial.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: La idea es que ustedes entiendan si tienen que minimizar, si tienen que maximizar, identifiquen las variables, identifiquen la función objetivo, identifiquen las restricciones.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Noten que las restricciones, como dice acá, las limita el problema.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Por ejemplo, eh, yo quiero vender al menos 20 productos.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Ah, el problema me está diciendo que al menos 20 productos, o sea, que al menos es mínimo 20 productos.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, ahí es donde entra este tema de las restricciones y esas nos las da el problema.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Hasta aquí alguna pregunta?
+JOHANNA PAOLA CAICEDO CAICEDO: Eh, profe,
+JAVIER ALEXANDER BOTELLO AGUILAR: No, señor
+JOHANNA PAOLA CAICEDO CAICEDO: digamos que ahí donde tú dices que vender al menos mínimo 20 productos, ahí se aplicaría esta de minimizar
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Eh,
+ALEXIS DUBAN ROMERO CORREA: maximizar,
+YEFERSON ALEXIS SALAMANCA RAMIREZ: es eso es lo que al e esa es eso el problema nos va a
+ALEXIS DUBAN ROMERO CORREA: ¿cierto tú, prof
+JOHANNA PAOLA CAICEDO CAICEDO: M.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: decir si minimizamos o si maximizamos, pero digamos que no te preocupes con con el tema de minimizar y maximizar porque cuando entremos, digamos que acá yo le estoy poniendo unas restricciones y le estoy diciendo el la limita Yeah.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: problema, pero tú te vas a dar cuenta que el mismo problema te lo va a decir.
+00:45:00
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Por ejemplo, de pronto te dice, eh, necesito obtener la máxima ganancia de al vender unos productos X y unos productos Y, ah, yo necesito maximizar, ah, necesito eh gastar lo menos posible, ah, necesito minimizar, sí, el problema te lo va a ir diciendo,
+JOHANNA PAOLA CAICEDO CAICEDO: Ok.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: pero ya miramos unos unos ejemplos.
+JOHANNA PAOLA CAICEDO CAICEDO: That's
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Cuando nosotros, listo, cuando nosotros estamos hablando de modelar el problema para que nosotros lo podamos entender, entonces entran estas letras, ¿sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Que yo las puedo nombrar como quieran, pero normalmente en optimización las nombran como x.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: X1 y x2 son las variables.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Y usted cómo las identifica?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Que eso es lo que les van a preguntar.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: pues son las cantidades las cantidades que decidimos producir o comprar.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Por eso entre las restricciones que más adelante vamos a mirar, las restricciones no pueden ser negativas y esa es una restricción que siempre usted debe poner porque usted no va a producir eh productos negativos,
+YEFERSON ALEXIS SALAMANCA RAMIREZ: no va a producir productos con ciertos números positivos, ¿no?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Un, dos, tres, no va a decir, voy a obtener menos un producto, menos dos productos porque eso no entraría entre la lógica y la optimización.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí. Entonces, una de las restricciones es que x y x2 serán mayores o iguales a cer0.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Esa será una restricción, tienen que ser positivos.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí, nuestra función objetivo siempre se representa con esta Z. Sí, normalmente, pero lo que les digo, las letras las pone usted dependiendo de lo que usted entienda, pero pues para entendernos y manejar un mismo idioma, Z es nuestra función objetivo.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Y qué es nuestra función objetivo?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Es como nuestra meta.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, ahí es donde donde eh muy seguramente le van a salir preguntas eh establezca su función objetivo y determine si maximiza o si minimiza.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Ahí es donde usted va a determinar este tipo de de situaciones y las restricciones.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces usted va a entender eh las limitaciones que se pueden presentar en el en el problema y usted la identifica teniendo en cuenta qué es lo que le piden.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Qué es lo que le piden?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Ahí es donde usted va a determinar cómo va a tener las restricciones.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Listo?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, condición de lineal.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Las variables nunca tienen exponentes eh a la dos.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí. Es decir, no estamos hablando de de restricciones polinómicas de mayor grado como en estas, ¿sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: que tienen este tipo de comportamiento, sino que nosotros nos vamos a a enfrentar a problemas lineales, es decir, de grado uno, no tienen eh mayor grado de mayor grado uno, son lineales.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, vamos a empezar con un ejemplo para que ustedes me vayan entendiendo y van a darse cuenta que no es tan difícil.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, noten acá dice ejemplo resuelto, lectura de un modelo.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, el model A, ¿qué nos pide acá el ejemplo?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Maximizar.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Acá ya no tenemos un problema.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Acá ya no tenemos un problema.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Tenemos una Ya no lo está dando, ya nos está diciendo el problema maximice.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces usted no se preocupa si tiene que maximizar o si tiene que minimizar.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Ahí ya le están diciendo maximice.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Normalmente eh en este tipo de ejercicios, cuando usted le piden maximizar o minimizar, usted lo pone de esa manera.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces usted dice, "Yo quiero eh maximizar." Sí.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: y coloca su función objetivo que no se en este caso es 12 productos del producto 1 + 18 del producto 2. ¿Sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Usted coloca acá que quiere maximizar o si quiere decir que minimizar, entonces usted normalmente pone min y la función objetivo y coloca lo que corresponde al ejercicio, pero ya lo vamos a ir mirando con con más detalle más adelante,
+YEFERSON ALEXIS SALAMANCA RAMIREZ: pero normalmente se escribe primero si se maximiza o si se minimiz.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Borramos esta parte acá.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Es mejor en el tablero.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Ya ahorita escribimos más bien el tablero.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Listo.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Y noten acá que esta función objetivo está sujeta a unas restricciones.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces acá dice la variable 1 más dos veces la variable 2 debe ser menor o igual a 14. ¿Qué es eso para nosotros ahorita?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Nada.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí. O sea, no está en un problema, no está relacionado en un contexto, pero es una restricción.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Y cómo se las identifica?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Porque está diciendo acá esto, acá sujeto a.
+00:50:00
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí. Entonces, primera restricción.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Acá también nos plantean otras otra restricción 3x1 + x2 men o ig a 18 y la restricción que ustedes siempre deben poner en el parcial, en el quiz y este tipo de este ejercicios, pues que la variable tiene que ser positiva,
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Porque estamos hablando de productos, ¿sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Y pues en la realidad estamos no hablando de productos negativos, sino son productos positivos.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, ¿cuál es muy posiblemente preguntas del quiz?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, le dan este ejercicio, le dan su función objetivo, ¿sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Le dan estas restricciones y entonces le preguntan, identifique variables.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Cuáles son las variables?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Pues son las variables x1 y x2, las que pueden cambiar a lo largo del dominio.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Cuál es su objetivo?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Pues acá ya no lo están dando.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Maximizar Si la función objetivo siempre es a donde queremos llegar.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, en este ejercicio ya no lo están diciendo.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Maximice Z. Entonces ya estamos maximizando.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Cuáles son los coeficientes?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Cuando nosotros hablamos esto si ya es un poquito más de álgebra, pero bueno, de pronto para recordar, sí, nosotros hablamos de álgebra cuando hablamos de parte literal y hablamos de letras X, Y, Z, sí, cualquier letra que usted considere.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces a esto normalmente enora se le llama la parte literal, pero a la parte literal siempre la acompaña un número.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí, ese número es a lo que se le llama el coeficiente.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí, que en álgebra cuando hablamos de una letra que está solita, siempre hay un uno.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Ese uno no se suele poner.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Por qué no se suele poner?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Porque pues 1* x, acá esto es una multiplicación, sabemos que es x, si 1* y sabemos que es y 1* 1000 pues da 1000. ¿Sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, multiplicar por uno es da es da lo mismo.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, por eso este uno no se suele poner.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: O sea, que si de pronto les la función objetivo, no sé, la función objetivo es z1 + 3 x2, ¿sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Y le piden maximizar.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, ¿cuál eh cuál es el objetivo de esa función?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: A, maximizar Z. Sí, vamos a maximizar Z. ¿Qué problema?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: No sabemos ahorita, ahorita no nos están diciendo qué problema ni qué es.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Eh, ¿cuáles son los coeficientes?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Pues sabemos que acá este es el coeficiente uno, es el número que acompaña la parte literal y en este caso será tres.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Esos serían los coeficientes que acompañan a la función objetiva, que en este caso son 12 y 18, que corresponden al 12 y al 18. ¿Cuáles son las restricciones principales?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Principales.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí. Noten que son las restricciones principales.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Cuáles son?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Cuántas son?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Dos.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Son dos.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Hay dos restricciones.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Cuáles son las restricción de no?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Bueno, a esta general que yo les digo que por lógica se pone es la que le llama la no negatividad.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Y cuál es?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Pues que x1 y x2 es mayor o igual que 0. Esto es importante ponerlo.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Si usted no lo pone, pues estaría diciendo que entrarían productos negativos, lo cual es ilógico.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Muchos de estos problemas nos piden eh hallar el valor de Z. Imagínense que Z es, no sé, eh ganancia de su empresa durante 8 años.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces acá por eso le dicen susti.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Uy, suponga que eh el x1, si el x1 y el x2 le dan el x1, el x1 es 3 y acá le están diciendo que el x2 es 4. Más adelante usted es el que tiene que hallar esos x,
+YEFERSON ALEXIS SALAMANCA RAMIREZ: pero bueno, acá les están dando los los x.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, pues sencillamente le están diciendo, sustituya y calcule el valor de Z. ¿Cómo lo calcula?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Pues acá lo está diciendo, ¿no?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Aquí.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Venga, ponemos esto acá.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí. Entonces, nosotros tenemos acá nuestro Z, que es nuestra función objetivo y dice que es 12 * x1 + 18 * x2.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Si en el quiz o en el parcial dice reemplace sabiendo que pues x1 es igual a 3 y que x2 es ig a 4. Pues si usted dice, "Ah, bueno, z = a 12, esto recuerde que es multiplicar." Esto es multiplicar.
+00:55:00
+YEFERSON ALEXIS SALAMANCA RAMIREZ: No se suele poner ese puntico, pero eso es multiplicar.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Cuándo diríamos que sumar?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Si estuviera así o si estuviera eh así.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí. Pero como está así de esta manera, estamos diciendo que está multiplicando.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces 12 que multiplica x1, que en este caso x1 es 3, ¿cierto?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: + 18 que multiplica x2 que en este caso es 4. Z = a 36 y 8 * 4 32 72. sumamos esa cantidad y obtenemos el valor de Z. Sí,
+YEFERSON ALEXIS SALAMANCA RAMIREZ: que es es en este caso el resultado.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Preguntas hasta ahí.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Bien, vamos
+BRAYAN SMITH BERNAL PARRA: Profe, o sea,
+YEFERSON ALEXIS SALAMANCA RAMIREZ: bien.
+BRAYAN SMITH BERNAL PARRA: las restricciones como tal siempre nos las dan, no es que nosotros las saquemos.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Eh, no, no es así.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Eh, digamos que para este primer momento eh se las están dando, pero la idea final es que ustedes a través de un problema saquen esas restricciones.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: O sea, ustedes ustedes tienen que establecer la función objetivo, tienen que establecer las restricciones, ¿sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Y también tienen que hallar su Z. ¿Cuánto vale su Z?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Digamos que eh para este primer momento yo ya le estoy dando la eh la función objetivo, le estoy dando las restricciones y pues le estoy diciendo cuál es el valor de x1 y cuál es el valor de x2.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Pero pues eh por qué lo pongo porque es importante que ustedes entiendan qué son las variables, cuál es la función objetivo, cuáles son los coeficientes, cuáles son las restricciones, que es la restricción o negatividad.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí, es como para que vayamos entendiendo de qué estamos hablando.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Listo?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Mm.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Listo.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sigamos.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, bueno, entra esta parte, maximizar o minimizar, que era lo que nos decía la compañera.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí. Entonces, me gustaría a través del chat que ustedes respondan, no teman equivocarse.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, coloquen en el chat, caso A maximiza, caso B minimiza.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, yo lo leo y ustedes lo ponemos un 30 segundos y ustedes responden.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, caso A, ventas, ganancia de 8 pesos o 8 por cuaderno y eso está relacionado con una variable que es X1 y 14 por la agenda.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí. Entonces, eh, escriba la función objetivo.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Cuál sería?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: No la si quieren escríbanla, traten de escribirla ahí.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Cómo creen ustedes que se escribiría la función objetivo?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Y si es maximizar o si es minimizar.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Y el caso B, eh, costo de 20 pesos por envío, que corresponde a X1 y 35 pesos por envío nacional.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, ¿cuál sería la función objetiva?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: 30 segunditos.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Lo leo acá a través del chat.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Bueno, vamos a ver quién se anima.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Listo.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Ahí Javier dice, "Caso A, maximizar." Eh,
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Brian dice, "La función, colocaste la función objetivo." Muy bien.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Maximizaste.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Listo.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Muy bien.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Excelente.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Eh, Johana, el caso A es maximizar.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Listo?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Y el caso B?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Qué piensan del caso B?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Dice, "Costo de $ por envío y costo de 35 por envío nacional. O sea,
+YEFERSON ALEXIS SALAMANCA RAMIREZ: hay un costo ahí.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Qué queremos hacer nosotros?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: B, minimizar.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Eso.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Muy bien.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Listo.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Vamos entendiendo.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Listo.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Muy bien.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Listo.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, a ver.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Muy bien.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, obviamente acá estamos.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: hablando de una ganancia, ¿cierto?
+01:00:00
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, si yo les pido en el parcial, entonces usted coloca, "Ah, profe, acá es maximizar, ¿cierto? Y nuestra función objetivo será esos $8 por la variable x1
+YEFERSON ALEXIS SALAMANCA RAMIREZ: más los $14 por la variable x2." ¿Sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, es lo que preguntaba el compañero.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: "Ah, profe, ¿usted nos da la función objetivo y nos da las restricciones?" No,
+YEFERSON ALEXIS SALAMANCA RAMIREZ: yo ustedes a través de un problema colocan su función objetivo y me determinan si maximizan o minimizan.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Costo de transporte.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Ah, bueno, necesito enviar algo y pero me cuesta $2, ¿cierto?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Y y me cuesta $35.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Pues no, yo necesito minimizar el costo, ¿cierto?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces necesito minimizar mi función objetivo, ¿cierto?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: que será los $20 por la variable x1 + los $35 por la variable 2. Y ya vamos entendiendo que se trata de la función objetiva.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Muy bien.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Acá hablamos de los signos y pues les puse esto para que como para que es uno a veces cuando tiene un manera de entender el problema pues lo aplica.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces como que de esta manera ustedes pudieran entender cuándo poner una cosa y cuándo no.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, noten acá que si el problema, por ejemplo, hablando de las restricciones, listo, estamos hablando de las restricciones, si en el problema les dicen, por ejemplo, eh, tengo tantos productos, tan, tan, tan, tan,
+YEFERSON ALEXIS SALAMANCA RAMIREZ: y como máximo y y después otro problema ta ta ta, no puede superar o tanan habla de los productos y dice disponible, máximos disponibles.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí. Entonces estamos hablando de menor o igual porque cuando estamos hablando de las restricciones tenemos que poner este tipo de simbología.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí, recordemos que esta significa menor o igual y esta significa mayor o igual.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, por ejemplo, acá miren, presupuesto máximo de 150, presupuesto máximo.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí, hay un presupuesto máximo de 150. Sí. Entonces, obviamente, ¿qué tendríamos que poner acá?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Pues ponemos nuestra función objetivo.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Obviamente acá ya nos están poniendo el problema.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Ya no Lo están colocando cinco por la variable.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: No sabemos ese cinco porque no tenemos el problema.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: + 10 * x2 y menor igual.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí, como máximo.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí, como máximo.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: No puedo superar ese 150. Puede ser menor.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Puede ser menor a 150 o puede ser igual a 150, pero como máximo 150. No puede ser 151. Entonces, si aparece esa palabra como máximo o no supera o disponible,
+YEFERSON ALEXIS SALAMANCA RAMIREZ: pues ponemos este tipo de simbología.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Preguntas hasta ahí.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Bien.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Listo.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Y como mínimo, ¿sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, eh entonces le piden a usted eh entonces aparecen palabras como al menos.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí. como mínimo por lo menos.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí. Entonces, pues coloca este mayor igual, ¿sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Por lo menos 20 unidades, o sea, puede ser 20, pero no puede ser menor que 20. Entonces es mayor o igual a 20. Sí. Listo.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Muy
+ALFONSO GALEANO CONDE: Ahí entrarían los rangos,
+YEFERSON ALEXIS SALAMANCA RAMIREZ: bien.
+ALFONSO GALEANO CONDE: ¿verdad?
+ALFONSO GALEANO CONDE: digamos, ese eh menor o igual a 20 es lo mismo que decir, digamos, por ejemplo, entre 10 y 20, eh, o sea, eh, se estaría dando todo un rango Exacto.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Esa condición.
+ALFONSO GALEANO CONDE: Pero si yo quisiera poner un rango menor, como el ejemplo que te dije, entre 10 y 20, digamos, esa condición,
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí,
+ALFONSO GALEANO CONDE: ¿cómo la cómo la Sí,
+YEFERSON ALEXIS SALAMANCA RAMIREZ: estableces en el problema.
+ALFONSO GALEANO CONDE: señor, cómo la ahí en la simbología?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí,
+ALFONSO GALEANO CONDE: Yeah.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: sí.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: No, ahí sí digamos que en este tipo de problemas eh te dan ese dato puntual, ¿sí?
+01:05:00
+YEFERSON ALEXIS SALAMANCA RAMIREZ: O sea, este, cuando nosotros hablamos acá de este mayor o igual, nosotros estamos hablando como muy bien tú dices, un rango.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Y qué estamos hablando?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Estamos hablando de un rango de 20 o más.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: O sea, que ahí estamos representando precisamente ese rango.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Eso es lo que nosotros llamamos en matemáticas desigualdades.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí, porque cuando ustedes veían matemática y estaban hablando de ecuaciones, ustedes hablaban que, por ejemplo, esto x es ig 2. Entonces, usted ya sabe que x toma sí o sí el valor de dos, pero no puede tomar otra cosa.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Pero si usted dice x es mayor o igual a 2, entonces usted está hablando de un rango que corresponde a dos tomando dos y por encima de dos.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: O sea, que cuando tú pones este tipo de simbología, estás abarcando todo.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: todos esos posibles, todos esos posibles valores mayores a 20, sí, que empezamos desde 20 porque nos lo da el problema, ¿sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Pero digamos que cuando lo establecemos de esa manera, estamos cogiendo todas esas posibles eh combinaciones que pueden darse eh debido a esa restricción.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Sí fui claro?
+ALFONSO GALEANO CONDE: Sí, profe.
+ALFONSO GALEANO CONDE: Muchas gracias.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Listo.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Bien, listo.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Eso como para entender un poquito el tema de de restricciones.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, la no negatividad, no vuelvo y hago hincapié de esto porque esto les puede afectar la nota.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Si usted no agrega la restricción de no negatividad, no tendría sentido porque no estamos hablando de productos negativos.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Ahora hablemos de este.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Miren entonces eh soluciones factibles.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: No todos los zas cumplirán con las restricciones y lo vamos a ver a través de este ejemplo.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces supongan que acá nos dan nos dicen maximice, nos dan esta función objetivo, nos dan esta restricción R1 y nos dan esta restricción R2.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces voy a poner esto acá porque a veces para rayar es mejor aquí.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Listo.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, eh entonces imagínese que ustedes encontraron ciertos puntos factibles, que fue que es este y qué es este.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí, soluciones, o sea, soluciones para x1 y para x2.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces para, supongan que para x1, ¿sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, tienen que vale 2 y para x2 tienen que vale 5 y tienen otra solución, otra posible solución y es que x1 puede tomar valer 4 y x2 puede valer 3. ¿Sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces le dicen, "Pruebe, pruebe cuál de las posibles eh soluciones eh serían correctas." Y entonces nosotros nos vamos a las restricciones.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces nos vamos a las restricciones.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, noten que la restricción uno es que x1 más x2
+YANIRA MILENA RONCANCIO HERNANDEZ: Ya me enorqueo.
+YANIRA MILENA RONCANCIO HERNANDEZ: Yeah.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: debe ser menor o igual a 8. Entonces nos dicen acá, entonces x1 vale 2 + x2 vale 5 menor o igual a 8. Seguimos.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Cuánto es 2 + 5?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: 2 + 5 es 7. 7 es menor o igual a 8. Sí. Si cumple.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Es factible.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí, es una posible solución.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Ahora miremos con la otra solución que tenemos acá.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, volvemos y hacemos lo mismo.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, volvemos y cogemos a x1, que en este caso sería 4. Lo sumamos con x2, que en este caso sería 3, eso va 7, ¿cierto?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, en este caso, 4 + 7 es menor o igual a 8. ¿Sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: 7 es menor o igual a 8, entonces también es una posible solución.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces noten que nosotros podemos revisar y y mirar si cumple o no cumple.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Ahora miremos la siguiente restricción, la restricción dos.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, la restricción 2 nos dice que es 2 * x1 + x2 debe ser menor o igual a 10. Entonces, vamos con la primer solución.
+01:10:00
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces sería 2 que multiplica x1, que en este caso es 4 + x2.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: X2 en este caso es 5, ¿sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: menor o igual a 10. Entonces, revisamos 2 * 4 es 8 + 5 menor o igual a 10. ¿Cierto?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Si estamos bien ahí o no.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Creo que me equivoqué porque los puntos es dos y
+ALFONSO GALEANO CONDE: Sí, profe.
+ALFONSO GALEANO CONDE: Es en la primera es dos.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: 5. La primera es dos.
+ALFONSO GALEANO CONDE: Exacto.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Eso.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Gracias.
+ALFONSO GALEANO CONDE: Correcto.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Gracias.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: La primera es dos, ¿cierto?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces acá dos y en este caso sería cuatro.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí. Entonces es 9 es menor o igual a 10. Sí, sí cumple.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Y ahora verificamos la otra que sería ahí sí sería el 2 por el 4 + 3, ¿cierto?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Menor o igual a 10. Entonces, a X sería 8 + 3 menor o igual a 10. 8 + 3 es 11 y 11 no es menor o igual a 10. Entonces, en este caso no cumple.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí, ahí es donde nos está diciendo cuál cuál es factible y cuál no es factible.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: En este caso, esta no sería factible.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Qué hacemos?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Pues en nuestra función objetivo solamente evaluamos la que cumple.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí, que en este en este caso cuál sería el valor de 2 y el valor de 5. Este estos valores de x1 y x2 son los que sí cumplen en estas dos restricciones.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Por lo tanto, esta es la que reemplazamos en nuestra función objetiva.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Acá sería 6* x1, que sería 2 + 10 * x2.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: que sería cinco y nos da el valor de Z. Preguntas hasta acá.
+ROBERTO JOSE FELIZZOLA SAUCEDO: No, ninguna, profe.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Muy claro.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Listo.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, eh digamos que para la formulación guiada para resolver este tipo de ejercicio, entonces el paso uno, definir las variables, el paso dos, escribir la función objetivo, decidir si usted va a maximizar o si usted va a
+YEFERSON ALEXIS SALAMANCA RAMIREZ: minimizar eh costo o gasto.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: dependiendo lo que usted necesite y añadir las restricciones, sin olvidar la restricción de no negatividad.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Esto lo podemos ver en un problema, en una tabla eh como esta.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Digamos que así es que puede pasar en el parcial donde miren que acá les dice en un taller se fabrica pepisas.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, X1 es utilidad 30 y y escritorio X2 utilidad 60. Sí. Entonces ahí tenemos nuestro nuestro ejemplo.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Ya lo ponemos acá.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Listo.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Acá un taller fabrica.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Será maximizar o minimizar?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Qué necesita él?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Si es utilidad.
+YANIRA MILENA RONCANCIO HERNANDEZ: Profe.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Maximizar.
+ALFONSO GALEANO CONDE: Yo creería que maximizarse.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Vamos a maximizar la utilidad.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Necesitamos como taller fabricar, fabricar y sacar utilidad.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Digamos que acá podríamos agregar otra otra fila, ¿sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Eh, donde la utilidad para la variable x1 es de 30, ¿cierto?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Y la el valor para la variable dos es de 60. ¿Sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Y acá podríamos decir, necesitamos maximizar porque necesitamos sacar mayor utilidad de los productos que estamos vendiendo.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, eh, ¿cuáles son las variables?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, si que acá en la presentación les decía, bueno, defina las variables, describa la función objetivo y plantee las restricciones.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, primero usted se va por las variables.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Ah, bueno, llama a X1, que la repisas, ¿cierto?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: y a X2 los escritorios.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí, ese sería el orden.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Cuál es el objetivo?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Ah, maximizar.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Coloca su función objetivo.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: En este caso, ¿qué sería?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Pues $30 de la variable X1 + $60 de la variable 2. ¿Cuáles son las restricciones.
+01:15:00
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Noten acá, miren que acá dice tiempo.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Esto es 24 horas.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí, 24 horas disponible.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Acá nos están diciendo disponible.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Disponible.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Y creo, venga, miramos si acá entre disponible, mire, disponible.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Sí v?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces si de pronto usted está confundido, uy, será menor o igual y porque eso cambia todo.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Menor igual, mayor o igual.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Pues quédese por esta tablita.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Menor, igual.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, ah, disponible.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, menor o igual.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, ¿cuáles serán las restricciones?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Pues será dos, mire, dos para el corte.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: 2 de la variable x1, ¿cierto?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Más 3 de la variable x2 debe ser menor o igual a 24. Sí, ese es el máximo tiempo.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: No me puedo pasar de 24 horas.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, 2 * x1 + 3 * x2 men o ig 24. Ahora, para elijado, para el lijado.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, uno, noten que acá el uno no aparece, pero es por lo que les decía, no aparece el uno ahí.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: 1 de la variable x1 + 2 por la variable 2 debe ser tiempo disponible menor o igual a 14 lijado.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: X1 mayor o igual a 0, x2 mayor o igual a 0. Sí. Preguntas de esto.
+ALFONSO GALEANO CONDE: Sí,
+ROBERTO JOSE FELIZZOLA SAUCEDO: Ninguna.
+ALFONSO GALEANO CONDE: profe,
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí.
+ALFONSO GALEANO CONDE: si quiere el compañero y yo luego y luego sigo yo.
+ROBERTO JOSE FELIZZOLA SAUCEDO: No, yo decía que por mi parte ninguna.
+ROBERTO JOSE FELIZZOLA SAUCEDO: M.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Ah,
+ALFONSO GALEANO CONDE: Okay.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ok.
+ALFONSO GALEANO CONDE: No, profe, qué pena.
+ALFONSO GALEANO CONDE: un poco para entender este ejercicio, ese donde dice corte dos y corte tres es como la frecuencia, profe, o a qué se refiere, digamos,
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí,
+ALFONSO GALEANO CONDE: esa variable ahí.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: sí, digo,
+ALFONSO GALEANO CONDE: Yeah.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: es que digamos de la variable hay dos, hay dos, pero pueden variar, ¿sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: O sea, es que este x1 es el que varía, ¿sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Y hay dos, ¿sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Pero varía en función de la variable x1.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, como estos son los que varían, ¿sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, por eso es que lo ponemos dentro de la restricción.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, en un inicio hay 2 de x1 + 3 de x2 y debe ser menor o igual a 24, donde ese x1 y x2 pueden variar a lo largo del problema.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Digamos que este estos coeficientes siempre te los van a dar en el problema, ¿sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: O sea, no es que tú te los vas a inventar, tienes que poner el nombre, le das valor a las variables y una vez tenido las variables, coloca las restricciones teniendo en cuenta la tabla que te dan, que acá te está diciendo corte 2 de x1 3 de x2,
+YEFERSON ALEXIS SALAMANCA RAMIREZ: donde 2 de x1, este x1 varía con función Yeah.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: al dominio que podemos hablar del problema.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí, ahí estamos colocando las restricciones con en función del problema que está ahí, pero estos valores siempre te los van a dar.
+ALFONSO GALEANO CONDE: Ah, listo, profe.
+ALFONSO GALEANO CONDE: Es decir, cuando estemos haciendo entonces nuestro planteamiento también es bueno eh digamos
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Y
+ALFONSO GALEANO CONDE: parametrizar esos valores de esta manera, ¿cierto?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: sí,
+ALFONSO GALEANO CONDE: En una tabla así similar a esta.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: señor.
+ALFONSO GALEANO CONDE: Listo, profe.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Eh, de todas maneras eh en el taller, sí, que está acá, sí, este es el taller que les va a permitir ahí afianzar.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Noten que acá, por ejemplo, está la función objetivo, está unas restricciones.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, yo les pido eh cuáles son las variables de decisión, cuál es la eh si es maximizar, si es minimizar, eh cuántas restricciones tiene el modelo, ¿sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Eh, ¿cuánto vale Z si X vale 2 X?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Y más adelante acá hay una tablita.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí. Entonces, más o menos, ¿sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: O sea, se les va a dar el número y en las variables que corresponde disponibl.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Miren que es muy parecido.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Y pues la idea es que tanto en el quiz como en el parcial no les vaya a salir cosas diferentes a lo que pues les estoy explicando.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí, la idea es que hagan el taller porque esto de pronto sí va a salir, pero pues eso no es para entregar.
+ALFONSO GALEANO CONDE: Muchas gracias, profe.
+ALFONSO GALEANO CONDE: Yeah.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Listo.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Bueno, listo.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, bueno, ahí ya está.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Eh, estamos acá.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Acá eh tenemos otro.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí. Entonces, en un laboratorio compro frascos, compro y compro cajas a tanto.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí, requiero al menos, al menos.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, ese al menos mira que aparece.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Si usted está confundido con ese al menos sí es mayor o igual.
+01:20:00
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, ¿dónde estamos?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Acá al menos eh 20 insumos, o sea, puede ser 20 o más eh en total y mínimo seis frascos.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Noten que en el anterior salieron salieron dos restricciones, una para corte y otra para alijado.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí, una para corte y una para alijado.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Pero noten que cuando vamos a modelar este ejercicio solo aparece una restricción.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí, que es cuál.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Pues obviamente esta que sea 20, al menos 20. Sí. y aparece esta que dice que eh y mínimo seis frascos.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Mínimo seis frascos.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, tenemos nuestra función objetivo, que son las 3 * x1 + 8 por x2.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Tenemos obviamente el x1 + el x2, ¿sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Eh, igual a 20, ¿sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Porque acá dice requiere al menos 20 insumos en total.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: En total, o sea, el producto uno, la variable uno más la variable dos.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Y colocamos nuestras restricciones.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Y otra restricción que dice mínimo seis frascos.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, ponemos también nuestra eh restricción de no negatividad y colocamos nuestra función.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Hm.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Traduce y verifica al instante.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Pues esto era para eh colocarán en el chat.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: A ver si lo hacemos en un minutico.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces eh no superar 40 horas entre x1 y x2.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Factibilidad.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Eh, el punto 3.4 cumple con 2x1 + x2 men o ig 9 y esta que es despeje de despeja x2 en la recta x1 + x2 = 10. Entonces,
+YEFERSON ALEXIS SALAMANCA RAMIREZ: revísenlo y miramos a ver si alguien de pronto coloca uno y la respuesta dos y la respuesta tres la respuesta.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: A ver, miramos.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Listo.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Excelente.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Muy bien, Alexis.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Muy bien.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, acá, ¿cuál sería?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Hm.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Acá sería x1 + x2, ¿cierto?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: No supera 40 horas, no puede superar.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces tiene que ser menor igual a 40, ¿cierto?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: No puede superar a 40. Fatibilidad de 3.4.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces 2 x1 + x2 menor o igual a 9. Entonces sería 2 * x1 que vale 3 + 4 que vale x2 debe ser menor o igual a 9. Esto sería 6 + 4 que eso es 10.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: 10 es menor.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: igual que no.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces no es factible, ¿cierto?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Y este que tenemos a veces tendrán que despejar.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces bueno, acá no sé si me deje.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: A ver, acá X1.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Venga, lo ponemos acá.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: tenemos x1 + x2 = 10 y nos piden despejar x2.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, x2 debe quedar solo porque es el que va a quedar despejado.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sería igual a 10 - x1.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Este sería el despeje.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Eso es lo que más o menos nos pide ahí.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Acá coloco más o menos los errores que podemos estar cometiendo para que los tengamos en cuenta.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Eh, usar bien el el tema de la desigualdad, eh la factibilidad, ¿sí?
+01:25:00
+YEFERSON ALEXIS SALAMANCA RAMIREZ: verificar todas las restricciones primero, no solo una, y decir, "Ah, no, esa sí es factible, entonces ya me voy." No,
+YEFERSON ALEXIS SALAMANCA RAMIREZ: eh, la no negatividad, no poner la no negatividad y no indicar si maximiza o minimiza.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Ya tenemos un ejemplo como LAP, que yo creo que lo veremos la próxima clase.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Lo que les digo es que pues vayamos mirando eh cómo entrará más la y con eso pues hacer algunos ejemplos con esto para poderlo para poderlo revisar.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Eh, también estaré subiendo el taller y eh para que lo revisen y lo vayan desarrollando.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: No sé si hay alguna duda.
+ALEXIS DUBAN ROMERO CORREA: Profe, una pregunta.
+ALEXIS DUBAN ROMERO CORREA: ¿Tú nos compartes esa
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí,
+BRAYAN SMITH BERNAL PARRA: Profe,
+YEFERSON ALEXIS SALAMANCA RAMIREZ: sí.
+ALEXIS DUBAN ROMERO CORREA: presentación?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: La presentación y el taller se los comparto máximo mañana.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Hoy si no demenme por ahí una horita y yo lo
+BRAYAN SMITH BERNAL PARRA: profe,
+ALEXIS DUBAN ROMERO CORREA: Ah.
+ALEXIS DUBAN ROMERO CORREA: M.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: subo.
+BRAYAN SMITH BERNAL PARRA: pero entonces el puesto tomaría en cuenta esta clase porque ya la otra la tendríamos pues hasta el viernes y entiendo que ya el lunes arrancaría el quiz,
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí, señor.
+BRAYAN SMITH BERNAL PARRA: o sea,
+YEFERSON ALEXIS SALAMANCA RAMIREZ: O sea, ¿cuál es su pregunta, Brian?
+BRAYAN SMITH BERNAL PARRA: o sea, lo que vayamos a tener, lo que vayamos a ver en la clase dos de entra dentro del quiz.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: No, no entraría dentro del quiz.
+BRAYAN SMITH BERNAL PARRA: Ah, listo.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: No entraría dentro del quiz porque ustedes durante la semana van a desarrollar el quiz.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, la idea es que lo que veimos hoy, eh,
+YANIRA MILENA RONCANCIO HERNANDEZ: Profe,
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Yanira,
+YANIRA MILENA RONCANCIO HERNANDEZ: yo te quería preguntar, ¿y esta clase no la podemos ver más temprano otro día?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: no, la verdad solamente tengo Pues de todas maneras sí.
+YANIRA MILENA RONCANCIO HERNANDEZ: Uy, profe, porque yo te digo, yo sí te digo algo.
+YANIRA MILENA RONCANCIO HERNANDEZ: Esta clase,
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí.
+YANIRA MILENA RONCANCIO HERNANDEZ: este tema está bien pesado.
+YANIRA MILENA RONCANCIO HERNANDEZ: Imagínate, a las 9 de la noche llega uno cansado de trabajar y pues la verdad sí, yo la verdad soy muy honesta, profe.
+YANIRA MILENA RONCANCIO HERNANDEZ: Esta clase está
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí, sí, no, tranquila, ¿no?
+YANIRA MILENA RONCANCIO HERNANDEZ: pesadilla.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Y pues digamos que los temas son un poquito pesados, sí, la verdad son un poquito,
+YANIRA MILENA RONCANCIO HERNANDEZ: Tantes cosas.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: pero interesantes también interesantes, pero de pronto la ventaja que ustedes tienen de virtualidad es que, como les digo, ustedes pueden ver la grabación y la ven de pronto un poquito ya más descansadito, la repasan nuevamente.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: De pronto si tienen dudas está el enlace de de dudas que es a las 5, entonces te puedes conectar y yo con mucho gusto también trato de orientarte por ese medio.
+YANIRA MILENA RONCANCIO HERNANDEZ: Da spus Yeah.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Bueno, entonces eh muchas gracias por el acompañamiento en esta noche, un abrazo y que puedan descansar, que estén muy bien.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Hasta luego.
+AURA ALEJANDRA PULIDO ALVAREZ: Gracias,
+CESAR AUGUSTO NOVAL: Vale,
+AURA ALEJANDRA PULIDO ALVAREZ: profe.
+CESAR AUGUSTO NOVAL: profe.
+CESAR AUGUSTO NOVAL: Gracias.
+LINA JULIETH ALAGUNA CASAS: Gracias.
+LINA JULIETH ALAGUNA CASAS: Buenas noches.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Hasta luego.
+JAVIER ALEXANDER BOTELLO AGUILAR: Gracias.
+ALEXIS DUBAN ROMERO CORREA: Yeah.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Que se chao.
+ALFONSO GALEANO CONDE: Gracias,
+BRAYAN SMITH BERNAL PARRA: Gracias.
+DIANIA YURIDIA MARIN PAYOMA: Muchas gracias,
+ALFONSO GALEANO CONDE: profe.
+JHESSIC JOSE FLORESESCALANTE: Yeah.
+DIANIA YURIDIA MARIN PAYOMA: profe.
+BRAYAN SMITH BERNAL PARRA: Yeah.
+DIANIA YURIDIA MARIN PAYOMA: Hasta luego,
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Hasta luego.
+DIANIA YURIDIA MARIN PAYOMA: compañeros.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Que est bien.
+DIANIA YURIDIA MARIN PAYOMA: Chao,
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Hasta
+DIANIA YURIDIA MARIN PAYOMA: profe.
+OSCAR JAVIER RODRÍGUEZ GONZÁLEZ: compañero.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: luego.
+La reunión finalizó después de 01:49:30 👋
+Esta transcripción editable se generó automáticamente y puede contener errores. Los usuarios también pueden cambiar el texto después de que se cree.

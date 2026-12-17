@@ -1,0 +1,903 @@
+﻿Investigación de operaciones aku-zwvk-jpd
+Asistentes
+ADRIANA YOLANDA SALAZAR REVELO, ALEXIS DUBAN ROMERO CORREA, ALFONSO GALEANO CONDE, ANDREA VERÓNICA CASTELBLANCO URREGO, ANDRES FELIPE BUSTAMANTE GOMEZ, ÁNGELA MARÍA SARRIÁ REINA, ARIEL CRUZ, AURA ALEJANDRA PULIDO ALVAREZ, CARLOS ARTURO VILLAMIL CIFUENTES, CESAR AUGUSTO NOVAL, DANIELA ALEJANDRA SANCHEZ RUEDA, DEYBER JOHAN ALZATE LONDOÑO, DIANIA YURIDIA MARIN PAYOMA, FREDY ALBERTO GARCÍA TABARES, GUSTAVO ADOLFO ROJAS CARDOSO, HÉCTOR FABIO GÓMEZ CASTILLO, JAVIER ALEXANDER BOTELLO AGUILAR, JHESSIC JOSE FLORESESCALANTE, JOHANS JURHEILER VILLANUEVA PINEDA, JOHN ELMER PUIN CUESTO, JORGE LUIS TRILLERAS DIAZ, JUAN DAVID QUIMBAY MARTINEZ, JUAN DAVID ROJAS CARDOSO, JULIÁN SANTIAGO SANTOS CASTRO, KARINA ANDREA DÍAZ MATEUS, KATHERIM ORTEGA VALDERRAMA, LEIDY VIVIANA GARCIA MORENO, MANUEL GUZMÁN YARA, MARIA FERNANDA URREA BALLESTEROS, MARTHA INES SALINAS, NINI YOHANA CASTRO PEÑA, OSCAR JULIAN SILVA PAEZ, Presentación de YEFERSON ALEXIS SALAMANCA RAMIREZ, RUBIELA CAICEDO BRAND, YANIRA MILENA RONCANCIO HERNANDEZ, YEFERSON ALEXIS SALAMANCA RAMIREZ
+Transcripción
+00:05:00
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Buenas noches, muchachos.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Me escuchan?
+JAVIER ALEXANDER BOTELLO AGUILAR: Buenas noches,
+YANIRA MILENA RONCANCIO HERNANDEZ: Yeah.
+JAVIER ALEXANDER BOTELLO AGUILAR: señor
+JHESSIC JOSE FLORESESCALANTE: Buenas noches,
+ALEXIS DUBAN ROMERO CORREA: Buenas noches.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Buenas noches.
+DIANIA YURIDIA MARIN PAYOMA: compañeros.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Espero se se encuentren muy bien todos.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Eh, bueno, quisiera eh dar inicio con una aclaración eh frente
+JHESSIC JOSE FLORESESCALANTE: Profe, qué pena, disculpe,
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Pues
+JHESSIC JOSE FLORESESCALANTE: se escucha muy bajito el sonido.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: me confirman el sonido.
+DIANIA YURIDIA MARIN PAYOMA: Eh, yo lo escucho bien, profe.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Ah, bueno, entonces sí ya debe ser el audio tuyo porque tengo pegado el micrófono acá.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, sí, de pronto es eso.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, quisiera hacer una aclaración eh frente al a al grupo ACA.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí. eh frente al proyecto final que ustedes tienen que entregar, porque eh uno de ustedes me escribió que que como ya no se iba a hacer ese tema de la integración de los grupos, eh que si había necesidad de mandarme un correo enviándome los integrantes.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ustedes me puse a analizar y para practicidad de todos eh vamos a hacer a hacer lo siguiente.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Eh acá voy a entrar como el rol de ustedes como estudiante.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Esta es la interfaz que ustedes se encuentran en la clase.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí. Eh, las especificaciones del proyecto que tengan en cuenta que tiene un peso considerable está en el tema siete, si no estoy mal.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí, en el tema siete están las instrucciones del ACA, tanto para el grupo P05 como para el B07, no recuerdo bien el nombre de la otra, está en lo mismo y está este nuevo esta nueva página que les creé acá.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí. Tengan muy presente lo que les voy a decir aquí, ¿sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Para que lo hagamos de manera ordenada.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Ustedes le van a ustedes no, el líder, o sea, el grupo se conforma por cuatro estudiantes o tres, ¿cierto?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: El líder de ese grupo eh va a inscribirse acá.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí, le da clic acá y acá les va a salir este cuadro de diálogo.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Cómo inscribirse.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Ahí dice solo el líder del equipo debe hacer la inscripción.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Eh, buscar un código de grupo que aparezca como disponible.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Cuál es ese código de grupo?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Pues G01, G02, G03.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí. Eh, venga, les comparto el enlace.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Dónde está?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Que no voy a car enlace.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: El enlace está acá, miren, acá donde dice enlace, si ustedes le dan click ahí, esto está en la NUI y yo ya bloqueé algunas algunas hojas de cálculo para que no las editaran y que ustedes tuvieran en cuenta no
+YEFERSON ALEXIS SALAMANCA RAMIREZ: sobrescribir el de otro compañero.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: tres.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Este es el grupo uno, este es el grupo dos, grupo tres, grupo cuatro, grupo sí.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Ahí está los grupos que se pueden generar con la cantidad de estudiantes que hay.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Cada grupo escoge un líder.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Ese líder, ese líder es el que va a diligenciar esto.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Qué es eso?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Pues el nombre completo, ¿sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Y el correo institucional.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Noten que si no ha colocado el correo institucional dice incompleto.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Si usted coloca el correo institucional sin punto ni coma, noten que acá para líder mínimo tres, máximo cuatro, usar tu correo institucional exacto, sin espacios.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: No borres ni sobresescribas datos de otros compañeros.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Yo de todas maneras bloqueé esto para que ustedes no pudieran editar.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Yo porque soy el creador lo puedo hacer, pero ustedes se supone que esta parte no la lo único que va a dirigenciar el líder es el nombre completo y el correo institucional.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Ya, esto no lo tiene que diligenciar, esto es para yo poder diligenciar acá y poder llenar esto acá.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí, sencillamente lo único que van a hacer es el líder llena los integrantes del grupo y coloca sin espacios el correo institucional.
+00:10:00
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Eh, importante, el líder tenga en cuenta el código de grupo, ¿sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Tenga en cuenta el G01, tenga en cuenta el G02 o el código de ese grupo, porque más adelante les voy a decir para qué lo vamos a usar.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí, pero sencillamente es solamente eso.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Alguna duda de lo que tiene que hacer acá?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Perfecto.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Cierto?
+CESAR AUGUSTO NOVAL: M.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, eh bueno, vámonos acá donde estamos.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: A ver si me deja devolver.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Listo.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces acá salen las instrucciones.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Eh, registrar.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Bueno, verificar que las columnas de la derecha estén en estado completo.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Eh, anote y guarde el código.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Las reglas acá las pongo.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí. Fecha, límite de inscripción.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: El 16. Estamos a 11, ¿sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: 12, 13, 14, 15, 16. Solamente para poner eso.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: El hasta el 16 eh dejo habilitado ese documento.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí, a esa hora quedará en modo lectura.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Ya en estos momentos está en modo editable.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Pasada esa fecha lo paso a modo lectura.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Eh, y pues para quienes no se inscriban, eh, supongo, yo deduzco que lo harán de forma individual, por ende aplicará la penalización que ya les expliqué en la primer clase.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí, lo dejo todo escrito para que pues estemos todos claros en la información.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Esto con qué fin, con el fin de poder eh revisar un poquito de manera más ordenada sus sus proyectos, porque eh la idea es esa.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, más adelante les voy a dar indicaciones sobre eso.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Eh, no me quiero extender más ahí para no confundirlos.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Listo?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Eso aplica para los dos grupos.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: para que lo tengamos presente.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Bien, ahora sí entrando un poquito en materia, e permítame abro.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Bueno, eh nosotros la vez pasada eh hablamos un poquito sobre el método Simplets, ¿sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: y eh estuvimos hemos venido trabajando eh sobre el tema de las restricciones y hablábamos de unas variables y esas
+YEFERSON ALEXIS SALAMANCA RAMIREZ: variables eh la vez pasada vimos una que eh eran las variables de holgura, ¿cierto?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: variables de holgura que eh pues básicamente trabajaban las restricciones menor igual y que pues estas variables de holgura me permitían me permitían equilibrar el sistema para que quedara con un
+YEFERSON ALEXIS SALAMANCA RAMIREZ: igual y pues resolvimos paso a paso el ejercicio eh de métodos simples cuando teníamos eh restricciones de ese estilo.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Pero yo les decía que también eh no solamente pueden haber variables de holgas, sino también pueden haber variables de exceso y pues ahorita la idea es poderlos trabajar.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sin embargo, antes de eso, pues nosotros hemos venido desarrollando estos ejercicios de manera matemática, con cálculo, que eh es válido y es importante tenerlo claro y en la sustentación de proyectos tendrá su valor eh cuando los estudiantes expliquen.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Veo que dominan el tema, sí, hablan con propiedad y pues las condiciones que hemos hablado de cómo debe presentarse el proyecto.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Pero también hay una manera de encontrar esa solución y ese es el método gráfico.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí, para entender el método gráfico, eh quisiera hacer un pequeño repaso de una de algo de cálculo.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí. Y pues eh vamos a hablar como nosotros estamos hablando de una estamos hablando de optimización lineal, estamos hablando de una función lineal, es decir, de primer grado.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces vamos a recordar un poquito qué es una función lineal.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí, una función lineal, básicamente es una función que se comporta con una recta, ¿sí?
+00:15:00
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Una recta.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Y pues obviamente esta función eh es de grado uno, que fue lo que más o menos vimos la vez pasada.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Pero pues para poder nosotros resolver el método simples por el método gráfico, tenemos que poder saber graficar una función lineal.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Y una función lineal se comporta de la forma y = mx + b.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí, donde m es la pendiente y la pendiente es la inclinación que tiene esta recta con respecto al eje X, o sea, el ángulo que se forma acá con respecto al eje X.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Y B es el punto de corte con el eje Y. Si tienen cualquier duda, me van diciendo, por favor.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, esto esta es la forma general de una función lineal.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Y en la presentación, pues cuando hablamos del método simples, avanzando, el digamos que el método simples lo vamos a ver en tres clases, pero ya la siguiente clase la idea es relacionarlo con problemas y miramos en Excel cómo
+YEFERSON ALEXIS SALAMANCA RAMIREZ: podemos eh también trabajarlo y también si alcanzamos un poquito en más L. Entonces, pues obviamente el día de hoy hablaremos del tema de holgura y exceso.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Seguiremos trabajando el G Jordan, ¿sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Y eh miraremos si alcanzamos a hacer la solución de G Jordan por el método de Malap, porque Malap tiene una función que lo hace y pues sería práctico que lo pudiéramos hacer ahí más que ustedes están trabajando de forma matricial.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, eh rectas en el plano, esa va a ser como eh como nuestra ruta de de trabajo.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Eh vamos a hablar un poquito de cómo graficar eh eh esas funciones lineales.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: hablaremos del método gráfico, hablaremos de la lectura óptima de esa gráfica, o sea, eh qué tan qué tanto podemos leer eso y qué tanto nos sirve a nosotros interpretarlo.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Y hablaremos de las holguras y eh finalizaremos un poquito con el tema de Malap.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, noten esta gráfica, esta función
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Bueno, noten que esta función es una función lineal.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Por qué?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Porque es de grado uno.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí, ese uno no se suele poner.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Por eso cuando se grafica siempre me genera una recta.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Y aunque la forma general de una función lineal es como les mencionaba que era y = a mx + b.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí, noten que acá y la y el igual y el igual m es la pendiente de esta recta.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: En este caso, la pendiente sería dos.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí, sube dos por cada valor y tres es el punto de corte con el eje y.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, 1 2 3. Sí, esta es la forma general de una función lineal y con eso pues normalmente se grafica.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Pero si yo les preguntara a ustedes con cuántos puntos yo puedo generar una recta, ustedes me dirían que con cuántos.
+YANIRA MILENA RONCANCIO HERNANDEZ: con dos profe.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Con dos.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Con dos ya puedo generar una recta, que son los que yo estoy viendo acá.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí. Y hay maneras de poder hallar esos dos puntos.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Y cuáles son esas dos maneras?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Y son las que vamos a aplicar en el método simples.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Pues hacemos y0 para saber dónde corta en x y hacemos x0 para saber dónde corta en y.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Me explico?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, noten acá.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, tenemos la función y = a 2x + 3. ¿Sí?
+00:20:00
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces vamos a hacer, vamos a hacer que y valga 0. Es decir, estamos en el eje y vamos a hacer que y valga er0.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Vamos a hacer que y valga 0. Entonces, si vale 0, es decir, que yo ya tengo un punto acá coordenado.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Recordemos que un punto coordenado tiene coordenadas x coma y.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, yo ya dije, "Profe, voy a hacer y0. Necesito saber cuánto vale x." ¿Sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, como y vale 0, entonces esto quedaría 0 es igual a 2x + 3, ¿cierto?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Y ahora voy a despejar X para saber cuánto vale x, que es el que necesito.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Este TR que es positivo pasa negativo.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿cierto?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Y queda igual a 2x y ese 2 que está multiplicando pasa a dividir.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, x es ig a -3 medios.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Recordemos que yo esto es una igualdad, ¿no?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Por lo tanto, yo lo puedo escribir como normalmente se escribe, que sería x = -3/, o sea, primero la incógnita y después la respuesta.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, yo ya tengo un punto.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Cuál es ese punto?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: -3 medios.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Vamos hasta ahí.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Alguna duda de lo que hice?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Todo listo?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Ahora vamos con el siguiente eh con el siguiente punto.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, ya no voy a hacer a x a y0, perdón, voy a hacer a x0.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, ya x va a valer 0 para saber cuánto vale y yo ya sé que es x vale 0, pero necesito saber cuánto vale
+YEFERSON ALEXIS SALAMANCA RAMIREZ: y entonces cojo la función y ahora x vale 0. O sea, que ¿qué vale?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: 3. O sea, que mi punto mi punto sería 0 com 3 y ya tengo los dos puntos, el primer punto y el
+YEFERSON ALEXIS SALAMANCA RAMIREZ: segundo.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, obviamente tendríamos que saber acá pues preciso se generó una fracción, ¿no?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Pero entonces el primer punto dice que y vale 0 y que x vale -3/.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces acá recordemos acá un ahí como rapidez.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Este es cer y este sería -1, ¿cierto?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Este sería, bueno, hagámoslo más cortico, acá este sería -1, este sería -2.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Partes iguales.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, ese 3/ es negativo, me está diciendo que coja la unidad y la divida en dos partes.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, dos partes iguales, miren, dos partes iguales y que tome tres.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, si yo voy a tomar tres, una, dos, no me alcanza.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: porque debo tomar tres.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, como no me alcanza, vuelvo y parto dos.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Y acá sí alcanza, que sería este.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, Este es -3/2, que es este mismo que está acá, que pues si hacemos la división es -1.5, ¿sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: -1.5, ¿sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Ahí como para recordarles cómo se grafica en fracciones.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Listo?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces tenemos este punto y el otro punto sería 0 en x y 3 en y tenemos dos puntos, por lo tanto trazamos nuestra gráfica.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí. preguntas de cómo graficar una función lineal.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Bien, listo.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Teniendo eso claro, entonces noten acá este ejemplo.
+00:25:00
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces dice eh a aerolf ensamblad de fotografía.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Ah, bueno, entonces ya ese llamamos X1, ¿cierto?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Elementos y de reparto X2 ladrones de fotografía y de reparto.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, ese será nuestra variable X1 y ese será nuestra variable X2.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces acá no nos están pidiendo resuelva eh matricialmente, aplique Gus Jordan, vuelva a la matriz unos y ceros, agregue la variable de Orgura, eh revise que esté estable el esquema, coja el elemento pivot, ¿no?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Acá lo que nos están diciendo es resuelva de manera gráfica para maximizar su utilidad.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces nosotros empezamos estableciendo nuestra tabla, ¿no?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces área, bueno, área, esto pues sabemos que eh hay de ensamble y de calibración.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Eh, obviamente estos datos que hice una hora y una hora, pues son ya estipulados por el problema y deberían estar contextualizados en la información para poder crear esta tabla.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Pero pues por practicidad es lo coloco así.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces acá 2 horas, una hora.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces disponibles 80, por eso sale menor igual y sale el 50 menor igual.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí. O sea, de Puede ser 80 o menos, 80 horas disponibles o menos y de calibración 50 o menos.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Listo.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Y pues obviamente acá nos están dando las ganancias cuando es un solo producto, cuando son dos del tiempo que está usando y listo.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Listo.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces acá tenemos esto que son las restricciones.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces x1 2 x2 menor o igual a 80 1x1 + 1x2 menor o igual a 50. Y obviamente parametrizamos el sistema diciendo x1 y x2 es mayor o igual a
+YEFERSON ALEXIS SALAMANCA RAMIREZ: 0. Esta prueba ya la miramos.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces noten que acá tengo esta función.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Bueno, esta esta lo que yo debo hacer es que esta esta desigualdad, recordemos que esto es una desigualdad, ¿no?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Que corresponde por este signo menor o igual.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Ahora lo volvemos una función, es decir, quedó x1 + 2x2 = a 81. ¿Sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, acá hacemos lo que les acabé de explicar.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, noten que acá empiezan empieza el ejemplo haciendo que este sería x1 y este sería x2.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: No se vayan a confundir por las letras que en el ejemplo anterior sería x y.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: En este caso sería x1 y x2.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, acá, ¿qué empiezan hablando?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: empiezan diciendo, "Bueno, vamos a hacer primero x1 = 0. Entonces, vamos a saber cuánto vale x2. Entonces cojo la función x1 +
+YEFERSON ALEXIS SALAMANCA RAMIREZ: 2x2 = 80. Ahora, como x1 vale 0, entonces queda x1 0 + 2x2 = 80. Entonces, x2 es igual a 80 sobre 2.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, x2 es igual a 40, que es el resultado que ustedes pueden apreciar acá.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Listo.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Y ahorita hacemos x2.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, para el siguiente punto, entonces tenemos este, entonces este sería x1.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Si quieren mejor lo separamos para que no nos vea.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, X1 y x2.
+00:30:00
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, ya hicimos x1 0, ahora hacemos x2 0 y miramos cuánto vale x1.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, cogemos x1 + 2x2 = 80. x2 vale 0. Entonces, x1 + 2 como x2 vale 0. Entonces lo reemplazo igual a 80.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces eso 0 x1 + 0 = a 80. Por lo tanto, x1 es ig a 80. O sea, el otro punto sería 80,0.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Qué no me está dando?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Ah, sí, sí, me está dando.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Pensé que listo.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, eso que eh nos dio son los dos puntos que forman una recta, ¿cierto?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Y que cortan a la función.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Pues esto no lo había mirado, pero eh nosotros podríamos hacerlo, por ejemplo, en Geogebra.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Es a ver si nos deja.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Este es un software también de matemático, de geometría.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, usted puede poner la función, ¿no?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Ese x1.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Si yo tengo acá, sí, esta es mi función.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Esta es mi función.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Esto yo lo puedo ver también como y1 + 2x2 = 80. Entonces yo le digo a eh a GeoGebra que me grafique eso.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Cómo me lo grafica?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces le digo y es igual a 80 - 2x.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí. O sea, este que está sumando pasa a restar.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, 80 - 2x.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: A ver si que sale.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Hm.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: No sacó la función.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Ah, bueno, miren, acá está la función.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Y si ustedes se dan cuenta, acá ya la el el software está dándonos la razón.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí, hace el punto de corte en 40, o sea, hay un primer punto que es 40,0 y el otro que sería 80,0.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Y hagamos el otro.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: El otro sin necesidad de volver ceros acá.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Eh, el otro, ¿cuál sería?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Pues la otra.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: otra restricción, ¿no?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, acá tenemos la otra restricción que sería x1 + x2 = a 50. Entonces hacemos esto también lo vemos como y + x = 50.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Eso sería -x + 50. Okay.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Eh, Geogera creo que también lo lee de esta manera, pero entonces coloquemos así y = -x + 50. La otra sería y igual a -x + 50. Listo.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, e a ver si le podemos dar otro color.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Bueno, después no miramos.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Listo.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, noten que acá ya obviamente acá en la presentación que les voy a compartir, eh, pues ya está calculado los puntos.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, acá dice que los puntos que dieron fue 050, que usted ya los puede calcular y que si usted aplica métodos simples en su en su proyecto, pues sería bueno que mostrara esos procedimientos, no que me mostrara los resultados,
+YEFERSON ALEXIS SALAMANCA RAMIREZ: sino que usted muestre los resultados.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Profe, yo yx0 y0.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Estos son los puntos de córteta.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Se va haciendo la solución gráfica.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Y acá me da que x1 es 050, ¿sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Que sería este 0 y 50. Mir, el primer punto.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Y el otro que sería 50. Sí. Entonces, 50 y y preguntas hasta acá.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Vamos bien.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí. Listo.
+ALFONSO GALEANO CONDE: Ok.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Eh,
+YANIRA MILENA RONCANCIO HERNANDEZ: Profe,
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Yani
+YANIRA MILENA RONCANCIO HERNANDEZ: profe,
+YEFERSON ALEXIS SALAMANCA RAMIREZ: tiene
+YANIRA MILENA RONCANCIO HERNANDEZ: ¿cómo esa cuando fuiste a graficar, ¿cómo te metiste a esa aplicación o como Geogedra es que se llama No.
+00:35:00
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Ah, okay.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí, señora.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí. Colocas, entras a cualquier buscarlo buscador, perdón, y colocas geo sí,
+YANIRA MILENA RONCANCIO HERNANDEZ: Ok.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: online.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Ahí te sale y le das al primero.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Aunque Malap también puede graficar.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí. Entonces,
+YANIRA MILENA RONCANCIO HERNANDEZ: Yeah.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: eh la idea es que ahorita que miremos Malab, yo creo que por ahí la tercer clase miremos cómo graficar y que pues esta esta herramienta también es muy usada, es muy intuitiva.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí, nota que solo colocamos acá y ya lo sacó.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: y Geogebra también, pero pues es bueno que que conozca las dos y con eso pues también eh lo conozcas y lo puedas manejar.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Eso se le puede cambiar eh colores, propiedades, gruesor, sí, hay muchas cosas que se pueden hacer acá, pero una cosa que tú sí puedes hacer acá y que nos permite a nosotros que estamos aprendiendo es comprobar si lo estamos haciendo bien o estamos haciendo M.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí, por ejemplo, tú estás aplicando en tu proyecto un método simples a tal y estás haciendo la solución gráfica y bueno, te acuerdas de que estás haciendo este procedimiento, tienes que hacer x = 0, y = 0 y estás mostrando estos puntos.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, muestras esos puntos y entonces vas a graficar.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Porque acá, ¿qué?, o sea, si nosotros estamos hablando aquí de graficar, ¿qué es graficar acá manualmente?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: O sea, yo ya tengo los dos puntos.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Yo tengo acá mi plano cartesiano.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí, recordemos que normalmente, porque yo lo puedo rotar, pero el plano cartesiano normalmente es x y.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, yo sé que los valores llegan hasta 80 y 40, son los máximos valores.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, yo puedo escalar el plano cartesiano y yo voy a decir, bueno, este vale 10, este vale 20, este vale 30, este vale 40. ¿Sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, y en y eh bueno, este es x y este es Y. Me equivoqué ahí, pero bueno.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, digamos que este es 10, este es 20, este es 30, este es 40, este es 50, 60, 70, 80. Sí, más.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Recuerda que tú puedes escalar en el eje X de cualquier manera.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: O sea, yo puedo decir que est dos cuadrados valen 10. Estos dos cuadrados valen otros 10 de 10 en 10. Y en el eje Y puedo decir un cuadrado vale 10, el otro vale 10. Siempre y cuando en el eje Y esté igual de escalado y que en el eje X
+YEFERSON ALEXIS SALAMANCA RAMIREZ: esté igual de escalado.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Cómo así, profe?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: O sea, acá dos cuadrados también deben valer 10. Dos cuadrados deben valer 20. Dos cuadrados deben valer 30. Y acá pegaditos.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, este es 10, este es 20, este es 30, este es 40. Si hubiera, por ejemplo, un punto 0,1,000, pues uno no se pone a hacer 1000, sino que lo hace, por ejemplo, de 100 en 100, 100, 200,
+YEFERSON ALEXIS SALAMANCA RAMIREZ: 300, 400. Sí, es como la manera de graficar.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, acá, ¿qué es lo que estamos haciendo para graficar?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Porque si usted lo hace manual y usted lo hace en un tabler o entre más cosas ustedes lo hagan sin apoyo de software, pues me muestran a mí que efectivamente ustedes entienden lo que estoy explicando y esos son puntos.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, acá, ¿qué punto nos dio?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: 0 en x, 40 en y.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, 0 en x, 40 en y.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, acá estaría mi primer punto.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, listo, mi primer punto, cer en x, es decir, me quedé acá y me subí hasta 40 en y.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Y cuál es el otro punto?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: 80 en x.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Ah, 80. Mira que yo me ahí haciéndolo así no me alcanzó porque era el otro punto es 80 en x.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: O sea, que acá tengo que seguir eh 50, 60, 70 y digamos que acá es 80. Ah, bueno.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces el otro punto es eh 800. Sí. Entonces en x, o sea, 10 20 80 en x y 0 en y.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Ah.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Ah, profe, mire, esta es la recta, la primer recta, ¿sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Que sería la que estamos viendo, eh, no, no la estamos viendo acá porque a ver, miramos acá nos está dando 80. Ah, porque lo tomó contrario.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Este lo toma como Y este lo toma como X. Sí. Entonces, cogió fue al 80. Sí, mira, lo cogió fue 80 como Y al X como X2 como Y como X. Entonces es eso, pero ahí queda graficado.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Pero mira, si ves, eso es lo que yo quería mostrarles.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Bueno, acá yo grafiqué y me está dando eh al contrario, X lo tomó como Y y Y lo tomó como X. ¿Cuál es?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Cuál es esta o no es esta?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí. Entonces, lo aplico en el software y me doy cuenta cuál es y ah, bueno, entonces ya sumo las variables que son y con eso pues me voy a la fija que estoy haciendo bien el proceso.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí, vamos bien.
+00:40:00
+ALFONSO GALEANO CONDE: Profe, sí.
+ALFONSO GALEANO CONDE: Eh, una pregunta, ¿las gráficas se aplican es sobre las restricciones únicamente
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí,
+ALFONSO GALEANO CONDE: o si solo las restricciones?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: señor.
+ALFONSO GALEANO CONDE: Y en este caso,
+YEFERSON ALEXIS SALAMANCA RAMIREZ: soludaro.
+ALFONSO GALEANO CONDE: qué pena, profe, y en este caso,
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí,
+ALFONSO GALEANO CONDE: eh, ¿qué significarían eh estas gráficas de acuerdo a las dos restricciones
+YEFERSON ALEXIS SALAMANCA RAMIREZ: eso sí.
+ALFONSO GALEANO CONDE: que tenemos?
+ALFONSO GALEANO CONDE: Perfecto.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Muy bien.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Esa es una muy buena pregunta.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, pues obviamente mira que acá en la en la presentación que les voy a compartir eh eh nos da un poquito esa explicación, ¿sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Y cuál es esa explicación, que ustedes lo que tienen que evaluar es este punto donde se cruza.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Toda esta región, toda esta región es eh una posible solución.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Toda esta región es una posible solución.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Pero bueno, de pronto usted dirá, "Profe, ¿por qué acá no? ¿Y por qué acá no?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Por qué acá no?" Entonces,
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ahí es donde entra un poquito lo que acá viene mencionando, eh, lo de prueba, ¿sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, uno prueba, entonces nota que eh uno prueba puede poner valores, entonces va a coger un valor 10,10.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces acá coge un valor 10,10.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Acá entonces va a coger un punto 10. coma 10. Y entonces lo que hace uno es comprobar si efectivamente se cumple o no se cumple.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí. ¿En dónde?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Pues uno comprueba en las restricciones.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, nota acá que, por ejemplo, si cojo a a X1, o sea, estoy hablando acá, pongámoslo aquí mejor para hacerme entender.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Yes.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, este x1 y este x2.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Se supone que yo voy a a evaluar si el punto 10,10 funciona.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, quiere decir que yo cojo esta restricción y entonces digo 10 porque vale mi primer punto más 2.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Noten que el 2 está acá que multiplica x2.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí, perdón, esto es 10, que fue los puntos que elegí.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Se supone que debe ser menor o igual a 80. Entonces, cojo a 10 + 2 * 10 20. Sí. Y eso me está dando 30. 30 es menor o igual que 80.
+YANIRA MILENA RONCANCIO HERNANDEZ: menor.
+JAVIER ALEXANDER BOTELLO AGUILAR: Bien.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Eh, es verdad, ¿no?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: O sea, esta desigualdad se cumple.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: 30 es menor o igual a 80. Eso quiere decir que 10,10 es una posible solución de mi función objetivo z = 60x1 + 90x2.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Si ustedes miran en la gráfica, eh, bueno, a ver, miremos acá.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Si yo coloco acá y = 10 y x = 10, miren que acá este sería mi punto, ¿no?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Este sería mi punto 10,10.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Eso quiere decir que este punto 10,10 hace parte de una posible solución.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Y qué es eso matemáticamente?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: O sea, la parte de ustedes como futuras carreras, pues quiere decir que puede ser una posible solución de mi función objetivo.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Es decir, recordemos que en este caso yo lo que quiero eh es minimizar o maximizar.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Maximizar.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, si yo quiero maximizar los productos, yo podría asumir que de fotos de los drones fotos podrían ser 10 y de los de drones de reparto podrían ser 10 y no estoy perdiendo dinero.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: No estoy perdiendo dinero porque se cumple en esta restricción.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Ahora bien, tendría uno que evaluar no solamente en esta primer restricción, sino evaluar en esta restricción y mentalmente podríamos hacerlo, ¿no?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: X1 vale 10 + 10 eso da 20 y 20 sigue siendo menor o igual a 50. Ah, bueno, estamos cumpliendo, por ende, estamos eh dando una posible solución.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Ahora, ¿cuál es mi solución objetivo?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: porque yo puedo dar esa solución.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Pero, ¿cuál es la que mejor ganancia me da si estamos hablando de dinero?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Pues Estamos hablando que el mejor la mejor respuesta que puede dar es la la que la que cumple este punto, la que más maiza la función objetiva, que en este caso en este caso tiene las
+00:45:00
+YEFERSON ALEXIS SALAMANCA RAMIREZ: coordenadas eh 20,30, ¿sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: 20,30.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Y ese es el que mejor ganancia me da.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, ¿de dónde sale esto este valor?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Pues usted coge ese 60, ¿cierto?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Eh, lo multiplica por 20, ¿cierto?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Más 90 lo multiplica por 30 y ese le hace valor.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí, preguntas.
+JAVIER ALEXANDER BOTELLO AGUILAR: Eh, profe, en este caso, por lo menos para maximizar sería lo que más se acerque a 80, digamos, por lo menos 10 es factible porque efectivamente es igual o menor a
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Eh,
+JAVIER ALEXANDER BOTELLO AGUILAR: 80. Por lo menos no puede ir elevando los números hasta que por lo menos 80,
+YEFERSON ALEXIS SALAMANCA RAMIREZ: sí, uno podría empezar a iterar,
+JAVIER ALEXANDER BOTELLO AGUILAR: 89. Ah.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: sí, uno podría iterar siempre y cuando cumple condición la las restricciones.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí. tú podrías empezar a alterar y mirar, ah, bueno, sí, pero pues ese sería, ¿cómo decirlo, un proceso eh, no técnico, llamémoslo así, porque si tú tienes esta en tus en tu proyecto de investigación o bueno, en lo que vayas a hacer,
+YEFERSON ALEXIS SALAMANCA RAMIREZ: encuentras que hay un punto que es el que más factible da entre esas dos variables que tienes, pues vas a escoger lo que mayor rentabilidad te va a dar, porque todos estos te van a dar rentabilidad, pero este será el máximo.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: pues tú escoges ese punto y ese punto lo vayas precisamente graficando, como les acabé de explicar.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Y en teoría sería un ejercicio para ustedes, pues los que quieran profundizar en esto, pues encontrar si efectivamente eh Z es 3900. ¿Cómo?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Pues haciendo el método simplex, haciendo la matriz, haciendo agregándole la variable de holgando Gus Jordan y haciendo todo el procedimiento que corresponde para que lleguen a ese Z. Ese sería como el objetivo.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí. Preguntas.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí. Bien.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Bueno, estoy viendo que ya estamos por el tiempo.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Creo que se nos pasó muy rápido.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Nosotros vamos hasta las 9, ¿correcto?
+JAVIER ALEXANDER BOTELLO AGUILAR: 9:30, si no estoy mal, creo,
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Ah,
+JAVIER ALEXANDER BOTELLO AGUILAR: profe.
+JAVIER ALEXANDER BOTELLO AGUILAR: Yeah.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: hasta las 9:30.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, yo soy el que estoy mal.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Ah, bueno, entonces no está no no es que estoy corriendo, entonces estamos bien.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Ah, bueno, entonces puedo seguir.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Bueno, eh entonces eh la esta Sería una pregunta que invito que puedan responder en el chat.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, el cuáles son sus dos puntos de corte y si sombra o no.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Bueno, el caso Aí tenemos esta restricción.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, ¿cuáles son sus dos puntos de corte?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Y el caso B, si la restricción es x1 + x2 mayor o igual a 6, entonces como el compañero mencionaba, "Profe, yo puedo empezar a iterar." Y entonces dice,
+YEFERSON ALEXIS SALAMANCA RAMIREZ: "Yo pruebo con 0,0." Entonces tú o ustedes mejor
+YEFERSON ALEXIS SALAMANCA RAMIREZ: sombrarían hacia el origen o hacia afuera.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, unos 5 minuticos y miramos las respuestas.
+00:50:00
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Bueno, caso A, a ver quién se animó caso A. Voy leyendo sus respuestas en el caso A. Para la restricción 2x1 + 3x2 = 12,
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿cuáles son sus dos puntos de corte?
+YANIRA MILENA RONCANCIO HERNANDEZ: 6,0 profe y 0 como
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Ya te ya te pongo cuidado aquí.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Espérame entonces.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Me dices cuál, perdón,
+YANIRA MILENA RONCANCIO HERNANDEZ: El punto A, el 6,0, profe.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: 6,0
+YANIRA MILENA RONCANCIO HERNANDEZ: Sí, profe.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: y listo.
+YANIRA MILENA RONCANCIO HERNANDEZ: y 0,4
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Muy bien.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Gracias.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, bueno, entonces si vamos a aplicar esto, entonces decimos x1 = 0, ¿no?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces 2 * 0, ¿cierto?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Porque x1 vale 0 + 3x2 = 12. Entonces x2 = 12 sobre 3. Entonces x2 es = 4. ¿Sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, hay un primer punto que efectivamente es 0,4 y si hacemos x2 = 0, entonces sería 2x1 + 3 * 0 = 12. Entonces = 12.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces x1 es = 12 sobre 2 y x1 es ig a 6. Listo.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Muy bien.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Esos serían los dos puntos de corte.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Alguien más le dio ese resultado?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Bien, bien, Javier.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Listo.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Muy bien.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Si no, pues tranquilos, eso es de práctica eh de de seguirle haciendo, trabajando para que lo puedan hacer.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Inclusive,
+YANIRA MILENA RONCANCIO HERNANDEZ: Profe,
+YEFERSON ALEXIS SALAMANCA RAMIREZ: pues ustedes pueden
+YANIRA MILENA RONCANCIO HERNANDEZ: es que eso,
+YEFERSON ALEXIS SALAMANCA RAMIREZ: dime.
+YANIRA MILENA RONCANCIO HERNANDEZ: profe, es que el tema es reemplazar, ¿no?
+YANIRA MILENA RONCANCIO HERNANDEZ: O sea, reemplazar el valor de X1 y X2.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Mm.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Mm.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Exactamente, eso es lo que toca hacer y eh pues lo mismo que yo les decía acá, ¿no?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, de pronto si lo quieren ver en Geogebra, no sé, pues vamos a ver si lo toma bien o lo toma mal, porque noten acá, eh, voy a tomar a X1, lo voy a tomar como X. Vamos a ver,
+YEFERSON ALEXIS SALAMANCA RAMIREZ: no como Y. Hagámoslo así.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: X1 va ser y.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces sería 2 y1 2y1 + 3x = 12. Entonces voy a colocar eso.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: 2y1 creo que no hay necesidad de despejar.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces 2y + 3x.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Esper que me corrió 2y + 3x.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: igual a 12. Mm, creo que sí tenemos que espera a ver otra vez.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: 2y 2y + 3x = No se.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Ah, listo.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Ahí ya la sacó, pero no logro identificar.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Ah, es este, es este.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Listo, es este.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces acá nota que el un primer punto es 4,0.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí, si hay que lo tomar al contrario.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces 0,4.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Lo tomo 4,0 y el otro lo lo tomo como 0,6.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: 0 en x y 6 en y.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces siempre Geogebra lo toma al contrario.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, pero bueno, ahí te puedes dar cuenta cómo cómo es la gráfica y que efectivamente te quedó bien.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Listo.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Y para el caso B, para el caso B dice el ejercicio dice, si la restricción es X1 + X2 mayor o igual a 6 y prueba 0,0, ¿qué harían ustedes?
+00:55:00
+JAVIER ALEXANDER BOTELLO AGUILAR: ese sombreo hacia afuera, profe, o sigamos se va aumentando, ¿no?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Y dices tú que eh tomarías afuera.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Por qué tomarías afuera?
+JAVIER ALEXANDER BOTELLO AGUILAR: Por lo que como pide empieza en cer y pues dice que mayor o igual a se digamos de seis para arriba se puede tomar cualquier número.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: No, recuerda que siempre que haces puntos de prueba precisamente es eso.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Vas a comprobar si sí cumple o no cumple.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Cómo así?
+YANIRA MILENA RONCANCIO HERNANDEZ: Profe, no cumple la
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Si sí cumple.
+YANIRA MILENA RONCANCIO HERNANDEZ: restricción.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Exactamente.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: No cumple la restricción porque sería 0 + 0 es 0 y 0 es mayor o igual que 6.
+YANIRA MILENA RONCANCIO HERNANDEZ: No, profe.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: CER es mayor o igual que 6. No, no es.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, si yo cojo, si yo si yo coloco mi plano cartesiano y no sé, tengo esto acá y yo cogí un punto de prueba y mi punto de prueba es 0,0, pero no cumple la restricción, quiere decir que yo no puedo tomar acá,
+YEFERSON ALEXIS SALAMANCA RAMIREZ: sino que debo tomar por fuera porque no cumple con la restricción.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí, vamos ahí.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Listo.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Bien.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Ahí vamos entendiendo.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, pues bueno, acá es un poquito sobre sobre el tema de de las variables, sobre las restricciones que deben ser igual a cero.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Eh, sí, cómo entender un poquito el tema de las gráficas.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Y acá entramos un poquito eh a las variables combinadas, porque eh se nos pueden presentar eh ejercicios como estos eh que es pues son más cercanos, cada vez más nos acercamos un poquito más a la realidad.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Digamos que hace falta una que es cuando es igual porque puede haber una restricción x + x2 = 80. No necesariamente ti que mayor igual y no necesariamente tiene que ser menor o igual.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Puede haber una restricción con igual y cuando hay una restricción con igual eh se le añade una variable artificial.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Pero bueno, eh por el momento vamos acá.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces aquí, ¿qué es lo que habíamos visto?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Pues habíamos visto que una restricción menor o igual para aplicarlo con el método simple teníamos queerla igual y para poder nivelar el sistema, es decir, una ecuación donde lo que está en la parte izquierda debe ser igual a lo que está a la
+YEFERSON ALEXIS SALAMANCA RAMIREZ: parte derecha, pues yo le debo agregar una variable y esa variable era una variable de holgos con el método simple que ustedes ya más o menos detallaron cómo se Pero, ¿qué pasa si tenemos una restricción mayor igual?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí. Entonces, el sistema está sobrepasándose, ¿sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: O sea, estamos hablando de que necesitamos restarle, ya no está menor o igual, sino de le necesitamos restar.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, a eso eso es lo que se le llama una variable de exceso.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entces le restamos una variable de exceso.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Pero ustedes recuerdan que nosotros en el método simple no podemos tener variables negativas.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, acá estamos empezando a tener variables negativas.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, por eso es que se le agrega una se le agrega otra variable y esa otra variable es una variable que se le llama la una variable artificial, ¿sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: para poder decir que ese A1 compensa esta variable negativa y de esta manera no restringir el método simples.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Y cuando tenemos este tipo de casos es cuando eh se soluciona de hay diferentes métodos para solucionarlo, pero un método es el método de la gran M, ¿sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Eh, y es que uno aplica una penalización, una penalización.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Y si ustedes buscan varios videos sobre esto, encontrarán que hay maneras de verlo de resolverlo diferente y una de esas maneras es aplicando álgebra, es decir, esta m que es la que vamos a encontrar
+YEFERSON ALEXIS SALAMANCA RAMIREZ: acá, ¿sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: que es como es esa penalización que vamos a hacer porque estamos teniendo este tipo de casos, la asumen como una letra algebraica y entonces cuando la asumen como una letra algebraica, pues el proceso para solucionarla pues es igual a como si lo estuviéramos haciendo como lo vamos a
+YEFERSON ALEXIS SALAMANCA RAMIREZ: explicar acá, pero es un poquito difícil y un poquito complicado y si no se maneja bien el álgebra, entonces hay que tener en cuenta, por ejemplo, cuando se multiplica una fila y la por otra.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces tienen que tener en cuenta ese m que está sumando a otro valor.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, No, no recomiendo de pronto ese método, pero si lo quieren ver me dicen y lo miramos la próxima clase.
+01:00:00
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, ¿qué lo que pasa?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Que el método de la gran M es que uno le da un valor a M y ese valor de M es 100. Digamos que en varios textos de consulta eh lo que hace uno con esa penalización es volver esa m,
+YEFERSON ALEXIS SALAMANCA RAMIREZ: muy grande.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Y cómo lo hace muy grande?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Qué qué tan grande puede ser?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Porque, profe, usted me está diciendo grande, pero qué grande es que 200, 1000, 10,000.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Normalmente se acostumbra a que sea 100 veces el mayor el mayor valor que encontramos en la variabl x1 o x2.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Me explico?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Acá digamos que tengo esta restricción.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Si yo les digo a ustedes cuál es el mayor el mayor valor que toma la variable x1, usted me diría, "Profe, el mayor valor es 1." ¿Y cuál es el mayor valor que toma la variable x2?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Usted me diría, "Profe, es tres." Entonces,
+YEFERSON ALEXIS SALAMANCA RAMIREZ: normalmente se hace esa mos con base al mayor número que hay entre x1 y x2.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Y como estamos hablando que para este ejemplo eh los valores están entre 1 y 10, entonces esa m normalmente la sumen como 100. Pero si usted tuviera por acá un 100, pues obviamente la m no puede ser 100 porque el mayor valor que toma acá es 100.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces normalmente lo hace 100 veces más grande que el mayor valor que tenga entre x1 y x2.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Me hice entender?
+ALFONSO GALEANO CONDE: Sí, señor profe.
+JAVIER ALEXANDER BOTELLO AGUILAR: Sí, señor.
+YANIRA MILENA RONCANCIO HERNANDEZ: Sí,
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Listo.
+YANIRA MILENA RONCANCIO HERNANDEZ: PR
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Y entonces, gracias.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces ahí se le agrega se le agrega esta variable artificial porque como les digo eh hay que pues nivelar el sistema entendiendo que tenemos una variable negativa.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces acá es eh acá tenemos un ejercicio que pues si lo empezamos a hacer a mano, yo creo que no acabamos hoy.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, pues la idea es como mencionarles un poquito el paso a paso para que si ustedes encuentran en sus carreras este tipo de ejercicios, porque esto se aplica mucho.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces usted diga, "Ah, bueno, yo entendí esto, yo sé de qué me están hablando." Entonces,
+YEFERSON ALEXIS SALAMANCA RAMIREZ: acá, por ejemplo, nos piden no maximizar, sino minimizar.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Eh, y nos dan una función objetivo que pues corresponde a un problema X que ahorita no lo tenemos, pero espero, como les digo ya la otra clase mirar unos tres unos problemitas ahí que relacionen y podamos hacerlo ya con
+YEFERSON ALEXIS SALAMANCA RAMIREZ: un problemas aplicados.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: y nos dan unas restricciones.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, acá nos dan un x1, un x2, un x1 un x2 mayor o igual.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: M mayor o igual.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces tenemos que restar, ¿cierto?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, ¿qué restamos?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Pues restamos una variable de holg para la primera restricción y le agregamos su variable artificial A1.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Y ya queda nivelado el sistema.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Como le agregué esta variable, ¿cierto?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, yo debo penalizar eso.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí. ¿Cómo la penalizo?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Teniendo en cuenta esta variable artificial A1 y teniendo en cuenta esta variable artificial A2, la penalizo sumándole este M, que es el método de la gran M. Entonces, MA1 y MA2, ¿sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Que como les digo, acá lo podemos trabajar de manera algebraica.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Usted sencillamente toma el M como 100 y empieza a trabajar y es más sencillo de esa manera.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces acá noten que pues obviamente sería, o sea, nuestra función objetivo se le agrega cierto, el cero del E1 de la restricción y el cero del de la variable de holgada de la segunda restricción.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, obviamente también parametrizamos y decimos x1, x2, e1 e2 a1 a2 debe ser mayor o igual a 0. Y ahí es donde dice, "Uy, profe, usted me está diciendo acá mayor o igual a cer, pero acá yo estoy diciendo que uno toma valores negativos." Ah,
+YEFERSON ALEXIS SALAMANCA RAMIREZ: no, pero es que por eso es que le estoy agregando, profe, una variable artificial para que quede nivelado el sistema.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Listo?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Y asignamos un valor de 100. Entonces, acá es donde eh pues empezamos a jugar con la tabla, que la tabla es un poquito diferente.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Acá pues ponemos nuestras variables X1, X2, la variable E1 de exceso, la variable E2 de exceso y la variable artificial A1 y la variable artificial E2.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ponemos en la parte superior eh los valores que corresponden a nuestra función objetiva.
+01:05:00
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Si ustedes se dan cuenta, bueno, así no, porque si no queda muy incómodo.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Si ustedes se dan cuenta, acá Z es ig a 2. Entonces pongo el 2 y esa función eh z objetivo la nombran como CJ.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí, téngalo presente porque acá miren que acá cogemos el z menos el CJ.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Es decir, hacemos algo con estos valores, por eso los ponemos.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, el dos, el dos, el cco, el cinco, el cero de la variable de holg de la segunda variable de holges, Z variables de holg.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: eh 100 de la penalización de de esta variable artificial y 100 de la variable de la segunda variable artificial.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí. Acá colocamos los valores que responden a las restricciones en esta columna, que en este caso sería A1 y A2, que con su respectivo valor m.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Y acá colocamos los valores de las restricciones.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, lo mismo que hicimos en el método simple.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces miremos este.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: 1 en x1, 3 en x2, -1 en la variable de gur, e2 en la primera restricción no tiene no tiene variable de exceso, por lo tanto es cero y a 2 no tiene no tiene
+YEFERSON ALEXIS SALAMANCA RAMIREZ: variable artificial en la restricción, entonces es cer0 y en la segunda entonces sería 2 nu tenemos variable de exceso en eh un por lo tanto es cer.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Eh, si tenemos valor de variable en exceso dos, por lo tanto es -1.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: No tenemos variable de artificial en A1 es 0, pero sí tenemos valor en variable artificial A2, que sería 1 y 18. Este sería la tabla.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Alguna pregunta acá con respecto a lo que he hecho?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿no?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Listo.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, hay que llenar estos valores.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Cómo se llenan estos valores?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Acá les puse un ejemplo.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Desde dónde sale este 298?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Escogen el 100 de la variable artificial de la penalización, la multiplican por uno.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí. Entonces, cogen este valor 100 por 1, es este 100. Sí. Y lo suman con este 100. por dos.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Es decir, vamos a hacer esto.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Este no no se ve bien así.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: A ver, este 100 se va a multiplicar con este y eso da 100. Sí. Y este 100 se va a multiplicar con este dos.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, da 200. sumo esos valores que es lo que está acá, entonces daría 300. Sí, ese es por decirlo, el CJ.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí. Y ahora le restamos el C, perdón, este es el ZJ.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Y ahora le restamos el CJ.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Cuál es el CJ?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Este dos, ¿sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Y ahí sale el 298. 300 - 2 298. Lo mismo pasa con este valor.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, coge ese 100 Ahora lo va a multiplicar por tres.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí, coge ese 100, lo va a multiplicar por 9. Entonces eso le da, bueno, ahí le da el resultado y a ese resultado le resta cinco y de ahí sale este resultado.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí, preguntas, por ejemplo, para el Z. Entonces, coge el 100, miren.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Coge el 100, lo multiplica por el 12. coge el 100, lo multiplica con el 18. Sí, 100 con 12, 100 con18 lo suma, ¿cierto?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Y lo resta.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Pero como acá hay cero, pues da ese mismo resultado.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Preguntas.
+YANIRA MILENA RONCANCIO HERNANDEZ: Profe, ese método se llama la gran M.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí, señora.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Ese es el método de la gran M. Y si de pronto lo van a buscar en YouTube o eso, tengan cuidado de no confundirse que de pronto les ponen el método gráfico y ese es de más cuidado.
+01:10:00
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí, o sea,
+JHESSIC JOSE FLORESESCALANTE: Profe,
+YEFERSON ALEXIS SALAMANCA RAMIREZ: también tiene su cuidado.
+JHESSIC JOSE FLORESESCALANTE: disculpe una una pregunta.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí,
+JHESSIC JOSE FLORESESCALANTE: O sea,
+YEFERSON ALEXIS SALAMANCA RAMIREZ: señor.
+JHESSIC JOSE FLORESESCALANTE: esas esa tabla siempre va a estar disponible o cambian los valores
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Esa eh cambia los valores dependiendo las restricciones.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: O sea, si yo tengo restricciones diferentes, pues obviamente va a cambiar la tabla.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Para este ejercicio, estos son los valores y no van a cambiar.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Si cambian las restricciones, cambia la tabla.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí, digamos que es una serie de pasos.
+YANIRA MILENA RONCANCIO HERNANDEZ: Profe,
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí,
+YANIRA MILENA RONCANCIO HERNANDEZ: profe,
+YEFERSON ALEXIS SALAMANCA RAMIREZ: señora.
+YANIRA MILENA RONCANCIO HERNANDEZ: pero este este método pues es como más fácil, ¿no?
+YANIRA MILENA RONCANCIO HERNANDEZ: Pues es más extenso, pero pues es como más fácil, ¿no?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí, ahí vamos.
+YANIRA MILENA RONCANCIO HERNANDEZ: que pues es hacer como Sí,
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Pues el asunto.
+YANIRA MILENA RONCANCIO HERNANDEZ: profe, la operación
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí, sí, sí.
+YANIRA MILENA RONCANCIO HERNANDEZ: yanira
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Eh, pues es que el asunto eh, no sé, me recuerdas tu nombre, ¿quién está tu opinión?
+YANIRA MILENA RONCANCIO HERNANDEZ: Yanira
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Eh, Yanira, este es el método,
+YANIRA MILENA RONCANCIO HERNANDEZ: Roncancio.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: o sea, hasta acá es sencillo, pero ¿qué es lo que sucede?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Que a eso, a este paso hay que agregarle el Gaus Jordan, o sea, lo que estábamos haciendo F.
+YANIRA MILENA RONCANCIO HERNANDEZ: Ah, okay.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí, sí, ese es el asunto.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí, pero bien.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, noten que apenas yo llego acá, volvemos y hacemos esto.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, tenemos que escoger nuestro elemento pivot, ¿sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: tenemos que hacer las operaciones.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí. Ahora, ojo acá porque como ya no estamos maximizando, sino como estamos ahora minimizando, escogemos, ojo acá, entre CJ y - CJ, es decir, miren, entre esta entre esta fila, ¿sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: entre esta fila escogemos el más positivo.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, obviamente si nosotros miramos estos valores, el más positivo sin Obviamente la solución no no el más positivo sería esta, ¿no?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces cogemos nuestra nuestra columna, ya tendríamos nuestra columna y nuestra fila eh la escogemos pues como el método simple.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Cogemos el 12 y lo dividimos entre el tres.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Cogemos el 18, lo divimos entre 9 y escogemos el más negativo.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Ahí cuando ustedes hagan esa división se van a dar cuenta que el pivot es el nueve.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí, el menor sale nueve.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, este es nuestro elemento pivot.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, como este es nuestro elemento pivot, ¿qué creen ustedes que debemos hacer?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Si este es nuestro elemento pivo.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: A ver, ¿quién me dice?
+YANIRA MILENA RONCANCIO HERNANDEZ: Profe, probar con los con cada uno de los otros elementos de la tabla.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: No, pero valoro tu respuesta.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Acuérdate que cuando cogíamos el elemento pivot teníamos que volver esta matriz, matriz identidad.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Qué es esa matriz de identidad?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Volvíamos a este uno y a estos los volvíamos ceros.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Y cómo volvíamos a ese 91?
+YANIRA MILENA RONCANCIO HERNANDEZ: S
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces multiplicábamos toda esa fila por un noveno.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces ahí ya quedaba el uno y después cogíamos a ese uno.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces hicimos uno por fila por fila por fila dos y le sumamos a fila tres y uno por fila dos y le sumamos a fila.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí. Entonces la idea es volver este uno y este cero.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Los animo a que lo hagan.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Apenas hacen eso.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Que pues acá yo les puse un poquito los procedimientos que pueden hacer y eso.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí, más o menos ahí.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces llegamos acá.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces uno y cer y cer.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí. Entonces ahí volvemos y cogemos el más el más positivo.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces en este caso, el más positivo sería este.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Y después, ¿cuál elemento de de la qué elemento de la fila?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, cogemos este y lo divimos entre este.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Cogemos este, lo dividimos entre este, cogemos el más negativo.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Escogemos nuestro pivot.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí, nuestro pivot en este caso sería un tercio y volvemos.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Qué tendríamos que hacer acá?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Pues cogemos a este uno, lo volvemos uno y a todos los demás los volvemos ceros.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Ahí les puse un poquito los cálculos.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí. Y llegaríamos como a la después de todas esas iteraciones, pues escogimos el uno y volvimos cero.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Escogimos el uno y volvimos ceros.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces ya está solucionado nuestro sistema.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí, dándonos resultado óptimo de z = 20 con x = 0 y con x2 = 4. Sí. Eh, no sé, preguntas ahí al respecto.
+YANIRA MILENA RONCANCIO HERNANDEZ: Profe, en ese método no Yeah.
+YANIRA MILENA RONCANCIO HERNANDEZ: algo como más simple, o sea, como para simplificar esos que toca empezar de uno en uno hasta llegar
+01:15:00
+YEFERSON ALEXIS SALAMANCA RAMIREZ: No,
+YANIRA MILENA RONCANCIO HERNANDEZ: a uno y a ceros o es así.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: pues ese es el pues la realidad Sí,
+YANIRA MILENA RONCANCIO HERNANDEZ: La norma es así.
+YANIRA MILENA RONCANCIO HERNANDEZ: Yeah.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: sí, tranquila, ¿no?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: La realidad es que manualmente le toca uno así y digamos que en exámenes así complejos, pues uno trabaja manual y y lo hace y ese es el procedimiento, ¿no?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Pero como todo ya en la tecnología que nosotros estamos y y en la capacidad tecnológica, pues ya hay software que tú entregas esa matriz y te da la solución.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí. Y eso que este es un ejemplo, si nos ponemos a mirar, este es un ejemplo sencillo porque nota que solamente estamos teniendo dos dos variables, pues que se nos vuelven cuatro cuando agregamos variables artificiales y eso sí.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Pero en realidad sería un ejemplo sencillo donde pues digamos que ustedes como futuros administradores, ingenieros, eh pues lo que yo buscaría en estos momentos y qué les diría a ustedes es que ah, bueno, si usted es un futuro profesional,
+YEFERSON ALEXIS SALAMANCA RAMIREZ: entiende esa interpreta, interpreta eso, sabe cuáles son las soluciones, sabe que está maximizando, sabe que es una ah sabe que esta es una variable artificial, ¿sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Porque pues el software lo va a hacer, pero usted lo entiende y lo interpreta.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Así como interpretó la solución gráfica de esta, poder interpretar la solución gráfica de esta, ¿sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Y encontrar el óptimo y decir cuál es su posible solución.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Esa es como la idea.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: La idea es que pues se interprete la información y ustedes tengan la capacidad de poder entender lo que les estoy diciendo.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Alguna otra pregunta?
+ALFONSO GALEANO CONDE: Sí, profe.
+ALFONSO GALEANO CONDE: X1, ¿por qué no se no se asume la misma?
+ALFONSO GALEANO CONDE: O sea, ¿por qué no se convierte el 1 tercio y el -1 ter en ceros?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: porque no está no fue elegida como elemento pivoto.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí. O sea, cuando tú tienes tu tabla,
+ALFONSO GALEANO CONDE: Ah, ya, ya se convierte.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: tú escoges el elemento.
+ALFONSO GALEANO CONDE: es el elemento pivodo.
+ALFONSO GALEANO CONDE: Okay.
+ALFONSO GALEANO CONDE: Sí,
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Eso.
+ALFONSO GALEANO CONDE: ya ya recorté
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí, señor.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí, señor.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Listo.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Tranquilo.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Y bueno, pues para no pasar por alto, porque si no nunca avanzamos un poquito acá en esto.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Y pues hablando de tecnología, hablemos 5 minuticos de esto, ¿sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: De Mallab.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Se supone que pues ya todo lo descargamos y habíamos quedado un poquito entre la diferencia entre una variable y una y un vector.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Bueno, en realidad nosotros decimos que una variable que es, por ejemplo, no sé, puedo decir Juan es igual a 2 o puedo decir x = 4 o puedo decir y es = 8, ¿cierto?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Pues hay que entender un poquito cuál es la diferencia entre variable y vector.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí, es un vector.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces yo digo el vector a El vector A es 2 3 5 8 y 6. Bueno, sí.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: O y hay que entender que es una matriz.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Ah, una matriz, profe, es un arreglo cuadrado, ¿sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: De valores que tienen cierta interpretación, ¿cierto?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Cómo se entiende esto?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Porque Mallab es un software matricial y trabaja es con matrices, pues uno tiene que entender lo manual para poder entender lo tecnológico, podríamos decirlo de alguna manera.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Y hay que entender lo primero es entender cómo se se calcula el tamaño de una matriz.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, el tamaño de una matriz o de un vector siempre empieza por la cantidad de filas y después con la cantidad de columnas.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Cómo así?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Es decir, que para este, ¿cuántas filas hay?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Pues solamente hay una.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí. Entonces, el tamaño de este vector sería uno por cuántas columnas?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Una, 2, 3, 4. Que este vector sería 1 * 4. Y ahora este, ¿cuál sería el tamaño del vector?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Quién me dice?
+ALEXIS DUBAN ROMERO CORREA: 2 por dos,
+ALFONSO GALEANO CONDE: 2 por 2.
+ALEXIS DUBAN ROMERO CORREA: profe.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: 2 * 2 dos filas, dos columnas.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Y así lo entiende mal la Bueno, entendiendo eso, pues lo que yo les decía, ¿no?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, por ejemplo, x es igual a 100. Entonces, eh acá ya Worspace me dice el nombre de la variable X. X vale 100. Esa es una variable.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí, vamos a trabajar acá en el W en el en el ¿qué?
+01:20:00
+YEFERSON ALEXIS SALAMANCA RAMIREZ: En el en el editor porque después no me permite borrar o editar.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces va a nombrar otra variable.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: P es ig a 8. Sí, noten que acá yo le di enter y no lo corrió porque acá es donde se programa.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces yo le doy run.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí. Y ahí ya me salió.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Obviamente acá tengo variables que están escritas.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Les voy a poner en modo comentario para que no me salgan.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Listo, ahí ya está.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Creo que ya quedó.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, ahora sí voy a borrar esta parte.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Recordemos que para borrar pantalla CLC y clear o borramos todas las variables.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Bueno, entonces ahora sí, eh, listo.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: P = 8 y le voy a dar correr a Ya cogió solamente esa variable.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Listo.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Eso.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Ahora, un vector que llamémoslo W. Entonces, un vector siempre se renombra con el igual y un corchete de estas llaves.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Y usted lo puede ver de dos maneras.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Uno, espacio, dos espacio, tres espacio, cuatro espacios, cinco espacio.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí, esa es una manera de verlo y le va a salir un vector fila.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Usted le va a correr, note que ahí ya le sale el vector fila.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí, esta vector fila también usted lo puede ver de esta manera.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: W igual ponle corchete coge 1 coma 1, coma 2, no hay necesidad de espacio.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: 2 coma 3 coma 4 coma y 5. Sí, note que si yo le doy correr, él vuelve y me saca el mismo.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí. Es decir, conclusión, usted si quiere crear un vector fila, usted lo puede hacer generando un espacio o generando una coma.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: También puede hacer un vector columna.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, no sé, igual corchete, entonces ocho eh punto y coma.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Ahí ya no es coma, sino punto y coma, 9, punto y coma, 10, punto y coma 11. Y ahí le sacaría el vector, el vector columna.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: También puede hacer la transpuesta de una matriz.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Qué es la transpuesta de una matriz?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Pasar de columna a fila.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, noten que si yo llamo a W acá, ahí me bota el vector w.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Si yo quiero hallar la transpuesta de W, entonces, no sé, llamémoslo eh con la letra, no, y no, n.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: N igual a W y el apóstrofe que está en el signo de pregunta.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí. Entonces ahí ya me cambia el vector fila w que era fila, me lo cambió a columna.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: A veces se requiere hacer este tipo de cosas.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Alguna pregunta?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Acá voy muy rápido.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Bueno, eso con respecto a a eso,
+ALFONSO GALEANO CONDE: Yeah.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: eh, digamos que quiero crear una matriz 2* 2. Entonces, supongan que usted está trabajando y quiere hacer esta 2 1 5 3. Entonces, 2 1 5 3. Entonces, llamémoslo esa eh x.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí. X = abre corchete e 2 1 hace el punto y coma.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Este punto y coma, sí.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Este cuando usted escribe así dos 1 y hace el punto y coma, este punto y coma lo interpreta más la como la siguiente fila.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces 1,53.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Se le va a correr.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Ahí le sale el la matriz.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí, esta sería una matriz 2* 2. A ver, ¿qué más puedo decirles?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Bueno, uno puede hacer operaciones entre matrices.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces va a hacer esta matriz y voy a hacer esta eh la matriz I. Hm.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Llamémoslo 0 1 punto y coma 4 y 9. Entonces ahí está el vector, el vector I. Entonces yo podría hacer una suma de matrices, ¿sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Es decir, yo podría, mirémoslo acá, coger a x y sumarle i y ahí me bota el ¿Qué es sumar matrices?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Pues obviamente sería si yo estoy sumando el vector x + y, pues es escoger el vector x y sumar el i.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: componente a componente.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Ah, bueno, una cosita que me que me es importante y que lo entiendan para más lado y para esto de matrices es que para uno entender la posición de los elementos uno siempre al igual que el tamaño lo nombra primero con la fila y después con la
+01:25:00
+YEFERSON ALEXIS SALAMANCA RAMIREZ: columna.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces este elemento sería el elemento A de la primer fila y la primer columna.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Este sería el elemento A. de la primer fila y la segunda columna.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Este sería el elemento de la segunda fila y primera columna.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Y este sería el elemento de la segunda fila, segunda columna.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Eso es la posición.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, ¿qué quiere decir eso?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: que cuando nosotros sumamos matrices lo hacemos componente a componente, es decir, 2 + 0 2 + 0 2 eh 5 + 4 5 + 4 9. Sí, componente a componente.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sumar matrices es componente a componente.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Multiplicar no es tan tan a la ligera.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí, digamos que matricialmente se debe cumplir que si yo tengo una matriz A y tengo una matriz B
+YEFERSON ALEXIS SALAMANCA RAMIREZ: con un tamaño A por B, con un tamaño B por C. Se debe cumplir que estos dos tengan el mismo valor.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: ¿Sí?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Es decir, para la primer matriz, la el tamaño de la columna debe ser igual al tamaño de la segunda matriz de la primer fila, de la cantidad de filas que hay.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Es decir, si yo tengo una matriz eh a igual, no sé, a, vamos a hacerlo así, un No. y 4. Sí, esta es una matriz con un tamaño 2*
+YEFERSON ALEXIS SALAMANCA RAMIREZ: 2 y yaar una letra C con los valores eh, no sé, vamos a hacerlo estilo fila.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, llamémoslo eh 10 y 2. Esto sería dos filas por una columna.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Noten que este y este sí son iguales, por lo tanto eh mal sí los deja multiplicar.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, supongamos 1 2 3 4. Entonces, llamemos a esa matriz eh WW igual a 1 2 3 y cuatro.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Y el otro que es eh U, llamémoslo eh, ¿cómo llamamos?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: 10 y 2. 10 y 2. Corremos esos.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Ahí nos salen las matrices como las tenemos acá.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Y si yo quiero multiplicar, entonces yo puedo decir a la multiplíqueme WW, multiplíqueme U con u.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí, ahí noten que sí me lo genera, ¿cierto?
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Este resultado que es 14:38, eh les voy a explicar la próxima clase porque es importante que lo tengan claro, cómo es que se multiplica matricialmente y cuándo multiplicamos componente a componente, porque hay veces que sí se requiere multiplicar componente a componente,
+YEFERSON ALEXIS SALAMANCA RAMIREZ: pero pues si lo hacemos matricialmente no lo no es posible, pero Malapite hacer.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Sí. Entonces, eh la próxima clase voy a dar un espacio más a ver si podemos avanzar y no correr tanto, que pues esto también es importante para ustedes.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Entonces, pues no siendo más, estimados estudiantes, estamos hablando, muchachos, que descansen, que tengan un buen excelente fin de semana,
+YANIRA MILENA RONCANCIO HERNANDEZ: Gracias.
+HÉCTOR FABIO GÓMEZ CASTILLO: Listo, profe.
+HÉCTOR FABIO GÓMEZ CASTILLO: Buenas noches.
+JHESSIC JOSE FLORESESCALANTE: Ahora profe,
+CESAR AUGUSTO NOVAL: Gracias,
+YEFERSON ALEXIS SALAMANCA RAMIREZ: que est muy bien.
+HÉCTOR FABIO GÓMEZ CASTILLO: Que est bien.
+CESAR AUGUSTO NOVAL: profe.
+JHESSIC JOSE FLORESESCALANTE: bendiciones.
+CESAR AUGUSTO NOVAL: Gracias, profi.
+ALFONSO GALEANO CONDE: Gracias, profe.
+ALFONSO GALEANO CONDE: Mor.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Hasta luego, que esté muy bien.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Cuídense.
+JAVIER ALEXANDER BOTELLO AGUILAR: Gracias, profe.
+JAVIER ALEXANDER BOTELLO AGUILAR: Hasta luego.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Hasta luego,
+DIANIA YURIDIA MARIN PAYOMA: Muchas gracias,
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Javier.
+DIANIA YURIDIA MARIN PAYOMA: profe.
+DIANIA YURIDIA MARIN PAYOMA: Hasta luego.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Hasta luego.
+DIANIA YURIDIA MARIN PAYOMA: Hasta luego,
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Hasta luego,
+DIANIA YURIDIA MARIN PAYOMA: compañeros.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Diana.
+YEFERSON ALEXIS SALAMANCA RAMIREZ: Ho.
+ALEXIS DUBAN ROMERO CORREA: Yeah.
+ÁNGELA MARÍA SARRIÁ REINA: Hasta luego.
+ÁNGELA MARÍA SARRIÁ REINA: Gracias,
+La reunión finalizó después de 01:29:55 👋
+Esta transcripción editable se generó automáticamente y puede contener errores. Los usuarios también pueden cambiar el texto después de que se cree.
