@@ -58,27 +58,29 @@ fprintf('Ahorro en kilometraje cubierto: %.1f km (%.1f%%)\n', ...
 X_coord = [1.0, 2.2, 1.2, 2.6, 3.4, 2.0, 4.2, 6.2];
 Y_coord = [3.6, 3.0, 1.4, 1.1, 1.8, 2.2, 2.6, 3.8];
 
-fig3 = figure('Position', [80, 80, 1150, 500], 'Color', 'w', 'Visible', 'on');
+fig3 = figure('Position', [80, 80, 1150, 500], 'Color', 'w', 'Theme', 'light', 'Visible', 'on');
 
 % Panel 1: Dijkstra (Loma Alta -> Bogota)
 subplot(1, 2, 1);
 p1 = plot(G, 'XData', X_coord, 'YData', Y_coord, 'EdgeLabel', G.Edges.Weight, ...
-    'NodeColor', [0.22, 0.48, 0.72], 'MarkerSize', 9, 'EdgeColor', [0.65, 0.68, 0.72], ...
-    'LineWidth', 1.6, 'NodeFontSize', 9, 'EdgeFontSize', 8.5);
+    'NodeColor', [0.22, 0.48, 0.72], 'MarkerSize', 9, 'EdgeColor', [0.55, 0.58, 0.62], ...
+    'LineWidth', 1.6, 'NodeFontSize', 9.5, 'EdgeFontSize', 9, ...
+    'NodeLabelColor', 'k', 'EdgeLabelColor', 'k');
 highlight(p1, ruta_dijk, 'EdgeColor', [0.85, 0.15, 0.15], 'LineWidth', 3.0, 'NodeColor', [0.85, 0.15, 0.15]);
 title(sprintf('Camino Más Corto (Dijkstra): Loma Alta \\rightarrow Bogotá (%.1f km)', dist_dijk), ...
-    'FontSize', 11, 'FontWeight', 'bold');
+    'FontSize', 11, 'FontWeight', 'bold', 'Color', 'k');
 axis off;
 
 % Panel 2: Kruskal (AEM Red Rural de Acopio)
 subplot(1, 2, 2);
 p2 = plot(G_rural, 'XData', X_coord(1:7), 'YData', Y_coord(1:7), 'EdgeLabel', G_rural.Edges.Weight, ...
-    'NodeColor', [0.22, 0.48, 0.72], 'MarkerSize', 9, 'EdgeColor', [0.78, 0.80, 0.82], ...
-    'LineWidth', 1.3, 'LineStyle', '--', 'NodeFontSize', 9, 'EdgeFontSize', 8.5);
+    'NodeColor', [0.22, 0.48, 0.72], 'MarkerSize', 9, 'EdgeColor', [0.68, 0.70, 0.74], ...
+    'LineWidth', 1.3, 'LineStyle', '--', 'NodeFontSize', 9.5, 'EdgeFontSize', 9, ...
+    'NodeLabelColor', 'k', 'EdgeLabelColor', 'k');
 highlight(p2, T_mst, 'EdgeColor', [0.15, 0.60, 0.30], 'LineWidth', 3.0, 'LineStyle', '-', 'NodeColor', [0.15, 0.60, 0.30]);
 title(sprintf('Árbol de Expansión Mínima (Kruskal): Red de Acopio (%.1f km)', dist_mst), ...
-    'FontSize', 11, 'FontWeight', 'bold');
+    'FontSize', 11, 'FontWeight', 'bold', 'Color', 'k');
 axis off;
 
-exportgraphics(fig3, fullfile(outDir, 'fig3_grafos_dijkstra_kruskal.png'), 'Resolution', 300);
+exportgraphics(fig3, fullfile(outDir, 'fig3_grafos_dijkstra_kruskal.png'), 'Resolution', 300, 'BackgroundColor', 'w');
 fprintf('\nFigura 3 exportada correctamente en: %s\n', outDir);
