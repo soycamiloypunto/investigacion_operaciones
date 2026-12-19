@@ -36,19 +36,23 @@ A = [1.5,   3;
 b = [120; 6800; 450];
 lb = [0; 0];
 
-opts = optimoptions('linprog', 'Algorithm', 'dual-simplex', 'Display', 'off');
-[x_opt, fval, exitflag, ~, lambda] = linprog(f, A, b, [], [], lb, [], opts);
-Z_opt = -fval;
+if exist('linprog', 'file') == 2 && exist('optimoptions', 'file') == 2
+    opts = optimoptions('linprog', 'Algorithm', 'dual-simplex', 'Display', 'off');
+    [x_opt, fval, exitflag, ~, lambda] = linprog(f, A, b, [], [], lb, [], opts);
+    Z_opt = -fval;
+    precios_sombra = lambda.ineqlin;
+else
+    fprintf('[Info] Optimization Toolbox no detectado: ejecutando motor Simplex nativo (MATLAB base).\n\n');
+    [x_opt, Z_opt, precios_sombra, exitflag] = simplex_nativo_max(-f, A, b);
+end
 
 % Holguras (slacks)
 holguras = b - A * x_opt;
-% Precios sombra (duales de restricciones <=)
-precios_sombra = lambda.ineqlin;
 
 fprintf('Estado de salida (exitflag): %d\n', exitflag);
 fprintf('x1* (Cajas 5 kg Uchuva organica): %.4f\n', x_opt(1));
 fprintf('x2* (Lotes 5 kg Cafe especial):   %.4f\n', x_opt(2));
-fprintf('Utilidad optima Z* (miles COP):   %.4f  ($%,.0f COP)\n', Z_opt, Z_opt*1000);
+fprintf('Utilidad optima Z* (miles COP):   %.4f  ($%.0f COP)\n', Z_opt, Z_opt*1000);
 fprintf('\n--- Holguras y Precios Sombra ---\n');
 nombres_R = {'R1: Mano de obra (h)', 'R2: Capital operativo (miles COP)', 'R3: Capacidad camioneta (kg)'};
 for i = 1:3
@@ -118,12 +122,17 @@ fprintf('==============================================================\n');
 % Restriccion adicional R4: x1 >= 50  =>  -x1 <= -50
 A_m2 = [A; -1, 0];
 b_m2 = [b; -50];
-[x_m2, fval_m2, exitflag_m2, ~, lambda_m2] = linprog(f, A_m2, b_m2, [], [], lb, [], opts);
-Z_m2 = -fval_m2;
+if exist('linprog', 'file') == 2 && exist('optimoptions', 'file') == 2
+    [x_m2, fval_m2, exitflag_m2] = linprog(f, A_m2, b_m2, [], [], lb, [], opts);
+    Z_m2 = -fval_m2;
+else
+    % Solucion nativa por Metodo de la Gran M (M = 10000)
+    [x_m2, Z_m2, exitflag_m2] = gran_m_nativo_max(-f, A, b, [1, 0], 50, 10000);
+end
 fprintf('Estado de salida: %d\n', exitflag_m2);
-fprintf('x1* (Uchuva): %.4f | x2* (Cafe): %.4f | Z* = %.4f miles COP ($%,.0f COP)\n', ...
+fprintf('x1* (Uchuva): %.4f | x2* (Cafe): %.4f | Z* = %.4f miles COP ($%.0f COP)\n', ...
     x_m2(1), x_m2(2), Z_m2, Z_m2*1000);
-fprintf('Costo de oportunidad del pedido minimo (x1 >= 50): %.2f miles COP ($%,.0f COP)\n', ...
+fprintf('Costo de oportunidad del pedido minimo (x1 >= 50): %.2f miles COP ($%.0f COP)\n', ...
     Z_opt - Z_m2, (Z_opt - Z_m2)*1000);
 
 %% ========================================================================
@@ -179,7 +188,7 @@ subplot(1, 2, 1);
 Z_iters = [0, 2615.38, 3400];
 b1 = bar(Z_iters, 0.55, 'FaceColor', [0.22, 0.52, 0.72], 'EdgeColor', 'none');
 grid on; box on;
-set(gca, 'XTickLabel', {'Iter. 0\n(0, 0)', 'Iter. 1\n(0, 26.15)', 'Iter. 2 (Ópt.)\n(40, 20)'}, 'FontSize', 10);
+set(gca, 'XTickLabel', {sprintf('Iter. 0\\n(0, 0)'), sprintf('Iter. 1\\n(0, 26.15)'), sprintf('Iter. 2 (Opt.)\\n(40, 20)')}, 'FontSize', 10);
 ylabel('Utilidad Semanal Z (miles de COP)', 'FontSize', 10, 'FontWeight', 'bold');
 title('Convergencia del Método Simplex', 'FontSize', 12, 'FontWeight', 'bold');
 ylim([0, 3950]);
@@ -194,7 +203,7 @@ b2 = barh([pct_uso, pct_holgura], 'stacked', 'BarWidth', 0.55);
 b2(1).FaceColor = [0.25, 0.62, 0.42];
 b2(2).FaceColor = [0.86, 0.88, 0.90];
 grid on; box on;
-set(gca, 'YTickLabel', {'Mano de Obra\n(120 h)', 'Capital Oper.\n($6.800 mil)', 'Vehículo\n(450 kg)'}, 'FontSize', 9.5);
+set(gca, 'YTickLabel', {sprintf('Mano de Obra\\n(120 h)'), sprintf('Capital Oper.\\n($6.800 mil)'), sprintf('Vehiculo\\n(450 kg)')}, 'FontSize', 9.5);
 xlabel('Porcentaje de Uso del Recurso (%)', 'FontSize', 10, 'FontWeight', 'bold');
 title('Uso vs. Holgura en el Óptimo (Cuellos de Botella)', 'FontSize', 12, 'FontWeight', 'bold');
 legend({'Recurso Utilizado', 'Holgura (Ocioso)'}, 'Location', 'southoutside', 'Orientation', 'horizontal');
@@ -205,3 +214,87 @@ end
 
 exportgraphics(fig2, fullfile(outDir, 'fig2_simplex_y_recursos.png'), 'Resolution', 300);
 fprintf('\nFiguras 1 y 2 exportadas correctamente en: %s\n', outDir);
+
+%% ========================================================================
+%  FUNCIONES LOCALES NATIVAS (NO REQUIEREN OPTIMIZATION TOOLBOX)
+%  ========================================================================
+function [x_opt, Z_opt, y_sombra, exitflag] = simplex_nativo_max(c, A, b)
+    % Resuelve Max c'*x s.a. A*x <= b, x >= 0 mediante Tabla Simplex
+    [m, n] = size(A);
+    T = [A, eye(m), b;
+         -c(:)', zeros(1, m), 0];
+    base = n + (1:m);
+
+    for iter = 1:100
+        [minVal, pivCol] = min(T(end, 1:end-1));
+        if minVal >= -1e-10
+            break;
+        end
+        col = T(1:m, pivCol);
+        razones = inf(m, 1);
+        pos = col > 1e-10;
+        razones(pos) = T(pos, end) ./ col(pos);
+        [~, pivRow] = min(razones);
+
+        T(pivRow, :) = T(pivRow, :) / T(pivRow, pivCol);
+        for r = 1:m+1
+            if r ~= pivRow
+                T(r, :) = T(r, :) - T(r, pivCol) * T(pivRow, :);
+            end
+        end
+        base(pivRow) = pivCol;
+    end
+
+    x_full = zeros(n + m, 1);
+    x_full(base) = T(1:m, end);
+    x_opt = x_full(1:n);
+    Z_opt = T(end, end);
+    y_sombra = T(end, n+1:n+m)';
+    exitflag = 1;
+end
+
+function [x_opt, Z_opt, exitflag] = gran_m_nativo_max(c, A_le, b_le, A_ge, b_ge, M)
+    % Resuelve Max c'*x s.a. A_le*x <= b_le, A_ge*x >= b_ge, x >= 0 (Gran M)
+    [m1, n] = size(A_le);
+    m2 = size(A_ge, 1);
+    m = m1 + m2;
+
+    % Columnas: [x (n), s (m1), e (m2), A_art (m2), LD (1)]
+    A_top = [A_le, eye(m1), zeros(m1, m2), zeros(m1, m2)];
+    A_bot = [A_ge, zeros(m2, m1), -eye(m2), eye(m2)];
+    T = [A_top, b_le;
+         A_bot, b_ge;
+         -c(:)', zeros(1, m1 + m2), M * ones(1, m2), 0];
+
+    base = [n + (1:m1), n + m1 + m2 + (1:m2)];
+    % Eliminar variables artificiales de la fila Z inicial
+    for k = 1:m2
+        T(end, :) = T(end, :) - M * T(m1 + k, :);
+    end
+
+    for iter = 1:100
+        [minVal, pivCol] = min(T(end, 1:end-1));
+        if minVal >= -1e-10
+            break;
+        end
+        col = T(1:m, pivCol);
+        razones = inf(m, 1);
+        pos = col > 1e-10;
+        razones(pos) = T(pos, end) ./ col(pos);
+        [~, pivRow] = min(razones);
+
+        T(pivRow, :) = T(pivRow, :) / T(pivRow, pivCol);
+        for r = 1:m+1
+            if r ~= pivRow
+                T(r, :) = T(r, :) - T(r, pivCol) * T(pivRow, :);
+            end
+        end
+        base(pivRow) = pivCol;
+    end
+
+    x_full = zeros(n + m1 + 2*m2, 1);
+    x_full(base) = T(1:m, end);
+    x_opt = x_full(1:n);
+    Z_opt = T(end, end);
+    exitflag = 1;
+end
