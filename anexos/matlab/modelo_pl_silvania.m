@@ -138,7 +138,7 @@ fprintf('Costo de oportunidad del pedido minimo (x1 >= 50): %.2f miles COP ($%.0
 %% ========================================================================
 %  FIGURA 1: METODO GRAFICO Y REGION FACTIBLE (CON SOLUCION OPTIMA)
 %  ========================================================================
-fig1 = figure('Position', [100, 100, 900, 600], 'Color', 'w', 'Visible', 'off');
+fig1 = figure('Position', [100, 100, 900, 600], 'Color', 'w', 'Visible', 'on');
 hold on; grid on; box on;
 
 x1_vals = linspace(0, 100, 400);
@@ -182,7 +182,7 @@ exportgraphics(fig1, fullfile(outDir, 'fig1_metodo_grafico_silvania.png'), 'Reso
 %% ========================================================================
 %  FIGURA 2: EVOLUCION DE Z POR ITERACION DEL SIMPLEX + USO DE RECURSOS
 %  ========================================================================
-fig2 = figure('Position', [100, 100, 960, 440], 'Color', 'w', 'Visible', 'off');
+fig2 = figure('Position', [100, 100, 960, 440], 'Color', 'w', 'Visible', 'on');
 
 subplot(1, 2, 1);
 Z_iters = [0, 2615.38, 3400];

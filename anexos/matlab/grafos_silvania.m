@@ -58,7 +58,7 @@ fprintf('Ahorro en kilometraje cubierto: %.1f km (%.1f%%)\n', ...
 X_coord = [1.0, 2.2, 1.2, 2.6, 3.4, 2.0, 4.2, 6.2];
 Y_coord = [3.6, 3.0, 1.4, 1.1, 1.8, 2.2, 2.6, 3.8];
 
-fig3 = figure('Position', [80, 80, 1150, 500], 'Color', 'w', 'Visible', 'off');
+fig3 = figure('Position', [80, 80, 1150, 500], 'Color', 'w', 'Visible', 'on');
 
 % Panel 1: Dijkstra (Loma Alta -> Bogota)
 subplot(1, 2, 1);
