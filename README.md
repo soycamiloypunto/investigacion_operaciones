@@ -29,12 +29,16 @@ investigacion_operaciones/
 │   ├── README.md                                           <-- Guía detallada de Excel Solver y scripts MATLAB
 │   ├── Anexos_Datos_y_Solver_G01.xlsx                      <-- 5 hojas: fuentes 2024-2026, costos, Solver, sensibilidad, grafos
 │   ├── matlab/
-│   │   ├── modelo_pl_silvania.m                            <-- Programación Lineal, Gran M y Sensibilidad (linprog)
+│   │   ├── modelo_pl_silvania.m                            <-- Programación Lineal y Sensibilidad (linprog / nativo)
+│   │   ├── gran_m_silvania.m                               <-- Script dedicado: Método de la Gran M paso a paso (x1 >= 50)
 │   │   └── grafos_silvania.m                               <-- Red vial Silvania -> Subia -> Bogotá (Dijkstra y Kruskal)
 │   └── figuras/
 │       ├── fig1_metodo_grafico_silvania.png                <-- Región factible y solución óptima
 │       ├── fig2_simplex_y_recursos.png                     <-- Convergencia Simplex y cuellos de botella
 │       └── fig3_grafos_dijkstra_kruskal.png                <-- Grafos Dijkstra y Árbol de Expansión Mínima Kruskal
+├── presentacion/                                           <-- Sustentación final (4:20 min)
+│   ├── index.html                                          <-- Presentación interactiva HTML (paleta pastel café/uchuva/Silvania)
+│   └── guion_sustentacion.md                               <-- Guion detallado cronometrado para los 4 integrantes
 └── docs/                                                   <-- Insumos base del curso, transcripciones y planeación
     ├── README.md                                           <-- Índice completo de guías G1-G7, talleres y sesiones
     ├── ACA.pdf                                             <-- Rúbrica oficial y tabla de penalizaciones
@@ -57,6 +61,7 @@ investigacion_operaciones/
 * **Guía detallada de uso y explicación paso a paso:** [anexos/README.md](./anexos/README.md)
 * **Libro de Excel (datos 2024–2026 + plantilla Solver):** [anexos/Anexos_Datos_y_Solver_G01.xlsx](./anexos/Anexos_Datos_y_Solver_G01.xlsx)
 * **Script MATLAB — Programación Lineal y Sensibilidad:** [anexos/matlab/modelo_pl_silvania.m](./anexos/matlab/modelo_pl_silvania.m)
+* **Script MATLAB — Método de la Gran M paso a paso:** [anexos/matlab/gran_m_silvania.m](./anexos/matlab/gran_m_silvania.m)
 * **Script MATLAB — Teoría de Grafos (Dijkstra y Kruskal):** [anexos/matlab/grafos_silvania.m](./anexos/matlab/grafos_silvania.m)
 * **Gráficas en alta resolución:** [Figura 1 (Gráfico)](./anexos/figuras/fig1_metodo_grafico_silvania.png) · [Figura 2 (Simplex y Recursos)](./anexos/figuras/fig2_simplex_y_recursos.png) · [Figura 3 (Grafos)](./anexos/figuras/fig3_grafos_dijkstra_kruskal.png)
 
@@ -66,9 +71,9 @@ investigacion_operaciones/
 * **Plan maestro y checklist del equipo `G01`:** [docs/plan.md](./docs/plan.md)
 * **Resumen de todas las semanas (`G1`–`G7` + sesiones):** [docs/resumen_materiales.md](./docs/resumen_materiales.md)
 
-### 4. Sustentación (En Pausa hasta Versión Definitiva del PDF)
-* **Presentación interactiva HTML (tonos blancos y pasteles):** *(Por generar al aprobar el documento definitivo)*
-* **Guion de sustentación (4 integrantes, ~4:15 min):** *(Por generar al aprobar el documento definitivo)*
+### 4. Sustentación (Listo para Grabación — 4:20 min)
+* **Presentación interactiva HTML (paleta pastel café, uchuva y Silvania):** [presentacion/index.html](./presentacion/index.html)
+* **Guion detallado de sustentación (repartición exacta de 4:20 min entre los 4 integrantes):** [presentacion/guion_sustentacion.md](./presentacion/guion_sustentacion.md)
 * **Enlace al video de sustentación (3–5 min):** *(Pendiente de grabación y publicación)*
 
 ---

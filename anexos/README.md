@@ -11,7 +11,8 @@ Esta carpeta reúne todos los **archivos medibles, scripts de validación comput
 | Archivo | Tipo | Qué contiene y para qué sirve |
 | :--- | :---: | :--- |
 | [Anexos_Datos_y_Solver_G01.xlsx](./Anexos_Datos_y_Solver_G01.xlsx) | Excel (`.xlsx`) | 5 hojas con datos oficiales verificables (2024–2026), costos con fórmulas vivas, plantilla lista para **Excel Solver**, tabla de sensibilidad y matriz de grafos. |
-| [matlab/modelo_pl_silvania.m](./matlab/modelo_pl_silvania.m) | MATLAB (`.m`) | Resuelve Programación Lineal Base (`linprog`), escenario **Gran M** ($x_1 \ge 50$), vértices, precios sombra, rangos permisibles y exporta las Figuras 1 y 2. |
+| [matlab/modelo_pl_silvania.m](./matlab/modelo_pl_silvania.m) | MATLAB (`.m`) | Resuelve Programación Lineal Base (`linprog` o motor Simplex nativo), escenario Gran M, vértices, precios sombra, rangos permisibles y exporta las Figuras 1 y 2. |
+| [matlab/gran_m_silvania.m](./matlab/gran_m_silvania.m) | MATLAB (`.m`) | **Script dedicado al Método de la Gran M paso a paso** ($x_1 \ge 50$, $M = 10.000$): imprime todas las tablas (Inicial ajustada, Iteración 1, Iteración 2 Óptima) y grafica la comparativa vs. Modelo Base. |
 | [matlab/grafos_silvania.m](./matlab/grafos_silvania.m) | MATLAB (`.m`) | Modela la red vial real de 8 nodos (Veredas de Silvania → Subia → Bogotá), ejecuta **Dijkstra** y **Kruskal (AEM)** y exporta la Figura 3. |
 | [figuras/fig1_metodo_grafico_silvania.png](./figuras/fig1_metodo_grafico_silvania.png) | Imagen (`.png`) | Gráfica de la región factible, restricciones, isoutilidad $Z^*$ y comparación Óptimo Base vs. Gran M. |
 | [figuras/fig2_simplex_y_recursos.png](./figuras/fig2_simplex_y_recursos.png) | Imagen (`.png`) | Convergencia de $Z$ en las iteraciones del Simplex y barras de uso vs. holgura (cuellos de botella). |
@@ -82,7 +83,15 @@ Si nunca has usado Solver en Excel, sigue exactamente estos 5 pasos:
 
 ---
 
-### Script 2: [grafos_silvania.m](./matlab/grafos_silvania.m)
+### Script 2: [gran_m_silvania.m](./matlab/gran_m_silvania.m) *(Dedicado al Método de la Gran M)*
+* Funciona 100% en **MATLAB base** (sin Optimization Toolbox).
+* Implementa el escenario de compromiso comercial mínimo $x_1 \ge 50$ con variable de exceso $-e_4$, variable artificial $+A_4$ y penalización $M = 10.000$.
+* Imprime en consola exactamente las 3 tablas del documento: **Tabla Inicial Ajustada** (tras $Z - 10.000 \cdot R_4$), **Iteración 1** (entra $x_1$, sale $A_4$) e **Iteración 2 Óptima Final** (entra $x_2$, sale $s_1$, $x_1 = 50, x_2 = 15, Z = \$3.250.000$ COP).
+* Cuantifica el costo de oportunidad ($\$150.000$/sem) y genera la gráfica comparativa `fig4_gran_m_comparativo.png`.
+
+---
+
+### Script 3: [grafos_silvania.m](./matlab/grafos_silvania.m)
 * **Bloque 1 — Construcción del Grafo:** Crea el grafo no dirigido ponderado `G = graph(s, t, w, nodos)` con los **8 nodos reales** (Loma Alta, Yayatá, Santa Rita, Azafranal, Quebrada Honda, Silvania Casco, Subia Acopio y Bogotá Corabastos) y **12 aristas** ponderadas en kilómetros.
 * **Bloque 2 — Algoritmo de Dijkstra (`shortestpath`):** Recorre los 7 nodos rurales y calcula la ruta de menor distancia hacia Bogotá, demostrando que salir por **Subia** ahorra entre 3,0 y 11,0 km (Loma Alta → Yayatá → Subia → Bogotá = **62,0 km**).
 * **Bloque 3 — Algoritmo de Kruskal (`minspantree`):** Extrae el subgrafo rural de 7 nodos (`rmnode(G, 'Bogota (Corabastos)')`) y ejecuta `minspantree(G_rural, 'Method', 'sparse')`, obteniendo exactamente **6 aristas** con longitud total de **36,0 km** frente a los 73,0 km de la red rural completa (**50,7% de ahorro**).

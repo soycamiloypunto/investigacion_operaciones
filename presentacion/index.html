@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ACA Investigación de Operaciones (ISD41) — Grupo G01 | Subia, Silvania</title>
+  <style>
+    :root {
+      --bg: #FCFBF8;
+      --card: #FFFFFF;
+      --ink: #2C241E;
+      --muted: #6A5D53;
+      /* Paleta pastel: Uchuva, Café y Silvania */
+      --uchuva-bg: #FDF1D6;
+      --uchuva-accent: #C77A14;
+      --cafe-bg: #F3E8DE;
+      --cafe-accent: #7A4B2A;
+      --silvania-bg: #E3F1E7;
+      --silvania-accent: #2E6F4E;
+      --border: #EAE2D7;
+      --shadow: 0 10px 28px rgba(60, 42, 28, 0.06);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      background: #F4EFE8;
+      color: var(--ink);
+      height: 100vh;
+      width: 100vw;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .deck {
+      position: relative;
+      width: 100vw;
+      height: 100vh;
+      max-width: 1440px;
+      max-height: 860px;
+      background: var(--bg);
+      box-shadow: 0 20px 60px rgba(44, 36, 30, 0.12);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .progress-bar {
+      height: 5px;
+      background: linear-gradient(90deg, var(--silvania-accent), var(--uchuva-accent), var(--cafe-accent));
+      transition: width 0.35s ease;
+    }
+
+    .slides-wrapper {
+      flex: 1;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .slide {
+      position: absolute;
+      inset: 0;
+      padding: 40px 60px 28px 60px;
+      display: flex;
+      flex-direction: column;
+      opacity: 0;
+      pointer-events: none;
+      transform: translateX(24px);
+      transition: opacity 0.35s ease, transform 0.35s ease;
+    }
+
+    .slide.active {
+      opacity: 1;
+      pointer-events: auto;
+      transform: translateX(0);
+    }
+
+    .pill {
+      display: inline-block;
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+      width: fit-content;
+    }
+    .pill-silvania { background: var(--silvania-bg); color: var(--silvania-accent); }
+    .pill-uchuva   { background: var(--uchuva-bg);   color: var(--uchuva-accent); }
+    .pill-cafe     { background: var(--cafe-bg);     color: var(--cafe-accent); }
+
+    h1 {
+      font-family: Georgia, 'Times New Roman', serif;
+      font-size: 2.35rem;
+      line-height: 1.2;
+      color: var(--ink);
+      margin-bottom: 14px;
+    }
+
+    h2 {
+      font-family: Georgia, 'Times New Roman', serif;
+      font-size: 1.95rem;
+      line-height: 1.22;
+      color: var(--ink);
+      margin-bottom: 18px;
+    }
+
+    .subtitle {
+      font-size: 1.08rem;
+      color: var(--muted);
+      line-height: 1.5;
+      max-width: 900px;
+    }
+
+    /* Portada */
+    .cover-layout {
+      flex: 1;
+      display: grid;
+      grid-template-columns: 1.35fr 0.95fr;
+      gap: 36px;
+      align-items: center;
+    }
+
+    .cover-deco {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+    .dot { width: 14px; height: 14px; border-radius: 50%; }
+    .dot-s { background: var(--silvania-accent); }
+    .dot-u { background: var(--uchuva-accent); }
+    .dot-c { background: var(--cafe-accent); }
+
+    .cover-meta-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 26px 28px;
+      box-shadow: var(--shadow);
+    }
+
+    .cover-meta-card h3 {
+      font-size: 0.95rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--cafe-accent);
+      margin-bottom: 14px;
+      border-bottom: 2px solid var(--cafe-bg);
+      padding-bottom: 8px;
+    }
+
+    .member-row {
+      display: flex;
+      flex-direction: column;
+      padding: 7px 0;
+      border-bottom: 1px dashed var(--border);
+    }
+    .member-row:last-child { border-bottom: none; }
+    .member-name { font-weight: 700; font-size: 0.96rem; color: var(--ink); }
+    .member-mail { font-size: 0.84rem; color: var(--muted); }
+
+    .inst-box {
+      margin-top: 22px;
+      padding: 14px 18px;
+      border-radius: 14px;
+      background: var(--silvania-bg);
+      font-size: 0.92rem;
+      color: var(--silvania-accent);
+      line-height: 1.5;
+    }
+
+    /* Grids & Cards */
+    .grid-2 {
+      flex: 1;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 26px;
+      align-items: center;
+    }
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      margin-top: 8px;
+    }
+    .grid-4 {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+      margin-top: 8px;
+    }
+    .grid-asym {
+      flex: 1;
+      display: grid;
+      grid-template-columns: 0.85fr 1.25fr;
+      gap: 28px;
+      align-items: center;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 22px 24px;
+      box-shadow: var(--shadow);
+    }
+    .card-uchuva   { background: var(--uchuva-bg);   border-color: #F0D49B; }
+    .card-cafe     { background: var(--cafe-bg);     border-color: #E2CBB7; }
+    .card-silvania { background: var(--silvania-bg); border-color: #C2DFCC; }
+
+    .kpi-value {
+      font-family: Georgia, 'Times New Roman', serif;
+      font-size: 2.1rem;
+      font-weight: 700;
+      margin: 6px 0;
+    }
+    .kpi-label {
+      font-size: 0.85rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+    }
+    .kpi-desc {
+      font-size: 0.94rem;
+      color: var(--ink);
+      line-height: 1.45;
+      margin-top: 6px;
+    }
+
+    .c-uchuva   { color: var(--uchuva-accent); }
+    .c-cafe     { color: var(--cafe-accent); }
+    .c-silvania { color: var(--silvania-accent); }
+
+    .clean-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-top: 10px;
+    }
+    .clean-list li {
+      padding-left: 18px;
+      position: relative;
+      font-size: 1rem;
+      line-height: 1.45;
+    }
+    .clean-list li::before {
+      content: "•";
+      position: absolute;
+      left: 0;
+      color: var(--uchuva-accent);
+      font-weight: 900;
+      font-size: 1.2rem;
+    }
+
+    .formula-card {
+      background: #FFFFFF;
+      border-left: 5px solid var(--cafe-accent);
+      border-radius: 12px;
+      padding: 16px 20px;
+      box-shadow: var(--shadow);
+      font-family: 'Cambria Math', Georgia, serif;
+      font-size: 1.05rem;
+      line-height: 1.7;
+      margin-bottom: 14px;
+    }
+
+    .img-frame {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 14px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      max-height: 520px;
+    }
+    .img-frame img {
+      max-width: 100%;
+      max-height: 455px;
+      object-fit: contain;
+      border-radius: 8px;
+    }
+    .img-caption {
+      font-size: 0.82rem;
+      color: var(--muted);
+      margin-top: 8px;
+      text-align: center;
+    }
+
+    .vs-box {
+      display: grid;
+      grid-template-columns: 1fr auto 1fr;
+      gap: 20px;
+      align-items: center;
+      margin-top: 16px;
+    }
+    .vs-badge {
+      width: 54px;
+      height: 54px;
+      border-radius: 50%;
+      background: var(--uchuva-bg);
+      color: var(--uchuva-accent);
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.1rem;
+      border: 2px solid #F0D49B;
+    }
+
+    /* Footer */
+    footer {
+      height: 52px;
+      background: #FFFFFF;
+      border-top: 1px solid var(--border);
+      padding: 0 36px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 0.84rem;
+      color: var(--muted);
+    }
+
+    .footer-left { font-weight: 600; color: var(--cafe-accent); }
+    .footer-center { font-weight: 600; color: var(--silvania-accent); }
+    .footer-right { display: flex; align-items: center; gap: 12px; }
+
+    .nav-btn {
+      background: var(--cafe-bg);
+      color: var(--cafe-accent);
+      border: none;
+      border-radius: 8px;
+      padding: 6px 12px;
+      font-weight: 700;
+      cursor: pointer;
+      font-size: 0.84rem;
+      transition: background 0.2s;
+    }
+    .nav-btn:hover { background: #E5D4C3; }
+    .page-num { font-weight: 700; color: var(--ink); min-width: 44px; text-align: center; }
+
+    @media (max-width: 960px) {
+      .cover-layout, .grid-2, .grid-3, .grid-4, .grid-asym, .vs-box { grid-template-columns: 1fr; }
+      .slide { padding: 24px; overflow-y: auto; }
+    }
+  </style>
+</head>
+<body>
+  <div class="deck">
+    <div class="progress-bar" id="progressBar" style="width: 11.1%"></div>
+
+    <div class="slides-wrapper">
+
+      <!-- SLIDE 1: PORTADA -->
+      <section class="slide active" data-speaker="Portada Institucional · Grupo G01">
+        <div class="cover-layout">
+          <div>
+            <div class="cover-deco">
+              <span class="dot dot-s"></span>
+              <span class="dot dot-u"></span>
+              <span class="dot dot-c"></span>
+            </div>
+            <span class="pill pill-silvania">ACA Proyecto Final · Investigación de Operaciones (ISD41)</span>
+            <h1>Optimización de la Comercialización Directa y Red Logística en Subia, Silvania</h1>
+            <p class="subtitle">
+              Programación Lineal, Método de la Gran M, Análisis de Sensibilidad y Teoría de Grafos aplicados a <strong>Uchuva Orgánica</strong> y <strong>Café Especial de Altura</strong>.
+            </p>
+            <div class="inst-box">
+              <strong>Corporación Unificada Nacional de Educación Superior (CUN)</strong><br />
+              Escuela de Ingeniería · Programa de Ingeniería de Sistemas<br />
+              Docente: Yeferson Alexis Salamanca Ramírez · Bogotá D.C., Diciembre de 2026
+            </div>
+          </div>
+
+          <div class="cover-meta-card">
+            <h3>Integrantes · Grupo G01</h3>
+            <div class="member-row">
+              <span class="member-name">Juan Fernando Bustamante Acevedo (Líder)</span>
+              <span class="member-mail">juan.bustamantea@cun.edu.co</span>
+            </div>
+            <div class="member-row">
+              <span class="member-name">Jorge Eliecer Gambin Zabaleta</span>
+              <span class="member-mail">jorge.gambin@cun.edu.co</span>
+            </div>
+            <div class="member-row">
+              <span class="member-name">Cristian Camilo Tabares Villanueva</span>
+              <span class="member-mail">cristian.tabaresv@cun.edu.co</span>
+            </div>
+            <div class="member-row">
+              <span class="member-name">Alfonso Galeano Conde</span>
+              <span class="member-mail">alfonso.galeano@cun.edu.co</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SLIDE 2: PROBLEMA REAL (CRISTIAN 0:00 - 1:05) -->
+      <section class="slide" data-speaker="0:00 – 1:05 · Cristian Camilo Tabares">
+        <span class="pill pill-uchuva">1. Contexto y Problemática Real</span>
+        <h2>El reto comercial de los productores orgánicos de Subia, Silvania</h2>
+        <div class="grid-3" style="margin-top: 18px;">
+          <div class="card card-cafe">
+            <div class="kpi-label">Brecha de Intermediación</div>
+            <div class="kpi-value c-cafe">Hasta 50%</div>
+            <p class="kpi-desc">Pérdida del margen neto al entregar la cosecha a acopiadores en carretera (DANE, 2024).</p>
+          </div>
+          <div class="card card-uchuva">
+            <div class="kpi-label">Producto x₁ · Lote 5 kg</div>
+            <div class="kpi-value c-uchuva">Uchuva Orgánica</div>
+            <p class="kpi-desc">Utilidad directa: <strong>$35.000 COP / caja</strong>.<br />Alta exigencia de cosecha y selección.</p>
+          </div>
+          <div class="card card-silvania">
+            <div class="kpi-label">Producto x₂ · Lote 5 kg (10 lb)</div>
+            <div class="kpi-value c-silvania">Café Especial</div>
+            <p class="kpi-desc">Utilidad directa: <strong>$100.000 COP / lote</strong>.<br />Mayor margen y mayor capital operativo.</p>
+          </div>
+        </div>
+        <div class="card" style="margin-top: 22px;">
+          <strong style="color: var(--silvania-accent);">¿Por qué Investigación de Operaciones?</strong>
+          <p class="kpi-desc">Vender directo en Bogotá exige equilibrar <strong>mano de obra limitada</strong>, <strong>capital semanal</strong>, <strong>peso de la camioneta</strong> y <strong>rutas veredales</strong> con decisiones matemáticas, no a ojo.</p>
+        </div>
+      </section>
+
+      <!-- SLIDE 3: DATOS VERIFICABLES Y OBJETIVOS (CRISTIAN 0:00 - 1:05) -->
+      <section class="slide" data-speaker="0:00 – 1:05 · Cristian Camilo Tabares">
+        <span class="pill pill-silvania">2. Fuentes Verificables (2024–2026) y Objetivos</span>
+        <h2>Datos reales de entidades oficiales y meta del proyecto</h2>
+        <div class="grid-4">
+          <div class="card card-uchuva">
+            <div class="kpi-label">DANE / Corabastos</div>
+            <div class="kpi-value c-uchuva" style="font-size: 1.55rem;">$7.000 / kg</div>
+            <p class="kpi-desc">Ref. mayorista uchuva vs. <strong>$15.000/kg</strong> directo.</p>
+          </div>
+          <div class="card card-cafe">
+            <div class="kpi-label">FNC (Dic. 2026)</div>
+            <div class="kpi-value c-cafe" style="font-size: 1.55rem;">$2.115.000</div>
+            <p class="kpi-desc">Carga 125 kg pergamino; directo <strong>$36.000/lb</strong>.</p>
+          </div>
+          <div class="card card-silvania">
+            <div class="kpi-label">MinTrabajo (2026)</div>
+            <div class="kpi-value c-silvania" style="font-size: 1.55rem;">$8.338 / h</div>
+            <p class="kpi-desc">Hora ordinaria legal (SMLMV 2026, 42 h).</p>
+          </div>
+          <div class="card">
+            <div class="kpi-label">Vía Sumapaz & Maps</div>
+            <div class="kpi-value" style="font-size: 1.55rem; color: var(--ink);">$19.700–$22.700</div>
+            <p class="kpi-desc">Peaje Chusacá + red real de 8 nodos (48–62 km).</p>
+          </div>
+        </div>
+        <div class="card card-silvania" style="margin-top: 22px;">
+          <div class="kpi-label" style="color: var(--silvania-accent);">Objetivo General del Grupo G01</div>
+          <p style="font-size: 1.05rem; margin-top: 6px; line-height: 1.5;">
+            <strong>Optimizar el plan semanal de comercialización directa y la red logística de acopio</strong> en Subia, Silvania, integrando Programación Lineal, Simplex, Gran M, Análisis de Sensibilidad y Teoría de Grafos (validados en Excel Solver y MATLAB).
+          </p>
+        </div>
+      </section>
+
+      <!-- SLIDE 4: MODELO BASE Y MÉTODO GRÁFICO (JUAN FERNANDO 1:05 - 2:10) -->
+      <section class="slide" data-speaker="1:05 – 2:10 · Juan Fernando Bustamante (Líder)">
+        <span class="pill pill-cafe">3. Modelo Base y Método Gráfico (U1–U3)</span>
+        <h2>Formulación matemática y región factible</h2>
+        <div class="grid-asym">
+          <div>
+            <div class="formula-card">
+              <strong style="color: var(--silvania-accent);">Maximizar Z = 35x₁ + 100x₂</strong> <span style="font-size:0.85rem; color:var(--muted);">(miles COP)</span><br />
+              <strong>R1 (Mano de obra):</strong> 1,5x₁ + 3x₂ ≤ 120 h<br />
+              <strong>R2 (Capital):</strong> 40x₁ + 260x₂ ≤ 6.800 mil<br />
+              <strong>R3 (Vehículo):</strong> 5x₁ + 5x₂ ≤ 450 kg<br />
+              <strong>No negatividad:</strong> x₁, x₂ ≥ 0
+            </div>
+            <div class="card card-uchuva">
+              <strong class="c-uchuva">Vértice Óptimo B*(40, 20)</strong>
+              <ul class="clean-list">
+                <li>Intersección exacta de <strong>R1 y R2</strong> (Gauss-Jordan y Cramer, D = 270).</li>
+                <li>La recta <strong>R3</strong> queda por encima: la camioneta no limita.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="img-frame">
+            <img src="../anexos/figuras/fig1_metodo_grafico_silvania.png" alt="Método Gráfico y Región Factible MATLAB" />
+            <div class="img-caption">Figura 1. Región factible y óptimo B*(40, 20) generados en MATLAB R2026b.</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SLIDE 5: SIMPLEX ESTÁNDAR Y VALIDACIÓN (JUAN FERNANDO 1:05 - 2:10) -->
+      <section class="slide" data-speaker="1:05 – 2:10 · Juan Fernando Bustamante (Líder)">
+        <span class="pill pill-silvania">4. Método Simplex Estándar y Validación (U4 & U6)</span>
+        <h2>Solución óptima global en 2 iteraciones</h2>
+        <div class="grid-3" style="margin-bottom: 16px;">
+          <div class="card card-uchuva" style="padding: 16px 20px;">
+            <div class="kpi-label">Uchuva Orgánica (x₁*)</div>
+            <div class="kpi-value c-uchuva" style="font-size: 1.85rem;">40 cajas / sem</div>
+          </div>
+          <div class="card card-cafe" style="padding: 16px 20px;">
+            <div class="kpi-label">Café Especial (x₂*)</div>
+            <div class="kpi-value c-cafe" style="font-size: 1.85rem;">20 lotes / sem</div>
+          </div>
+          <div class="card card-silvania" style="padding: 16px 20px;">
+            <div class="kpi-label">Utilidad Neta Óptima (Z*)</div>
+            <div class="kpi-value c-silvania" style="font-size: 1.85rem;">$3.400.000 / sem</div>
+          </div>
+        </div>
+        <div class="img-frame" style="flex: 1;">
+          <img src="../anexos/figuras/fig2_simplex_y_recursos.png" alt="Convergencia Simplex y Cuellos de Botella" style="max-height: 315px;" />
+          <div class="img-caption">Figura 2. Convergencia del Simplex ($0 → $2.615,4 mil → $3.400 mil) y uso de recursos validado en Excel Solver y MATLAB.</div>
+        </div>
+      </section>
+
+      <!-- SLIDE 6: MÉTODO DE LA GRAN M (ALFONSO 2:10 - 3:15) -->
+      <section class="slide" data-speaker="2:10 – 3:15 · Alfonso Galeano Conde">
+        <span class="pill pill-uchuva">5. Escenario Ampliado: Método de la Gran M (U4)</span>
+        <h2>¿Cuánto cuesta aceptar un pedido mínimo de 50 cajas de uchuva?</h2>
+        <div class="formula-card" style="text-align: center;">
+          <strong>R4 (Compromiso comercial):</strong> x₁ ≥ 50 &nbsp;⇒&nbsp; x₁ − e₄ + A₄ = 50 &nbsp;|&nbsp;
+          <strong>Max Z = 35x₁ + 100x₂ − 10.000 A₄</strong> (M = 10.000)
+        </div>
+        <div class="vs-box">
+          <div class="card card-silvania">
+            <div class="kpi-label">Óptimo Libre (Simplex Base)</div>
+            <div class="kpi-value c-silvania">$3.400.000 COP</div>
+            <ul class="clean-list">
+              <li><strong>40</strong> cajas uchuva + <strong>20</strong> lotes café</li>
+              <li>Mano de obra y capital al 100%</li>
+              <li>Vehículo con 150 kg libres</li>
+            </ul>
+          </div>
+          <div class="vs-badge">VS</div>
+          <div class="card card-uchuva">
+            <div class="kpi-label">Escenario Gran M (x₁ ≥ 50)</div>
+            <div class="kpi-value c-uchuva">$3.250.000 COP</div>
+            <ul class="clean-list">
+              <li><strong>50</strong> cajas uchuva + <strong>15</strong> lotes café (A₄ = 0)</li>
+              <li>Sacrifica 5 lotes de café por tope de 120 h</li>
+              <li>Sobran $900 mil de capital y 125 kg</li>
+            </ul>
+          </div>
+        </div>
+        <div class="card card-cafe" style="margin-top: 18px; text-align: center;">
+          <strong class="c-cafe" style="font-size: 1.08rem;">Costo de oportunidad cuantificado: −$150.000 COP / semana (−$600.000 COP / mes)</strong>
+        </div>
+      </section>
+
+      <!-- SLIDE 7: ANÁLISIS DE SENSIBILIDAD (ALFONSO 2:10 - 3:15) -->
+      <section class="slide" data-speaker="2:10 – 3:15 · Alfonso Galeano Conde">
+        <span class="pill pill-cafe">6. Análisis de Sensibilidad y Decisiones (U5)</span>
+        <h2>¿Dónde invertir primero y dónde NO botar el dinero?</h2>
+        <div class="grid-3" style="margin-top: 14px;">
+          <div class="card card-silvania">
+            <div class="kpi-label">Prioridad #1 · Mano de Obra</div>
+            <div class="kpi-value c-silvania">$18.889 / h</div>
+            <p class="kpi-desc"><strong>Precio sombra</strong> (Rango: 78,5 – 156,8 h).<br />Frente al costo SMLMV ($8.338/h), cada hora extra deja <strong>+$10.551 netos</strong>.</p>
+          </div>
+          <div class="card card-uchuva">
+            <div class="kpi-label">Prioridad #2 · Capital Operativo</div>
+            <div class="kpi-value c-uchuva">16,7% / sem</div>
+            <p class="kpi-desc"><strong>Precio sombra: $0,1667</strong> (Rango: $3,2M – $10,4M).<br />Cada $1.000 extra de capital aporta $166,7 semanales.</p>
+          </div>
+          <div class="card card-cafe">
+            <div class="kpi-label">No Invertir · Camioneta</div>
+            <div class="kpi-value c-cafe">$0 (Holgura)</div>
+            <p class="kpi-desc"><strong>Sobran 150 kg</strong> por viaje (33,3% ocioso).<br />Alquilar un camión más grande hoy tiene retorno cero.</p>
+          </div>
+        </div>
+        <div class="card" style="margin-top: 20px;">
+          <strong style="color: var(--silvania-accent);">Estabilidad del Plan Óptimo (40, 20):</strong>
+          <p class="kpi-desc">El plan se mantiene intacto si la utilidad de la uchuva oscila entre <strong>$15.385 y $50.000</strong> o la del café entre <strong>$70.000 y $227.500</strong>.</p>
+        </div>
+      </section>
+
+      <!-- SLIDE 8: TEORÍA DE GRAFOS (JORGE 3:15 - 4:20) -->
+      <section class="slide" data-speaker="3:15 – 4:20 · Jorge Eliecer Gambin">
+        <span class="pill pill-silvania">7. Teoría de Grafos: Logística Rural (U7)</span>
+        <h2>Red vial real de las veredas de Silvania hacia Bogotá</h2>
+        <div class="img-frame" style="margin-bottom: 16px;">
+          <img src="../anexos/figuras/fig3_grafos_dijkstra_kruskal.png" alt="Grafos Dijkstra y Kruskal Silvania" style="max-height: 315px;" />
+          <div class="img-caption">Figura 3. Ruta más corta Dijkstra (rojo) y Árbol de Expansión Mínima Kruskal (verde) generados en MATLAB.</div>
+        </div>
+        <div class="grid-2" style="flex: none;">
+          <div class="card card-uchuva" style="padding: 16px 20px;">
+            <strong class="c-uchuva">Dijkstra — Camino Más Corto a Bogotá</strong>
+            <p class="kpi-desc">Loma Alta → Yayatá → Subia → Bogotá = <strong>62,0 km</strong>. Acopiar en Subia ahorra entre <strong>3 y 11 km</strong> por viaje.</p>
+          </div>
+          <div class="card card-silvania" style="padding: 16px 20px;">
+            <strong class="c-silvania">Kruskal — Red Mínima de Acopio Rural</strong>
+            <p class="kpi-desc">Conecta los 7 nodos rurales con 6 aristas en <strong>36,0 km</strong> (vs. 73,0 km totales) = <strong>50,7% de ahorro</strong>.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- SLIDE 9: CONCLUSIONES Y CIERRE (JORGE 3:15 - 4:20) -->
+      <section class="slide" data-speaker="3:15 – 4:20 · Jorge Eliecer Gambin">
+        <span class="pill pill-cafe">8. Conclusiones y Cierre · Grupo G01</span>
+        <h2>Decisiones basadas en datos para el campo de Silvania</h2>
+        <div class="grid-2" style="align-items: stretch; margin-top: 8px;">
+          <div class="card card-silvania">
+            <strong class="c-silvania" style="font-size: 1.05rem;">1. Rentabilidad sin intermediarios</strong>
+            <p class="kpi-desc">Combinar <strong>40 cajas de uchuva</strong> y <strong>20 lotes de café</strong> genera <strong>$3.400.000 COP/sem</strong> con los mismos recursos.</p>
+          </div>
+          <div class="card card-uchuva">
+            <strong class="c-uchuva" style="font-size: 1.05rem;">2. Inversión inteligente y contratos</strong>
+            <p class="kpi-desc">Priorizar <strong>horas de mano de obra</strong> y capital; no ampliar vehículo. Gran M cuantifica contratos rígidos ($150 mil/sem).</p>
+          </div>
+          <div class="card card-cafe">
+            <strong class="c-cafe" style="font-size: 1.05rem;">3. Logística veredal eficiente</strong>
+            <p class="kpi-desc">Subia como centro de acopio + árbol mínimo de Kruskal (<strong>36,0 km</strong>) reducen a la mitad el kilometraje rural.</p>
+          </div>
+          <div class="card">
+            <strong style="color: var(--ink); font-size: 1.05rem;">4. Rigor y trabajo en equipo G01</strong>
+            <p class="kpi-desc">Cálculos manuales, Excel Solver y MATLAB alineados 100%.<br />
+            <a href="https://drive.google.com/drive/folders/1qg_8sNWp1Uz4enI9hoGlEquGsqWYR2TH?usp=drive_link" target="_blank" style="font-size: 0.85rem; color: var(--silvania-accent); font-weight: 700; text-decoration: underline;">Carpeta compartida del proyecto (Google Drive · Grupo G01)</a></p>
+          </div>
+        </div>
+      </section>
+
+    </div>
+
+    <!-- PIE DE PÁGINA OBLIGATORIO -->
+    <footer>
+      <div class="footer-left">ACA — Investigación de Operaciones (ISD41) · CUN · Grupo G01</div>
+      <div class="footer-center" id="speakerLabel">Portada Institucional · Grupo G01</div>
+      <div class="footer-right">
+        <button class="nav-btn" onclick="prevSlide()">← Anterior</button>
+        <span class="page-num" id="pageNum">1 / 9</span>
+        <button class="nav-btn" onclick="nextSlide()">Siguiente →</button>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    const slides = Array.from(document.querySelectorAll('.slide'));
+    const pageNum = document.getElementById('pageNum');
+    const speakerLabel = document.getElementById('speakerLabel');
+    const progressBar = document.getElementById('progressBar');
+    let current = 0;
+
+    function render(idx) {
+      current = Math.max(0, Math.min(slides.length - 1, idx));
+      slides.forEach((s, i) => s.classList.toggle('active', i === current));
+      pageNum.textContent = `${current + 1} / ${slides.length}`;
+      speakerLabel.textContent = slides[current].dataset.speaker || '';
+      progressBar.style.width = `${((current + 1) / slides.length) * 100}%`;
+    }
+
+    function nextSlide() { render(current + 1); }
+    function prevSlide() { render(current - 1); }
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowRight' || e.key === ' ' || e.key === 'PageDown') { e.preventDefault(); nextSlide(); }
+      if (e.key === 'ArrowLeft' || e.key === 'PageUp') { e.preventDefault(); prevSlide(); }
+      if (e.key.toLowerCase() === 'f') {
+        if (!document.fullscreenElement) document.documentElement.requestFullscreen();
+        else document.exitFullscreen();
+      }
+    });
+
+    render(0);
+  </script>
+</body>
+</html>

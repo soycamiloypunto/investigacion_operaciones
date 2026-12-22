@@ -1,7 +1,8 @@
-# Archivos temporales de Microsoft Office
+# Archivos temporales de Microsoft Office y LibreOffice
 ~$*.docx
 ~$*.xlsx
 ~$*.pptx
+.~lock.*
 *.tmp
 
 # Archivos del sistema operativo
@@ -12,3 +13,7 @@ Desktop.ini
 # Archivos temporales de MATLAB
 *.asv
 *.m~
+
+# Archivos privados / borradores de trabajo (solo local)
+presentacion/guion_sustentacion.md
+ACA_G01_Investigacion_Operaciones_Subia_Silvania_revisado.docx

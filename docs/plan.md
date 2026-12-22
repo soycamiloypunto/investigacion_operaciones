@@ -145,23 +145,49 @@ El documento debe entregarse en **PDF** y respetar **estrictamente** el siguient
 * [x] Crear scripts ejecutables en MATLAB ([modelo_pl_silvania.m](file:///d:/CCTV/Universidad/Investigacion_operaciones/anexos/matlab/modelo_pl_silvania.m) y [grafos_silvania.m](file:///d:/CCTV/Universidad/Investigacion_operaciones/anexos/matlab/grafos_silvania.m)), libro Excel listo para Solver y las 3 figuras de alta resolución en `anexos/figuras/`.
 * [ ] *(Validación recomendada)* Abrir los scripts `.m` en MATLAB y correr `Datos > Solver` en Excel para generar capturas propias si desean anexarlas al repositorio.
 
-### Fase 3 — Documento Base APA 7 y Refactorización Grupal (EN CURSO)
+### Fase 3 — Documento Base APA 7 y Refactorización Grupal (COMPLETADA — PENDIENTE CAPTURAS Y ENLACE VIDEO)
 * [x] Generar el documento base completo en `.docx` con Normas APA 7 (Times New Roman 12 pt, interlineado 1,5, márgenes 2,54 cm, tablas, figuras y referencias verificables): [ACA_G01_Investigacion_Operaciones_Subia_Silvania.docx](file:///d:/CCTV/Universidad/Investigacion_operaciones/ACA_G01_Investigacion_Operaciones_Subia_Silvania.docx).
-* [x] Crear el [README.md](file:///d:/CCTV/Universidad/Investigacion_operaciones/README.md) detallado para subir todo al repositorio con enlaces a anexos, scripts y documento.
-* [ ] Compartir el `.docx` con Juan Fernando, Jorge Eliecer y Alfonso para revisión, ajustes y apropiación en sus propias palabras.
-* [ ] **CRÍTICO:** Reunión de los 4 integrantes para **reescribir las Conclusiones 100% de autoría propia (SIN IA)** y borrar la nota roja de aviso antes de exportar el PDF.
-* [ ] Subir el repositorio (GitHub / Drive público) y verificar que el enlace directo funcione en ventana de incógnito.
+* [x] Revisión grupal completa por Juan Fernando Bustamante y Alfonso Galeano (41 comentarios y ediciones integradas al documento maestro).
+* [x] Crear el script dedicado de MATLAB para el Método de la Gran M paso a paso ([gran_m_silvania.m](file:///d:/CCTV/Universidad/Investigacion_operaciones/anexos/matlab/gran_m_silvania.m)).
+* [x] Crear el [README.md](file:///d:/CCTV/Universidad/Investigacion_operaciones/README.md) detallado y los índices en `anexos/README.md` y `docs/README.md`.
+* [ ] Pegar las capturas de pantalla de **Excel Solver** y consola de **MATLAB** en la sección de Validación Computacional (pendiente señalado por Juan Fernando).
+* [ ] Borrar la nota roja de aviso en Conclusiones tras validación final de los 4 integrantes (ya se integró la 5.ª conclusión propia redactada por Alfonso y los ajustes de estilo de Juan Fernando).
 
-### Fase 4 — Presentación HTML, Guion y Video de Sustentación (EN PAUSA HASTA DOCUMENTO DEFINITIVO)
-* [ ] Crear la presentación interactiva en **HTML** (paleta de colores blancos y pasteles) una vez aprobada la versión definitiva del documento.
-* [ ] Elaborar el guion de apoyo (sin lectura) distribuido entre los 4 integrantes (~4:15 min).
-* [ ] Grabar el video con los **4 rostros visibles en cámara**, **sin leer**, duración exacta entre **3:00 y 5:00 min**.
+### Fase 4 — Presentación HTML, Guion y Video de Sustentación (LISTOS PARA GRABACIÓN)
+* [x] Crear la presentación interactiva en **HTML** con portada institucional, pie de página con numeración/materia y paleta pastel inspirada en café, uchuva y Silvania (`presentacion/index.html`).
+* [x] Elaborar el guion detallado de sustentación (sin lectura) distribuido exactamente en los 4 bloques de **4:20 min** (`presentacion/guion_sustentacion.md`):
+  * `0:00 – 1:05` | Cristian Camilo Tabares — Problema, datos y objetivos
+  * `1:05 – 2:10` | Juan Fernando Bustamante (Líder) — Modelo base, método gráfico y Simplex
+  * `2:10 – 3:15` | Alfonso Galeano Conde — Gran M y Análisis de Sensibilidad
+  * `3:15 – 4:20` | Jorge Eliecer Gambin — Teoría de Grafos y conclusiones propias
+* [ ] Grabar el video con los **4 rostros visibles en cámara**, **sin leer**, duración exacta entre **3:00 y 5:00 min** (meta: **4:20 min**).
 * [ ] Subir el video (YouTube *No listado* o Drive público) y probar el enlace en modo incógnito.
 
 ### Fase 5 — Ensamblaje Final y Entrega Unificada
-* [ ] Pegar ambos enlaces verificados (repositorio/trabajo y video) en la sección **Anexos** del `.docx`.
+* [ ] Pegar el enlace verificado del video en el **Anexo A** del `.docx` (el enlace del repositorio GitHub ya quedó integrado).
 * [ ] Actualizar la **Tabla de Contenido** en Word, revisar APA 7 y exportar el **único PDF definitivo** (`ACA_G01_Investigacion_Operaciones.pdf`).
 * [ ] Compartir el PDF único con los 4 integrantes y verificar que **los 4 suban exactamente el mismo archivo** (mismo tamaño/hash) a la plataforma.
+
+---
+
+## 8. Comentarios y Ajustes por Compañeros (Historial de Cambios al Documento Maestro)
+
+A partir del documento revisado por el equipo (`ACA_G01_Investigacion_Operaciones_Subia_Silvania_revisado.docx`, con **41 comentarios y ediciones**), se integraron los siguientes cambios y mejoras al documento principal:
+
+### Aportes y Ajustes de Juan Fernando Bustamante Acevedo (Líder)
+1. **Unificación de voz narrativa y estilo APA 7:** Pasó toda la redacción a **primera persona plural** (*aplicamos, levantamos, formulamos, modelamos, resolvemos*) en español e inglés (`we modeled`) y eliminó guiones largos (`—`) innecesarios en texto corrido.
+2. **Limpieza del Abstract:** Eliminó la línea duplicada de `Keywords:` (y se restauró la frase de utilidad óptima que se había recortado al editar).
+3. **Mejora de tono académico:** Ajustó expresiones informales en Introducción (*"se observa una situación"*, *"En este contexto, aplicamos la Ingeniería de Sistemas mediante la Investigación de Operaciones"*), Figura 2 (*"mejora progresiva"*), Discusión (*"se definen tres acciones concretas"*) y Conclusiones (*"baja rentabilidad en los campesinos"*, *"podríamos pensar"*, *"poder contrastar cada resultado"*).
+4. **Encabezados estrictos en APA 7:** Eliminó la numeración manual de todos los subtítulos del desarrollo (`8.1` a `8.9`), dejando la jerarquía limpia exigida por APA 7.ª edición.
+5. **Depuración de redundancia en Gran M:** Sugirió eliminar los dos párrafos resumen previos al desarrollo paso a paso de la Gran M para evitar duplicidad con el desarrollo detallado de Alfonso.
+6. **Control de evidencias visuales:** Dejó recordatorio de adjuntar capturas de pantalla de **Excel Solver** y **MATLAB** en Validación Computacional para respaldar las conclusiones.
+
+### Aportes y Ajustes de Alfonso Galeano Conde
+1. **Desarrollo completo paso a paso del Método de la Gran M ($x_1 \ge 50$):** Redactó la función objetivo penalizada ($M = 10.000$), forma estándar, eliminación de $A_4$ en la fila $Z$ inicial, **Tabla Inicial Gran M**, **Iteración 1 completa** (entra $x_1$, sale $A_4$), **Iteración 2 — Tabla Óptima Final** (entra $x_2$, sale $s_1$) y la interpretación final ($x_1 = 50$, $x_2 = 15$, $Z = \$3.250.000$, costo de oportunidad $\$150.000$/sem). Con base en este aporte se creó además el script dedicado `anexos/matlab/gran_m_silvania.m`.
+2. **Fortalecimiento de la Metodología (rúbrica):** Agregó el apartado **"Herramientas de secuencia y aplicación"** (manual, Excel Solver/MATLAB y grafos en MATLAB), explicó el sondeo directo de precios de café en diciembre de 2026 y el trazado de la red vial de 8 nodos / 12 aristas en **Google Maps (2026)** cruzado con Vía Sumapaz.
+3. **Trazabilidad 1 a 1 de citas APA 7 y Tabla 1:** Redactó párrafos de enlace citando formalmente todas las fuentes (`DANE, 2025`, `Corabastos, 2026`, `Agronet & UPRA, 2024`, `FNC, 2026`, `Ministerio del Trabajo de Colombia, 2026`, `Vía Sumapaz & ANI, 2026`, `MinTIC, 2024`, `Google, 2026`), depuró la Tabla 1 (eliminando "Retail" y "AGROSAVIA" no referenciados) y añadió la referencia formal de **Google (2026)** en la lista bibliográfica.
+4. **Ampliación de nota de Tabla 2:** Detalló el costo de empaque/maquila ($\$3.000$ uchuva, $\$55.000$ café) y el prorrateo del flete + peaje Chusacá ida y regreso.
+5. **Conclusión 5 de autoría propia:** Redactó una quinta conclusión reflexionando sobre el trabajo en equipo, la distribución de roles y la contrastación de los resultados matemáticos frente a las hipótesis informales iniciales, además de pulir conectores naturales (*"esto es,"*) en la Conclusión 1.
 
 ### Checklist Final de Auditoría (Antes de Subir a Plataforma)
 - [ ] ¿El grupo `G01` quedó en estado **Completo** antes del 16 de diciembre?
