@@ -347,6 +347,46 @@
     .nav-btn:hover { background: #E5D4C3; }
     .page-num { font-weight: 700; color: var(--ink); min-width: 44px; text-align: center; }
 
+    .res-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-top: 10px;
+    }
+    .res-link {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 8px 12px;
+      border-radius: 10px;
+      background: rgba(255, 255, 255, 0.85);
+      border: 1px solid var(--border);
+      color: var(--ink);
+      text-decoration: none;
+      font-size: 0.88rem;
+      font-weight: 600;
+      transition: transform 0.15s ease, background 0.15s ease;
+    }
+    .res-link:hover {
+      background: #FFFFFF;
+      transform: translateX(3px);
+      border-color: var(--silvania-accent);
+      color: var(--silvania-accent);
+    }
+    .res-tag {
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: var(--cafe-bg);
+      color: var(--cafe-accent);
+    }
+    .res-tag-pending {
+      background: var(--uchuva-bg);
+      color: var(--uchuva-accent);
+    }
+
     @media (max-width: 960px) {
       .cover-layout, .grid-2, .grid-3, .grid-4, .grid-asym, .vs-box { grid-template-columns: 1fr; }
       .slide { padding: 24px; overflow-y: auto; }
@@ -355,7 +395,7 @@
 </head>
 <body>
   <div class="deck">
-    <div class="progress-bar" id="progressBar" style="width: 11.1%"></div>
+    <div class="progress-bar" id="progressBar" style="width: 10%"></div>
 
     <div class="slides-wrapper">
 
@@ -621,6 +661,56 @@
         </div>
       </section>
 
+      <!-- SLIDE 10: GLOSARIO DE RECURSOS Y DESCARGAS DIRECTAS -->
+      <section class="slide" data-speaker="Recursos, Anexos y Descargas · Grupo G01">
+        <span class="pill pill-silvania">9. Glosario de Recursos y Accesos Directos</span>
+        <h2>Documentos, Anexos Técnicos, Figuras y Enlaces del Proyecto</h2>
+        <div class="grid-2" style="align-items: stretch; gap: 18px; margin-top: 6px;">
+          <!-- Columna 1: Documentos y Enlaces -->
+          <div style="display: flex; flex-direction: column; gap: 14px;">
+            <div class="card card-silvania" style="padding: 16px 20px;">
+              <div class="kpi-label" style="color: var(--silvania-accent);">Documentos Principales (Descarga)</div>
+              <ul class="res-list">
+                <li><a class="res-link" href="ACA_G01_Investigacion_Operaciones_Subia_Silvania.pdf" target="_blank">Documento Final ACA (APA 7) <span class="res-tag">PDF</span></a></li>
+                <li><a class="res-link" href="ACA_G01_Investigacion_Operaciones_Subia_Silvania.docx" download>Documento Editable ACA <span class="res-tag">DOCX</span></a></li>
+                <li><a class="res-link" href="https://github.com/soycamiloypunto/investigacion_operaciones/blob/main/docs/plan.md" target="_blank">Plan Maestro e Historial G01 <span class="res-tag">MD</span></a></li>
+              </ul>
+            </div>
+
+            <div class="card card-cafe" style="padding: 16px 20px;">
+              <div class="kpi-label" style="color: var(--cafe-accent);">Repositorio, Drive y Video</div>
+              <ul class="res-list">
+                <li><a class="res-link" href="https://github.com/soycamiloypunto/investigacion_operaciones" target="_blank">Repositorio Oficial GitHub <span class="res-tag">REPO</span></a></li>
+                <li><a class="res-link" href="https://drive.google.com/drive/folders/1qg_8sNWp1Uz4enI9hoGlEquGsqWYR2TH?usp=drive_link" target="_blank">Carpeta Compartida Google Drive <span class="res-tag">DRIVE</span></a></li>
+                <li><a class="res-link" id="videoLink" href="#pendiente-url-video" onclick="alert('URL del video pendiente por publicar.'); return false;">Video de Sustentación (3–5 min) <span class="res-tag res-tag-pending">PENDIENTE URL</span></a></li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Columna 2: Anexos Excel, MATLAB y Figuras -->
+          <div style="display: flex; flex-direction: column; gap: 14px;">
+            <div class="card card-uchuva" style="padding: 16px 20px;">
+              <div class="kpi-label" style="color: var(--uchuva-accent);">Anexos Cuantitativos (Excel Solver &amp; MATLAB)</div>
+              <ul class="res-list">
+                <li><a class="res-link" href="anexos/Anexos_Datos_y_Solver_G01.xlsx" download>Datos Verificables 2024–2026 y Solver <span class="res-tag">XLSX</span></a></li>
+                <li><a class="res-link" href="https://github.com/soycamiloypunto/investigacion_operaciones/blob/main/anexos/matlab/modelo_pl_silvania.m" target="_blank">Script MATLAB · PL y Sensibilidad <span class="res-tag">.M</span></a></li>
+                <li><a class="res-link" href="https://github.com/soycamiloypunto/investigacion_operaciones/blob/main/anexos/matlab/gran_m_silvania.m" target="_blank">Script MATLAB · Método de la Gran M <span class="res-tag">.M</span></a></li>
+                <li><a class="res-link" href="https://github.com/soycamiloypunto/investigacion_operaciones/blob/main/anexos/matlab/grafos_silvania.m" target="_blank">Script MATLAB · Grafos (Dijkstra / Kruskal) <span class="res-tag">.M</span></a></li>
+              </ul>
+            </div>
+
+            <div class="card" style="padding: 16px 20px;">
+              <div class="kpi-label">Figuras en Alta Resolución (MATLAB R2026b)</div>
+              <ul class="res-list">
+                <li><a class="res-link" href="anexos/figuras/fig1_metodo_grafico_silvania.png" target="_blank">Figura 1 · Método Gráfico y Región Factible <span class="res-tag">PNG</span></a></li>
+                <li><a class="res-link" href="anexos/figuras/fig2_simplex_y_recursos.png" target="_blank">Figura 2 · Convergencia Simplex y Holguras <span class="res-tag">PNG</span></a></li>
+                <li><a class="res-link" href="anexos/figuras/fig3_grafos_dijkstra_kruskal.png" target="_blank">Figura 3 · Red Vial Dijkstra y Kruskal <span class="res-tag">PNG</span></a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
     </div>
 
     <!-- PIE DE PÁGINA OBLIGATORIO -->
@@ -629,7 +719,7 @@
       <div class="footer-center" id="speakerLabel">Portada Institucional · Grupo G01</div>
       <div class="footer-right">
         <button class="nav-btn" onclick="prevSlide()">← Anterior</button>
-        <span class="page-num" id="pageNum">1 / 9</span>
+        <span class="page-num" id="pageNum">1 / 10</span>
         <button class="nav-btn" onclick="nextSlide()">Siguiente →</button>
       </div>
     </footer>
