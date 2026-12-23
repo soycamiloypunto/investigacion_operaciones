@@ -23,7 +23,9 @@
 
 ```text
 investigacion_operaciones/
-├── ACA_G01_Investigacion_Operaciones_Subia_Silvania.docx   <-- Documento principal APA 7 (editable base)
+├── ACA_G01_Investigacion_Operaciones_Subia_Silvania.docx   <-- Documento principal APA 7 (editable)
+├── ACA_G01_Investigacion_Operaciones_Subia_Silvania.pdf    <-- Documento principal en formato PDF
+├── index.html                                              <-- Presentación interactiva (GitHub Pages en raíz)
 ├── README.md                                               <-- Este archivo (índice principal)
 ├── anexos/                                                 <-- Datos verificables, Excel Solver, MATLAB y gráficas
 │   ├── README.md                                           <-- Guía detallada de Excel Solver y scripts MATLAB
@@ -36,9 +38,6 @@ investigacion_operaciones/
 │       ├── fig1_metodo_grafico_silvania.png                <-- Región factible y solución óptima
 │       ├── fig2_simplex_y_recursos.png                     <-- Convergencia Simplex y cuellos de botella
 │       └── fig3_grafos_dijkstra_kruskal.png                <-- Grafos Dijkstra y Árbol de Expansión Mínima Kruskal
-├── presentacion/                                           <-- Sustentación final (4:20 min)
-│   ├── index.html                                          <-- Presentación interactiva HTML (paleta pastel café/uchuva/Silvania)
-│   └── guion_sustentacion.md                               <-- Guion detallado cronometrado para los 4 integrantes
 └── docs/                                                   <-- Insumos base del curso, transcripciones y planeación
     ├── README.md                                           <-- Índice completo de guías G1-G7, talleres y sesiones
     ├── ACA.pdf                                             <-- Rúbrica oficial y tabla de penalizaciones
@@ -71,10 +70,9 @@ investigacion_operaciones/
 * **Plan maestro y checklist del equipo `G01`:** [docs/plan.md](./docs/plan.md)
 * **Resumen de todas las semanas (`G1`–`G7` + sesiones):** [docs/resumen_materiales.md](./docs/resumen_materiales.md)
 
-### 4. Sustentación (Listo para Grabación — 4:20 min)
-* **Presentación interactiva HTML (paleta pastel café, uchuva y Silvania):** [presentacion/index.html](./presentacion/index.html)
-* **Guion detallado de sustentación (repartición exacta de 4:20 min entre los 4 integrantes):** [presentacion/guion_sustentacion.md](./presentacion/guion_sustentacion.md)
-* **Enlace al video de sustentación (3–5 min):** *(Pendiente de grabación y publicación)*
+### 4. Sustentación (Presentación en Línea)
+* **Presentación interactiva en línea (GitHub Pages):** https://soycamiloypunto.github.io/investigacion_operaciones/ ([index.html](./index.html))
+* **Carpeta compartida de Google Drive (Grupo G01):** https://drive.google.com/drive/folders/1qg_8sNWp1Uz4enI9hoGlEquGsqWYR2TH?usp=drive_link
 
 ---
 
