@@ -70,7 +70,8 @@ investigacion_operaciones/
 * **Plan maestro y checklist del equipo `G01`:** [docs/plan.md](./docs/plan.md)
 * **Resumen de todas las semanas (`G1`–`G7` + sesiones):** [docs/resumen_materiales.md](./docs/resumen_materiales.md)
 
-### 4. Sustentación (Presentación en Línea)
+### 4. Sustentación (Video y Presentación en Línea)
+* **Video de sustentación en YouTube (4:56 min):** https://youtu.be/-laMkKfDtYE
 * **Presentación interactiva en línea (GitHub Pages):** https://soycamiloypunto.github.io/investigacion_operaciones/ ([index.html](./index.html))
 * **Carpeta compartida de Google Drive (Grupo G01):** https://drive.google.com/drive/folders/1qg_8sNWp1Uz4enI9hoGlEquGsqWYR2TH?usp=drive_link
 
